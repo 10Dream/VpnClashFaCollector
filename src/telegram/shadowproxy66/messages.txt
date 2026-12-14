@@ -1,5 +1,37 @@
 # آرشیو کانال: @shadowproxy66
-بروزرسانی: 2026-12-13 23:39:10 UTC
+بروزرسانی: 2026-12-14 13:02:43 UTC
+
+### 🕒 2026-12-14 11:53:25 UTC
+**PattNG 2.4.6-P82**
+آپدیت جدید کلاینت اندروید
+(فورک بهینه شده مناسب نت ایران)
+***🔗***
+لینک دانلود نسخه جدید
+[https://github.com/patterniha/PattNG/releases/tag/2.4.6-P82](https://github.com/patterniha/PattNG/releases/tag/2.4.6-P82)
+***📍***
+تغییرات:
+‏• قابلیت SNI-Spoofing اضافه شد؛ با روش Zero Copy که سرعت و کارایی بهتری داره.
+‏• هسته Aether به نسخه 2.5.0 به‌روزرسانی شد.
+***🔺***
+[آموزش fragment+fingerprint](https://t.me/ShadowProxy66/16625)
+***🔻***
+[آموزش استفاده از کانفیگ Aether](https://t.me/ShadowProxy66/17093)
+***🔺***
+[آموزش استفاده از کانفیگ MASQUE](https://t.me/ShadowProxy66/17750)
+***🔻***
+[کانفیگهای سرورلس](https://t.me/ShadowProxy66/16284)
+***🔺***
+[لینک ساب اختصاصی](https://t.me/ShadowProxy66/16719)
+***🔻***
+[پیدا کردن ایپی تمیز](https://t.me/ShadowProxy66/16779?single)
+***🔺***
+[آموزش زنجیره](https://t.me/ShadowProxy66/17141)
+***🔻***
+[آموزش اتصال وارپ+سایفون](https://t.me/ShadowProxy66/17240)
+***🫆***
+[@ShadowProxy66](https://t.me/ShadowProxy66)
+
+---
 
 ### 🕒 2026-12-13 21:49:53 UTC
 ***📶***
@@ -148,62 +180,6 @@
 [PROXY](tg://proxy?server=from.goooalir.co.uk&amp;port=8443&amp;secret=dd104462821249bd7ac519130220c25d09)
 60.
 [PROXY](tg://proxy?server=212.108.98.4.aprawood.ir&amp;port=2020&amp;secret=00000000000000000000000000000000)
-
----
-
-### 🕒 2026-12-13 09:12:20 UTC
-**V2RayNG 2.4.6 Android**
-(Pre-Release)
-آپدیت نسخه جدید کلاینت V2rayNg اندروید (پیش انتشار)
-[https://github.com/2dust/v2rayNG/releases/tag/2.4.6](https://github.com/2dust/v2rayNG/releases/tag/2.4.6)
-***👌***
-[آموزش کامل](https://t.me/ShadowProxy66/526)
-***🔅***
- 
-[تعدادی لینک ساب](https://t.me/ShadowProxy66/17536)
-***👌***
-[آموزش استفاده از لینک ساب](https://t.me/ShadowProxy66/9106)
-***⭐️***
-[آموزش پشتیبان گیری](https://t.me/ShadowProxy66/9043?single)
-***✌️***
-[کانفیگ MASQUE](https://t.me/ShadowProxy66/18024)
-***🫆***
-[@ShadowProxy66](https://t.me/ShadowProxy66)
-
----
-
-### 🕒 2026-12-13 08:41:56 UTC
-> ↪️ **Forwarded**
-
-***🔍***
- ‏Clean IP Scanner‏ — اسکنر آی‌پی تمیز
-ابزار متن‌باز پیدا کردن آی‌پی‌های تمیز و سریع شبکه‌های تحویل محتوا (‏CDN‏)، ساخته‌شده برای شرایط شبکهٔ ایران و اجرا در ‏Termux‏ روی اندروید (‏ARM64‏).
-• اسکن هزاران تا میلیون‌ها آی‌پی از رنج‌های کلادفلر، ‏Akamai‏، ‏Fastly‏، آمازون، مایکروسافت، گوگل و بقیهٔ ‏CDN‏ها
-• دو حالت اسکن: معمولی (پینگ + سرعت واقعی) و ‏Xray‏ (تست با کانفیگ شخصی شما)
-• پشتیبانی از ‏VLESS‏، ‏VMess‏، ‏Trojan‏ و ‏Shadowsocks‏
-• تست سرعت واقعی دانلود و آپلود و مرتب‌سازی بر اساس سرعت
-• تا ۱۳ پورت همزمان، ‏IPv4‏ و ‏IPv6‏
-• ذخیره و ادامهٔ اسکن ناتمام، حتی بعد از بسته شدن ‏Termux‏
-• ذخیرهٔ خودکار نتیجه در پوشهٔ دانلود گوشی
-***🔗***
- 
-[گیت‌هاب پروژه](https://github.com/4n0nymou3/Clean-IP-Scanner)
-***📖***
- راهنمایی نصب و استفاده:
-۱. در ‏Termux‏ این دستور را بزنید:
-`pkg update && pkg upgrade -y && pkg install -y wget unzip && wget https://github.com/4n0nymou3/Clean-IP-Scanner/releases/latest/download/clean-ip-scanner-arm64.zip && unzip clean-ip-scanner-arm64.zip && chmod +x clean-ip-scanner`
-۲. اجرا کنید:
-`./clean-ip-scanner`
-۳. حالت معمولی برای تست سریع است؛ حالت ‏Xray‏ کانفیگ شما را می‌گیرد و آی‌پی‌ها را با همان کانفیگ تست می‌کند.
-۴. پورت را با ‏Enter‏ روی ۴۴۳ بگذارید.
-***⚠️***
- اسکن کامل رنج کلادفلر خیلی طول می‌کشد؛ چند دقیقه اسکن کنید و با ‏Ctrl+C‏ متوقفش کنید تا بهترین آی‌پی‌ها را نشان دهد و ذخیره کند
-[#کلادفلر](?q=%23%DA%A9%D9%84%D8%A7%D8%AF%D9%81%D9%84%D8%B1)
- 
-[#آی‌پی_تمیز](?q=%23%D8%A2%DB%8C%E2%80%8C%D9%BE%DB%8C_%D8%AA%D9%85%DB%8C%D8%B2)
- 
-[#ترموکس](?q=%23%D8%AA%D8%B1%D9%85%D9%88%DA%A9%D8%B3)
-[https://t.me/vpn_proxy400](https://t.me/vpn_proxy400)
 
 ---
 
