@@ -5,13 +5,16 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - {name: "@prrofile_purple (تلگرام)", server: ipfast.kingmna.com, port: 443, type: trojan, password: GBEqN2BggZfFExc5pTTHUA, sni: cdn.akamai.steamstatic.com, skip-cert-verify: false, network: ws, ws-opts: {path: "", headers: {Host: cdn.akamai.steamstatic.com}}, udp: true, tfo: false}
-  - {name: "@prrofile_purple (تلگرام)***⚽️***", server: ipfast.kingmna.com, port: 443, type: trojan, password: GBEqN2BggZfFExc5pTTHUA, sni: cdn.akamai.steamstatic.com, skip-cert-verify: false, network: ws, ws-opts: {path: "", headers: {Host: cdn.akamai.steamstatic.com}}, udp: true, tfo: false}
-  - {name: "@prrofile_purple (تلگرام)***🏀***", server: ipfast.kingmna.com, port: 443, type: trojan, password: GBEqN2BggZfFExc5pTTHUA, sni: cdn.akamai.steamstatic.com, skip-cert-verify: false, network: ws, ws-opts: {path: "", headers: {Host: cdn.akamai.steamstatic.com}}, udp: true, tfo: false}
-  - {name: "@prrofile_purple (تلگرام)***🏈***", server: ipfast.kingmna.com, port: 443, type: trojan, password: GBEqN2BggZfFExc5pTTHUA, sni: cdn.akamai.steamstatic.com, skip-cert-verify: false, network: ws, ws-opts: {path: "", headers: {Host: cdn.akamai.steamstatic.com}}, udp: true, tfo: false}
-  - {name: "@prrofile_purple (تلگرام)***🎾***", server: 167.82.64.7, port: 443, type: trojan, password: mitivpn, sni: steamstatic.com, skip-cert-verify: false, network: ws, ws-opts: {path: "%3F28", headers: {Host: steamstatic.com}}, udp: true, tfo: false}
-  - {name: "@prrofile_purple (تلگرام)***🏐***", server: 199.232.78.160, port: 443, type: trojan, password: mitivpn, sni: steamstatic.com, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: steamstatic.com}}, udp: true, tfo: false}
-  - {name: "@prrofile_purple (تلگرام)***🥎***", server: uuyjnfbv.localip.ir, port: 2087, type: vless, tls: true, packet-encoding: xudp, uuid: 92a188aa-2e86-4557-bd30-b2079a70f824, servername: uuyjnfbv.localip.ir, host: uuyjnfbv.localip.ir, path: /, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)", server: 3.254.102.136, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)***🏖***", server: 13.40.45.212, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)***🏜***", server: 3.9.165.141, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)***🏝***", server: 35.177.5.130, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)***🏩***", server: 152.233.20.225, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)***🎠***", server: 178.93.212.189, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)***💒***", server: 38.22.17.231, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)***🏔***", server: 79.127.184.118, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)***🗼***", server: 89.222.112.197, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)***🏕***", server: 93.177.115.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -19,12 +22,15 @@ proxy-groups:
       - ♻️ 自动选择
       - DIRECT
       - "@prrofile_purple (تلگرام)"
-      - "@prrofile_purple (تلگرام)***⚽️***"
-      - "@prrofile_purple (تلگرام)***🏀***"
-      - "@prrofile_purple (تلگرام)***🏈***"
-      - "@prrofile_purple (تلگرام)***🎾***"
-      - "@prrofile_purple (تلگرام)***🏐***"
-      - "@prrofile_purple (تلگرام)***🥎***"
+      - "@prrofile_purple (تلگرام)***🏖***"
+      - "@prrofile_purple (تلگرام)***🏜***"
+      - "@prrofile_purple (تلگرام)***🏝***"
+      - "@prrofile_purple (تلگرام)***🏩***"
+      - "@prrofile_purple (تلگرام)***🎠***"
+      - "@prrofile_purple (تلگرام)***💒***"
+      - "@prrofile_purple (تلگرام)***🏔***"
+      - "@prrofile_purple (تلگرام)***🗼***"
+      - "@prrofile_purple (تلگرام)***🏕***"
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -32,12 +38,15 @@ proxy-groups:
     tolerance: 50
     proxies:
       - "@prrofile_purple (تلگرام)"
-      - "@prrofile_purple (تلگرام)***⚽️***"
-      - "@prrofile_purple (تلگرام)***🏀***"
-      - "@prrofile_purple (تلگرام)***🏈***"
-      - "@prrofile_purple (تلگرام)***🎾***"
-      - "@prrofile_purple (تلگرام)***🏐***"
-      - "@prrofile_purple (تلگرام)***🥎***"
+      - "@prrofile_purple (تلگرام)***🏖***"
+      - "@prrofile_purple (تلگرام)***🏜***"
+      - "@prrofile_purple (تلگرام)***🏝***"
+      - "@prrofile_purple (تلگرام)***🏩***"
+      - "@prrofile_purple (تلگرام)***🎠***"
+      - "@prrofile_purple (تلگرام)***💒***"
+      - "@prrofile_purple (تلگرام)***🏔***"
+      - "@prrofile_purple (تلگرام)***🗼***"
+      - "@prrofile_purple (تلگرام)***🏕***"
   - name: 🌍 国外媒体
     type: select
     proxies:
@@ -45,48 +54,60 @@ proxy-groups:
       - ♻️ 自动选择
       - 🎯 全球直连
       - "@prrofile_purple (تلگرام)"
-      - "@prrofile_purple (تلگرام)***⚽️***"
-      - "@prrofile_purple (تلگرام)***🏀***"
-      - "@prrofile_purple (تلگرام)***🏈***"
-      - "@prrofile_purple (تلگرام)***🎾***"
-      - "@prrofile_purple (تلگرام)***🏐***"
-      - "@prrofile_purple (تلگرام)***🥎***"
+      - "@prrofile_purple (تلگرام)***🏖***"
+      - "@prrofile_purple (تلگرام)***🏜***"
+      - "@prrofile_purple (تلگرام)***🏝***"
+      - "@prrofile_purple (تلگرام)***🏩***"
+      - "@prrofile_purple (تلگرام)***🎠***"
+      - "@prrofile_purple (تلگرام)***💒***"
+      - "@prrofile_purple (تلگرام)***🏔***"
+      - "@prrofile_purple (تلگرام)***🗼***"
+      - "@prrofile_purple (تلگرام)***🏕***"
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
       - "@prrofile_purple (تلگرام)"
-      - "@prrofile_purple (تلگرام)***⚽️***"
-      - "@prrofile_purple (تلگرام)***🏀***"
-      - "@prrofile_purple (تلگرام)***🏈***"
-      - "@prrofile_purple (تلگرام)***🎾***"
-      - "@prrofile_purple (تلگرام)***🏐***"
-      - "@prrofile_purple (تلگرام)***🥎***"
+      - "@prrofile_purple (تلگرام)***🏖***"
+      - "@prrofile_purple (تلگرام)***🏜***"
+      - "@prrofile_purple (تلگرام)***🏝***"
+      - "@prrofile_purple (تلگرام)***🏩***"
+      - "@prrofile_purple (تلگرام)***🎠***"
+      - "@prrofile_purple (تلگرام)***💒***"
+      - "@prrofile_purple (تلگرام)***🏔***"
+      - "@prrofile_purple (تلگرام)***🗼***"
+      - "@prrofile_purple (تلگرام)***🏕***"
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
       - "@prrofile_purple (تلگرام)"
-      - "@prrofile_purple (تلگرام)***⚽️***"
-      - "@prrofile_purple (تلگرام)***🏀***"
-      - "@prrofile_purple (تلگرام)***🏈***"
-      - "@prrofile_purple (تلگرام)***🎾***"
-      - "@prrofile_purple (تلگرام)***🏐***"
-      - "@prrofile_purple (تلگرام)***🥎***"
+      - "@prrofile_purple (تلگرام)***🏖***"
+      - "@prrofile_purple (تلگرام)***🏜***"
+      - "@prrofile_purple (تلگرام)***🏝***"
+      - "@prrofile_purple (تلگرام)***🏩***"
+      - "@prrofile_purple (تلگرام)***🎠***"
+      - "@prrofile_purple (تلگرام)***💒***"
+      - "@prrofile_purple (تلگرام)***🏔***"
+      - "@prrofile_purple (تلگرام)***🗼***"
+      - "@prrofile_purple (تلگرام)***🏕***"
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
       - "@prrofile_purple (تلگرام)"
-      - "@prrofile_purple (تلگرام)***⚽️***"
-      - "@prrofile_purple (تلگرام)***🏀***"
-      - "@prrofile_purple (تلگرام)***🏈***"
-      - "@prrofile_purple (تلگرام)***🎾***"
-      - "@prrofile_purple (تلگرام)***🏐***"
-      - "@prrofile_purple (تلگرام)***🥎***"
+      - "@prrofile_purple (تلگرام)***🏖***"
+      - "@prrofile_purple (تلگرام)***🏜***"
+      - "@prrofile_purple (تلگرام)***🏝***"
+      - "@prrofile_purple (تلگرام)***🏩***"
+      - "@prrofile_purple (تلگرام)***🎠***"
+      - "@prrofile_purple (تلگرام)***💒***"
+      - "@prrofile_purple (تلگرام)***🏔***"
+      - "@prrofile_purple (تلگرام)***🗼***"
+      - "@prrofile_purple (تلگرام)***🏕***"
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -115,12 +136,15 @@ proxy-groups:
       - 🎯 全球直连
       - ♻️ 自动选择
       - "@prrofile_purple (تلگرام)"
-      - "@prrofile_purple (تلگرام)***⚽️***"
-      - "@prrofile_purple (تلگرام)***🏀***"
-      - "@prrofile_purple (تلگرام)***🏈***"
-      - "@prrofile_purple (تلگرام)***🎾***"
-      - "@prrofile_purple (تلگرام)***🏐***"
-      - "@prrofile_purple (تلگرام)***🥎***"
+      - "@prrofile_purple (تلگرام)***🏖***"
+      - "@prrofile_purple (تلگرام)***🏜***"
+      - "@prrofile_purple (تلگرام)***🏝***"
+      - "@prrofile_purple (تلگرام)***🏩***"
+      - "@prrofile_purple (تلگرام)***🎠***"
+      - "@prrofile_purple (تلگرام)***💒***"
+      - "@prrofile_purple (تلگرام)***🏔***"
+      - "@prrofile_purple (تلگرام)***🗼***"
+      - "@prrofile_purple (تلگرام)***🏕***"
 rules:
   - DOMAIN-SUFFIX,acl4.ssr,🎯 全球直连
   - DOMAIN-SUFFIX,ip6-localhost,🎯 全球直连

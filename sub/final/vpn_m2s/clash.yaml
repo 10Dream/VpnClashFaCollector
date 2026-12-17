@@ -465,9 +465,9 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: ⚡️Telegram:@Vpn_m2s, server: 47.245.173.25, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, udp: true, tfo: false}
-  - {name: ⚡️Telegram:@Vpn_m2s 2, server: 47.254.167.157, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, udp: true, tfo: false}
-  - {name: ⚡️Telegram:@Vpn_m2s 3, server: 18.171.171.149, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=, udp: true, tfo: false}
+  - {name: 54.75.77.67:443, server: 54.75.77.67, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=, udp: true, tfo: false}
+  - {name: 13.40.126.37:443, server: 13.40.126.37, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=, udp: true, tfo: false}
+  - {name: 107.151.141.233:443, server: 107.151.141.233, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -484,27 +484,27 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
-      - ⚡️Telegram:@Vpn_m2s
-      - ⚡️Telegram:@Vpn_m2s 2
-      - ⚡️Telegram:@Vpn_m2s 3
+      - 54.75.77.67:443
+      - 13.40.126.37:443
+      - 107.151.141.233:443
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     tolerance: 50
     proxies:
-      - ⚡️Telegram:@Vpn_m2s
-      - ⚡️Telegram:@Vpn_m2s 2
-      - ⚡️Telegram:@Vpn_m2s 3
+      - 54.75.77.67:443
+      - 13.40.126.37:443
+      - 107.151.141.233:443
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 50
     proxies:
-      - ⚡️Telegram:@Vpn_m2s
-      - ⚡️Telegram:@Vpn_m2s 2
-      - ⚡️Telegram:@Vpn_m2s 3
+      - 54.75.77.67:443
+      - 13.40.126.37:443
+      - 107.151.141.233:443
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -520,27 +520,27 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - ⚡️Telegram:@Vpn_m2s
-      - ⚡️Telegram:@Vpn_m2s 2
-      - ⚡️Telegram:@Vpn_m2s 3
+      - 54.75.77.67:443
+      - 13.40.126.37:443
+      - 107.151.141.233:443
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - ⚡️Telegram:@Vpn_m2s
-      - ⚡️Telegram:@Vpn_m2s 2
-      - ⚡️Telegram:@Vpn_m2s 3
+      - 54.75.77.67:443
+      - 13.40.126.37:443
+      - 107.151.141.233:443
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - ⚡️Telegram:@Vpn_m2s
-      - ⚡️Telegram:@Vpn_m2s 2
-      - ⚡️Telegram:@Vpn_m2s 3
+      - 54.75.77.67:443
+      - 13.40.126.37:443
+      - 107.151.141.233:443
   - name: دانلود منیجر 📥
     type: select
     proxies:

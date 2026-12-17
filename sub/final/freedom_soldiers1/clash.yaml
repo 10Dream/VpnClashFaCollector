@@ -465,7 +465,13 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: "@Freedom_Soldiers1", server: 84.32.154.73, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: dd5bed0b-ee77-481b-9f2c-250a632ddd9f, servername: get.jarbook.net, host: get.jarbook.net, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: BIy6H-jndn24Ukyw83ML8LDB1HL8WLJmfCADEy8lzVs, short-id: c6f97313}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@Freedom_Soldiers1", server: 77.83.247.149, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c, servername: www.cloudflare.com, host: www.cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA, short-id: 1b430b2d}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@Freedom_Soldiers1 2", server: login.arakphone.ir, port: 52999, type: vless, tls: true, packet-encoding: xudp, uuid: 481834e9-818a-44ab-a3e0-4ccb75f0559a, servername: aparat.com, host: aparat.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: hsY4Kj70w68ABD67eizpmBNp4LylLLPif4OSlIXx9B0, short-id: 99565e4296f51fe4}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@Freedom_Soldiers1 3", server: direct.newsportal.click, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 554c6aaa-2265-4fe4-be51-f2d3b32b4250, servername: max.ru, host: max.ru, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: eQEO3iUl9dBOkYPnojmtLkOndKbv-P8ZbCjkU5oNNGI, short-id: 10e8df4315515493}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@Freedom_Soldiers1 4", server: leviko-de0108.shopingggg.ir, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 554c6aaa-2265-4fe4-be51-f2d3b32b4250, servername: max.ru, host: max.ru, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: eQEO3iUl9dBOkYPnojmtLkOndKbv-P8ZbCjkU5oNNGI, short-id: 10e8df4315515493}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@Freedom_Soldiers1 5", server: 94.228.222.89, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6, servername: key-master-saver.com, host: key-master-saver.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY, short-id: 1c3e8241a8743df9}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@Freedom_Soldiers1 6", server: 178.107.54.36, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: bb91dcce-035d-4759-b2d5-bd5bd63a283c, servername: api.guidalence.org, host: api.guidalence.org, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: oL6Lhe9gy1kVs8l62niPjY68Fhn2K5fL-hF3v5FdIEQ, short-id: be15ef12ff45}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@Freedom_Soldiers1 7", server: 85.155.226.40, port: 20753, type: vless, tls: true, packet-encoding: xudp, uuid: ef05d108-108d-42af-a6e4-95fa1f24fbf1, servername: yahoo.com, host: yahoo.com, path: /, reality-opts: {public-key: PF8LdirtBEOQ_w9-1-i3mhgeFYbIQ1iOu1FPCfxUHQo, short-id: 2efbb0033df59520}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -483,6 +489,12 @@ proxy-groups:
     type: select
     proxies:
       - "@Freedom_Soldiers1"
+      - "@Freedom_Soldiers1 2"
+      - "@Freedom_Soldiers1 3"
+      - "@Freedom_Soldiers1 4"
+      - "@Freedom_Soldiers1 5"
+      - "@Freedom_Soldiers1 6"
+      - "@Freedom_Soldiers1 7"
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
@@ -490,6 +502,12 @@ proxy-groups:
     tolerance: 50
     proxies:
       - "@Freedom_Soldiers1"
+      - "@Freedom_Soldiers1 2"
+      - "@Freedom_Soldiers1 3"
+      - "@Freedom_Soldiers1 4"
+      - "@Freedom_Soldiers1 5"
+      - "@Freedom_Soldiers1 6"
+      - "@Freedom_Soldiers1 7"
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
@@ -497,6 +515,12 @@ proxy-groups:
     tolerance: 50
     proxies:
       - "@Freedom_Soldiers1"
+      - "@Freedom_Soldiers1 2"
+      - "@Freedom_Soldiers1 3"
+      - "@Freedom_Soldiers1 4"
+      - "@Freedom_Soldiers1 5"
+      - "@Freedom_Soldiers1 6"
+      - "@Freedom_Soldiers1 7"
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -513,6 +537,12 @@ proxy-groups:
     interval: 600
     proxies:
       - "@Freedom_Soldiers1"
+      - "@Freedom_Soldiers1 2"
+      - "@Freedom_Soldiers1 3"
+      - "@Freedom_Soldiers1 4"
+      - "@Freedom_Soldiers1 5"
+      - "@Freedom_Soldiers1 6"
+      - "@Freedom_Soldiers1 7"
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
@@ -520,6 +550,12 @@ proxy-groups:
     interval: 600
     proxies:
       - "@Freedom_Soldiers1"
+      - "@Freedom_Soldiers1 2"
+      - "@Freedom_Soldiers1 3"
+      - "@Freedom_Soldiers1 4"
+      - "@Freedom_Soldiers1 5"
+      - "@Freedom_Soldiers1 6"
+      - "@Freedom_Soldiers1 7"
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
@@ -527,6 +563,12 @@ proxy-groups:
     interval: 600
     proxies:
       - "@Freedom_Soldiers1"
+      - "@Freedom_Soldiers1 2"
+      - "@Freedom_Soldiers1 3"
+      - "@Freedom_Soldiers1 4"
+      - "@Freedom_Soldiers1 5"
+      - "@Freedom_Soldiers1 6"
+      - "@Freedom_Soldiers1 7"
   - name: دانلود منیجر 📥
     type: select
     proxies:

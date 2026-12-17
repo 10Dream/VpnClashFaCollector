@@ -5,53 +5,60 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - {name: 222041 | ⚡️Telegram - t.me/SOSkeyNET, server: 179.254.94.184, port: 8444, type: tuic, uuid: c6898f49-359a-4211-b2f2-dad8af91ecf8, password: bcbc51ba0a32e30cfd675ebfe9116db2, alpn: [h3], udp-relay-mode: native, congestion-controller: bbr, sni: www.bing.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 222090 | ⚡️Telegram - t.me/LonUp_M, server: 179.254.94.184, port: 8444, type: tuic, uuid: c6898f49-359a-4211-b2f2-dad8af91ecf8, password: bcbc51ba0a32e30cfd675ebfe9116db2, alpn: [h3], udp-relay-mode: native, congestion-controller: bbr, sni: www.bing.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: ❇️74@oneclickvpnkeys, server: 179.254.94.184, port: 8444, type: tuic, uuid: c6898f49-359a-4211-b2f2-dad8af91ecf8, password: bcbc51ba0a32e30cfd675ebfe9116db2, alpn: [h3], udp-relay-mode: native, congestion-controller: bbr, sni: www.bing.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 244071 | ⚡️Telegram - t.me/SOSkeyNET, server: 179.254.94.184, port: 8444, type: tuic, uuid: c6898f49-359a-4211-b2f2-dad8af91ecf8, password: bcbc51ba0a32e30cfd675ebfe9116db2, alpn: [h3], udp-relay-mode: native, congestion-controller: bbr, sni: www.bing.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 244120 | ⚡️Telegram - t.me/LonUp_M, server: 179.254.94.184, port: 8444, type: tuic, uuid: c6898f49-359a-4211-b2f2-dad8af91ecf8, password: bcbc51ba0a32e30cfd675ebfe9116db2, alpn: [h3], udp-relay-mode: native, congestion-controller: bbr, sni: www.bing.com, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: 🚀 节点选择
     type: select
     proxies:
       - ♻️ 自动选择
       - DIRECT
-      - 222041 | ⚡️Telegram - t.me/SOSkeyNET
-      - 222090 | ⚡️Telegram - t.me/LonUp_M
+      - ❇️74@oneclickvpnkeys
+      - 244071 | ⚡️Telegram - t.me/SOSkeyNET
+      - 244120 | ⚡️Telegram - t.me/LonUp_M
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
-      - 222041 | ⚡️Telegram - t.me/SOSkeyNET
-      - 222090 | ⚡️Telegram - t.me/LonUp_M
+      - ❇️74@oneclickvpnkeys
+      - 244071 | ⚡️Telegram - t.me/SOSkeyNET
+      - 244120 | ⚡️Telegram - t.me/LonUp_M
   - name: 🌍 国外媒体
     type: select
     proxies:
       - 🚀 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - 222041 | ⚡️Telegram - t.me/SOSkeyNET
-      - 222090 | ⚡️Telegram - t.me/LonUp_M
+      - ❇️74@oneclickvpnkeys
+      - 244071 | ⚡️Telegram - t.me/SOSkeyNET
+      - 244120 | ⚡️Telegram - t.me/LonUp_M
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - 222041 | ⚡️Telegram - t.me/SOSkeyNET
-      - 222090 | ⚡️Telegram - t.me/LonUp_M
+      - ❇️74@oneclickvpnkeys
+      - 244071 | ⚡️Telegram - t.me/SOSkeyNET
+      - 244120 | ⚡️Telegram - t.me/LonUp_M
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
-      - 222041 | ⚡️Telegram - t.me/SOSkeyNET
-      - 222090 | ⚡️Telegram - t.me/LonUp_M
+      - ❇️74@oneclickvpnkeys
+      - 244071 | ⚡️Telegram - t.me/SOSkeyNET
+      - 244120 | ⚡️Telegram - t.me/LonUp_M
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - 222041 | ⚡️Telegram - t.me/SOSkeyNET
-      - 222090 | ⚡️Telegram - t.me/LonUp_M
+      - ❇️74@oneclickvpnkeys
+      - 244071 | ⚡️Telegram - t.me/SOSkeyNET
+      - 244120 | ⚡️Telegram - t.me/LonUp_M
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -79,8 +86,9 @@ proxy-groups:
       - 🚀 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - 222041 | ⚡️Telegram - t.me/SOSkeyNET
-      - 222090 | ⚡️Telegram - t.me/LonUp_M
+      - ❇️74@oneclickvpnkeys
+      - 244071 | ⚡️Telegram - t.me/SOSkeyNET
+      - 244120 | ⚡️Telegram - t.me/LonUp_M
 rules:
   - DOMAIN-SUFFIX,acl4.ssr,🎯 全球直连
   - DOMAIN-SUFFIX,ip6-localhost,🎯 全球直连

@@ -5,60 +5,60 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - {name: "@Begoo_VPN ³⁰³", server: 54.36.102.152, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: 51a6ab93-e805-4b8b-89d1-d3ab85a118ce, network: ws, ws-opts: {path: /vless-kulo}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@Begoo_VPN ³⁰²", server: 158.220.95.242, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 5980f1e1-970c-43b9-b3e8-a8ddd70ceadc, servername: www.samsung.com, host: www.samsung.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: PCm0k-SvNd00cgNuqqnbCzmwVZd5vkgX2ZLk2_qngRs, short-id: b60a93}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@Begoo_VPN ³⁰¹", server: 152.53.120.90, port: 50955, type: vless, tls: true, packet-encoding: xudp, uuid: 5ab065b0-2c7a-45a0-829d-9af9af7d8e05, path: /, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@Begoo_VPN ³⁰⁸", server: london1.herfeishoo20.com, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005, network: ws, ws-opts: {path: /, headers: {Host: varzesh3.com}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@Begoo_VPN ³⁰⁶", server: 104.18.8.111, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 42dfe11d-d01a-455d-b0e9-77abd02af7cb, servername: cf.opstk.ir, alpn: [h2%2Chttp%2F1.1], network: ws, ws-opts: {path: /, headers: {Host: cf.opstk.ir}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@Begoo_VPN ³⁰⁷", server: 168.119.97.118, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: eb5391dc-2b87-4141-9f8a-ce6956d8f979, servername: images.apple.com, host: images.apple.com, path: /, reality-opts: {public-key: PCJTnX1bXxTj1kovn7SkKDWblbYkT4NAxhbHn_0Xw3E, short-id: ef94fb929a}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: 🚀 节点选择
     type: select
     proxies:
       - ♻️ 自动选择
       - DIRECT
-      - "@Begoo_VPN ³⁰³"
-      - "@Begoo_VPN ³⁰²"
-      - "@Begoo_VPN ³⁰¹"
+      - "@Begoo_VPN ³⁰⁸"
+      - "@Begoo_VPN ³⁰⁶"
+      - "@Begoo_VPN ³⁰⁷"
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
-      - "@Begoo_VPN ³⁰³"
-      - "@Begoo_VPN ³⁰²"
-      - "@Begoo_VPN ³⁰¹"
+      - "@Begoo_VPN ³⁰⁸"
+      - "@Begoo_VPN ³⁰⁶"
+      - "@Begoo_VPN ³⁰⁷"
   - name: 🌍 国外媒体
     type: select
     proxies:
       - 🚀 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - "@Begoo_VPN ³⁰³"
-      - "@Begoo_VPN ³⁰²"
-      - "@Begoo_VPN ³⁰¹"
+      - "@Begoo_VPN ³⁰⁸"
+      - "@Begoo_VPN ³⁰⁶"
+      - "@Begoo_VPN ³⁰⁷"
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - "@Begoo_VPN ³⁰³"
-      - "@Begoo_VPN ³⁰²"
-      - "@Begoo_VPN ³⁰¹"
+      - "@Begoo_VPN ³⁰⁸"
+      - "@Begoo_VPN ³⁰⁶"
+      - "@Begoo_VPN ³⁰⁷"
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
-      - "@Begoo_VPN ³⁰³"
-      - "@Begoo_VPN ³⁰²"
-      - "@Begoo_VPN ³⁰¹"
+      - "@Begoo_VPN ³⁰⁸"
+      - "@Begoo_VPN ³⁰⁶"
+      - "@Begoo_VPN ³⁰⁷"
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - "@Begoo_VPN ³⁰³"
-      - "@Begoo_VPN ³⁰²"
-      - "@Begoo_VPN ³⁰¹"
+      - "@Begoo_VPN ³⁰⁸"
+      - "@Begoo_VPN ³⁰⁶"
+      - "@Begoo_VPN ³⁰⁷"
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -86,9 +86,9 @@ proxy-groups:
       - 🚀 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - "@Begoo_VPN ³⁰³"
-      - "@Begoo_VPN ³⁰²"
-      - "@Begoo_VPN ³⁰¹"
+      - "@Begoo_VPN ³⁰⁸"
+      - "@Begoo_VPN ³⁰⁶"
+      - "@Begoo_VPN ³⁰⁷"
 rules:
   - DOMAIN-SUFFIX,acl4.ssr,🎯 全球直连
   - DOMAIN-SUFFIX,ip6-localhost,🎯 全球直连
