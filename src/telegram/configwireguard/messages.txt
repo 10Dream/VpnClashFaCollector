@@ -1,5 +1,63 @@
 # آرشیو کانال: @configwireguard
-بروزرسانی: 2026-12-21 12:44:42 UTC
+بروزرسانی: 2026-12-21 21:33:17 UTC
+
+### 🕒 2026-12-21 19:53:02 UTC
+> ↪️ **Forwarded**
+
+خب مطمعنم تا حالا همه اسکریپت نویس یا ابزار(tool) نویس های عزیز یه  ابزار ترمینالی (CLI/TUI)با Go، Python یا node و... نوشته ان و تهش که میخواستن بدن دست کاربر اندروید، بعدش مجبور بشن بگن که:« اول termux رو از F-droid بریز، بعد pkg update بزن، بعد ازن دستور curl رو پیست کن ...»
+***👨‍🦯***
+برای حل همین دردسر و مسخره بازی، packmux رو نوشتم.
+و  packmux  یه ابزار خط فرمان (نوشته شده با Golang و فقط با یه دپندنسی) هست که بدون نیاز به گردل یا اندروید استودیو، پروژه CLI/TUI شما رو ظرف چند ثانیه(بسته به پروژه و دولوپر 
+***😂***
+) تبدیل به یک فایل apk  مستقل میکنه.
+دو روش اجرا داره:
+حالت bundled: برای باینری‌های استاتیک (Go/rust/c) بدون نیاز به اینترنت خروجی کمتر از ۲ مگ( بسته به پروژه)
+Target Sdk : 33
+حالت alpine: برای پروژه های python/node/bash با proot پچ‌شده، تو اولین اجرا Alpine linux رو بوت استرپ می‌کنه و پکیج های بدون نیاز به روت یا ترموکس بالا میاره.
+رو گوشی آندروید ۱۳ خودمم تست شده:
+اسکریپت قدیمی 
+[warpscanner ](http://GitHub.com/arshiacomplus/Warpscanner)
+(python   + icmplib + cryptography 
+***☠️***
+ +  rich)
+ رو فقط با یه فایل packmux.yaml و تغییر یک مسیر خروجی، تبدیل کردم به یک apk با حجم کمتر از 862 کیلوبایت؛ روی گوشی نصب شد، 72 پکیج الپاین رو خودش گرفت و اوکی بود.
+سه دستور تر تمیز و دولوپر فرندلی داریم:
+curl -fsSL https://raw.githubusercontent.com/arshiacomplus/packmux/main/install.sh | sh
+packmux init
+packmux build
+اگه مشکلی تو استفاده داشتید خیلی تمیز و شیک بدید به ai براتون پکش کنه پکیج ام خیلی سبکه دو سوته حله به ریپو skill.Md و 
+[agents.MD](http://agents.MD/)
+ و فایل های مورد نیاز ai ها ام اد میکنم خواستید از اون برای پک کردن استفاده کنید 
+خیلی راحت متوجه بشن و درگیر نشید الکی
+سورس و دمو و ریلیز ها(v0.3.0):
+[GitHub.com/arshiacomplus/packmux](http://GitHub.com/arshiacomplus/packmux)
+پ.ن: اگه روی دستگاه دیگه ام( مخصوصا اندروید ۱۴ و ۱۵) تست کردید یا ایده ای داشتید بگید، خوشحال میشم یه فیدبیکی چیزی بهم بدید
+***❤️***
+﻿
+[@acplus_channel](https://t.me/acplus_channel)
+[@arshiacomplus](https://t.me/arshiacomplus)
+
+---
+
+### 🕒 2026-12-21 15:49:01 UTC
+پل ArgoVPN
+-----BEGIN ARGO VPN BRIDGE BLOCK-----
+eNoNzMFugjAYAOB36XUepAtMTDgoQykBls7gkFtpK/udBUehWBbffd6/fH/IyF5D
+16K1s0A3Zq8dE2iNpE0mrvxljXNTh8QjPxGkYTJXZYKrksAHJIrFx57jZjxhfyAw
+Ad/7Vjxt/k7nMw0CtEAampYNYy+fZRYVIQk7JaiuvCkvXFeZ2o2thvbtNb2XQprv
+8nL6LH4tpbvzbQPRZvyqDhBn+Cpe9MrxajYfuPRtujW6GbJUATWjw5zivuMBevwD
+qLdFWQ==
+-----END ARGO VPN BRIDGE BLOCK-----
+-----BEGIN ARGO VPN BRIDGE BLOCK-----
+eJwNzLsOgjAUANB/6aoDkghi4mCANJdYFeMDupUCelFbU5CX
+8d91Pzkf0hamRq3IcjYlLzE8tMjJkhRD1MmnZ2X2ts18cOAe
+4saPRp5ENk8AdxgpQXuTU/lOba8B7FBSb8j/dhvEYxmvVmRK
+arwq0bxN8S9ZmPoQ+72pQIrAKPtglbV1ZonoH/BU+/m+dibW
+0dAXNW7CFmUHtzU0spoLbkKheXHiuIgvs83l6B5SJZluYXRw
+ouUgK8bI9weZX0Tn
+-----END ARGO VPN BRIDGE BLOCK-----
+
+---
 
 ### 🕒 2026-12-21 11:45:22 UTC
 ***😊***
