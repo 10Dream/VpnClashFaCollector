@@ -465,16 +465,13 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: "@ConfigX2ray 9", server: iippp.kingmna.com, port: 443, type: trojan, password: A4sQa31D5CAaCPUwgRl81w, sni: cdn.akamai.steamstatic.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@ConfigX2ray 6", server: iippp.kingmna.com, port: 443, type: trojan, password: A4sQa31D5CAaCPUwgRl81w, sni: cdn.akamai.steamstatic.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@ConfigX2ray 7", server: iippp.kingmna.com, port: 443, type: trojan, password: A4sQa31D5CAaCPUwgRl81w, sni: cdn.akamai.steamstatic.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@ConfigX2ray 5", server: iippp.kingmna.com, port: 443, type: trojan, password: A4sQa31D5CAaCPUwgRl81w, sni: cdn.akamai.steamstatic.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@ConfigX2ray 8", server: iippp.kingmna.com, port: 443, type: trojan, password: A4sQa31D5CAaCPUwgRl81w, sni: cdn.akamai.steamstatic.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@ConfigX2ray 4", server: mvn.kakeroo.ir, port: 443, type: trojan, password: A4sQa31D5CAaCPUwgRl81w, sni: cdn.akamai.steamstatic.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@ConfigX2ray 2", server: mvn.kakeroo.ir, port: 443, type: trojan, password: A4sQa31D5CAaCPUwgRl81w, sni: cdn.akamai.steamstatic.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@ConfigX2ray 3", server: mvn.kakeroo.ir, port: 443, type: trojan, password: A4sQa31D5CAaCPUwgRl81w, sni: cdn.akamai.steamstatic.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@ConfigX2ray 1", server: mvn.kakeroo.ir, port: 443, type: trojan, password: A4sQa31D5CAaCPUwgRl81w, sni: cdn.akamai.steamstatic.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@ConfigX2ray 3 2", server: mvn.kakeroo.ir, port: 443, type: trojan, password: A4sQa31D5CAaCPUwgRl81w, sni: cdn.akamai.steamstatic.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 13", server: ipfaast1.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 10", server: ipfaast1.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 11", server: ipfaast2.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 12", server: ipfaast2.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 14", server: ipfaast2.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 9", server: 217.216.242.7, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 3", server: 81.22.36.16, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -491,48 +488,39 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
+      - "@ConfigX2ray 13"
+      - "@ConfigX2ray 10"
+      - "@ConfigX2ray 11"
+      - "@ConfigX2ray 12"
+      - "@ConfigX2ray 14"
       - "@ConfigX2ray 9"
-      - "@ConfigX2ray 6"
-      - "@ConfigX2ray 7"
-      - "@ConfigX2ray 5"
-      - "@ConfigX2ray 8"
-      - "@ConfigX2ray 4"
-      - "@ConfigX2ray 2"
       - "@ConfigX2ray 3"
-      - "@ConfigX2ray 1"
-      - "@ConfigX2ray 3 2"
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     tolerance: 50
     proxies:
+      - "@ConfigX2ray 13"
+      - "@ConfigX2ray 10"
+      - "@ConfigX2ray 11"
+      - "@ConfigX2ray 12"
+      - "@ConfigX2ray 14"
       - "@ConfigX2ray 9"
-      - "@ConfigX2ray 6"
-      - "@ConfigX2ray 7"
-      - "@ConfigX2ray 5"
-      - "@ConfigX2ray 8"
-      - "@ConfigX2ray 4"
-      - "@ConfigX2ray 2"
       - "@ConfigX2ray 3"
-      - "@ConfigX2ray 1"
-      - "@ConfigX2ray 3 2"
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 50
     proxies:
+      - "@ConfigX2ray 13"
+      - "@ConfigX2ray 10"
+      - "@ConfigX2ray 11"
+      - "@ConfigX2ray 12"
+      - "@ConfigX2ray 14"
       - "@ConfigX2ray 9"
-      - "@ConfigX2ray 6"
-      - "@ConfigX2ray 7"
-      - "@ConfigX2ray 5"
-      - "@ConfigX2ray 8"
-      - "@ConfigX2ray 4"
-      - "@ConfigX2ray 2"
       - "@ConfigX2ray 3"
-      - "@ConfigX2ray 1"
-      - "@ConfigX2ray 3 2"
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -548,48 +536,39 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - "@ConfigX2ray 13"
+      - "@ConfigX2ray 10"
+      - "@ConfigX2ray 11"
+      - "@ConfigX2ray 12"
+      - "@ConfigX2ray 14"
       - "@ConfigX2ray 9"
-      - "@ConfigX2ray 6"
-      - "@ConfigX2ray 7"
-      - "@ConfigX2ray 5"
-      - "@ConfigX2ray 8"
-      - "@ConfigX2ray 4"
-      - "@ConfigX2ray 2"
       - "@ConfigX2ray 3"
-      - "@ConfigX2ray 1"
-      - "@ConfigX2ray 3 2"
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - "@ConfigX2ray 13"
+      - "@ConfigX2ray 10"
+      - "@ConfigX2ray 11"
+      - "@ConfigX2ray 12"
+      - "@ConfigX2ray 14"
       - "@ConfigX2ray 9"
-      - "@ConfigX2ray 6"
-      - "@ConfigX2ray 7"
-      - "@ConfigX2ray 5"
-      - "@ConfigX2ray 8"
-      - "@ConfigX2ray 4"
-      - "@ConfigX2ray 2"
       - "@ConfigX2ray 3"
-      - "@ConfigX2ray 1"
-      - "@ConfigX2ray 3 2"
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - "@ConfigX2ray 13"
+      - "@ConfigX2ray 10"
+      - "@ConfigX2ray 11"
+      - "@ConfigX2ray 12"
+      - "@ConfigX2ray 14"
       - "@ConfigX2ray 9"
-      - "@ConfigX2ray 6"
-      - "@ConfigX2ray 7"
-      - "@ConfigX2ray 5"
-      - "@ConfigX2ray 8"
-      - "@ConfigX2ray 4"
-      - "@ConfigX2ray 2"
       - "@ConfigX2ray 3"
-      - "@ConfigX2ray 1"
-      - "@ConfigX2ray 3 2"
   - name: دانلود منیجر 📥
     type: select
     proxies:

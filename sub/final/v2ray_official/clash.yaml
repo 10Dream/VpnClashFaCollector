@@ -465,16 +465,64 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: "***⚡***@V2ray_official", server: 193.29.139.235, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, udp: true, tfo: false}
-  - {name: "***⚡***@V2ray_official 2", server: 185.215.132.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
-  - {name: "***⚡***@V2ray_official 3", server: 47.253.226.114, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413, servername: www.cloudflare.com, host: www.cloudflare.com, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "***⚡***@V2ray_official 4", server: cloud-de04.dynv6.net, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd, servername: tradingview.com, host: tradingview.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38, short-id: 8f3c6e2a1b5d4f09}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "***⚡***@V2ray_official 5", server: 51.158.206.34, port: 23576, type: vless, tls: true, packet-encoding: xudp, uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5, servername: fuck.rkn, host: fuck.rkn, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s, short-id: 01}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "***⚡***@V2ray_official 6", server: 62.210.91.10, port: 23576, type: vless, tls: true, packet-encoding: xudp, uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5, servername: fuck.rkn, host: fuck.rkn, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s, short-id: 01}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "***⚡***@V2ray_official 7", server: ultra.yaghoote-sorkh.ir, port: 5601, type: vless, tls: true, packet-encoding: xudp, uuid: 596604ed-d207-4fa6-be66-3a5100c69fb1, host: tgju.org, path: /, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "***⚡***@V2ray_official 8", server: 178.83.209.106, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "***⚡***@V2ray_official 9", server: 43.165.5.27, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 7c179faf-f0cb-4472-b5be-7682a23707b4, servername: www.microsoft.com, host: www.microsoft.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: FtcYfXkdV1DuKXGGbG_UbJmyq1Pf1skJ_0g3DIOZARU, short-id: 2f259235}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "***⚡***@V2ray_official 10", server: leviko-tr0870.shopingggg.ir, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: c297349a-02e0-435e-99e9-d6364cba6afd, host: play.googleapis.com%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET, path: /, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official", server: 35.156.124.126, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 2", server: 3.9.132.224, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 3", server: 34.243.61.14, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: fm8CL5jyZM9rt9PW1BLZjVQUvhtm5fZo0v9bFn4EYwg=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 4", server: 108.129.170.145, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: wZz7goSzOWaLvfTMtXcfkCmsXpRJA60yl6Reo8UzKMo=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 5", server: 54.195.167.96, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: v97Hz5ediHp2BrJcq5Vknn10Xw6w/Lz/q7xQ3+/mCj8=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 6", server: 85.133.230.12, port: 8080, type: ss, cipher: 2022-blake3-aes-128-gcm, password: 2h2sVz3hkzbMykbD9hduOA==:Qi9/tEud0+4LX8L9en6rIQ==, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 7", server: 174.140.226.228, port: 45341, type: ss, cipher: chacha20-ietf-poly1305, password: 8Xv8eT5THS7ciPUVPrrT6TbhQkJPp1VjN2Bm2qnCQFbpwJAA2HrBkWDK9k5oaAYipzDT3EpvXWQB2hzPLhW28Y1Esq1bkY2v, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 8", server: wiki.funnyzauber.monster, port: 45341, type: ss, cipher: chacha20-ietf-poly1305, password: 8Xv8eT5THS7ciPUVPrrT6TbhQkJPp1VjN2Bm2qnCQFbpwJAA2HrBkWDK9k5oaAYipzDT3EpvXWQB2hzPLhW28Y1Esq1bkY2v, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 9", server: muivpn1.iyooz.ir, port: 1080, type: ss, cipher: chacha20-ietf-poly1305, password: wESMQQdpdFbSD7eysPd6rpnAV_k-1eFU, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 10", server: 20.238.68.98, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: JAtY5Wbs6LywMFwH, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official", server: 20.238.68.98, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: JAtY5Wbs6LywMFwH, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 2", server: 82.38.31.178, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 11", server: 82.38.31.185, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 3", server: 82.38.31.185, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 4", server: 82.38.31.195, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 12", server: 82.38.31.199, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 13", server: 82.38.31.200, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 14", server: 82.38.31.206, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 15", server: 82.38.31.210, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 16", server: 82.38.31.214, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 17", server: 109.104.152.86, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 18", server: 140.150.199.26, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 19", server: 148.72.132.154, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 20", server: 149.50.214.2, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 21", server: 158.173.197.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 22", server: 172.99.189.35, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 23", server: 178.83.209.171, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 24", server: 178.83.209.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 25", server: 178.83.209.90, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 26", server: 185.116.172.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 27", server: 185.204.92.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 28", server: 188.221.171.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 29", server: 202.50.253.144, port: 2999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 30", server: 202.50.253.20, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 31", server: 38.91.101.201, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 32", server: 87.82.61.108, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 33", server: 87.82.61.117, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 34", server: 139.162.177.117, port: 443, type: ss, cipher: xchacha20-ietf-poly1305, password: 51orupeuajr3e7jf, udp: true, tfo: false}
+  - {name: "***⚡***@V2ray_official 35", server: 139.162.177.117, port: 8443, type: ss, cipher: xchacha20-ietf-poly1305, password: 51orupeuajr3e7jf, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 5", server: tr.subscriptionservice.ir, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 1a7f0bc2-ffcd-4782-b340-d8495ebd9544, host: play.googleapis.com, path: /, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 6", server: 144.31.179.112, port: 2053, type: vless, tls: true, packet-encoding: xudp, uuid: 3be8be9d-5afc-481b-966f-ab683914ce59, servername: www.samsung.com, host: www.samsung.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y, short-id: cc981b746a300649}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 7", server: 51.158.206.26, port: 23576, type: vless, tls: true, packet-encoding: xudp, uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5, servername: fuck.rkn, host: fuck.rkn, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 8", server: 51.158.206.34, port: 23576, type: vless, tls: true, packet-encoding: xudp, uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5, servername: fuck.rkn, host: fuck.rkn, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 9", server: 62.210.91.10, port: 23576, type: vless, tls: true, packet-encoding: xudp, uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5, servername: fuck.rkn, host: fuck.rkn, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s, short-id: 01}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 10", server: 121.127.34.133, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 4b0f681b-16c7-449e-a9f3-e2fda6690633, servername: addons.mozilla.org, host: addons.mozilla.org, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: QLR3FNBXTQ2Qx3jI29Vukzt1oyVWaEMZ6FI-Ch9711s, short-id: 1008dc7c}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 11", server: 104.247.222.25, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 12", server: 178.92.58.16, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 13", server: 185.164.175.52, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 14", server: 185.222.203.16, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 15", server: 64.204.147.115, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 16", server: 82.110.60.88, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 17", server: 82.152.192.176, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 18", server: 82.153.62.134, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 19", server: 87.229.35.16, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 20", server: leviko-it4516.shopingggg.ir, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 21", server: beta.altheora.ir, port: 57766, type: vless, tls: true, packet-encoding: xudp, uuid: bc880cb4-fae7-4165-96b4-51562c061fd6, servername: aparat.com, host: aparat.com, path: /, reality-opts: {public-key: EjtAFeuCZs8FPJsuEJfi-VcYgoc2NuketXwfPloraik, short-id: c28e2cf08428af00}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "***🚀***@V2ray_official 22", server: login.arakphone.ir, port: 12747, type: vless, tls: true, packet-encoding: xudp, uuid: bc880cb4-fae7-4165-96b4-51562c061fd6, servername: aparat.com, host: aparat.com, path: /, reality-opts: {public-key: jOcnKzEZiNZVu3NkqdOKf_fLFpiibRSZqBewuVHxuAo, short-id: b82cb7a6aa98abc6}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@V2ray_official", server: 67.220.95.3, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: www.searchnationwidecareerchangehelperandguidancetoday.com, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -501,6 +549,54 @@ proxy-groups:
       - "***⚡***@V2ray_official 8"
       - "***⚡***@V2ray_official 9"
       - "***⚡***@V2ray_official 10"
+      - "***🚀***@V2ray_official"
+      - "***🚀***@V2ray_official 2"
+      - "***⚡***@V2ray_official 11"
+      - "***🚀***@V2ray_official 3"
+      - "***🚀***@V2ray_official 4"
+      - "***⚡***@V2ray_official 12"
+      - "***⚡***@V2ray_official 13"
+      - "***⚡***@V2ray_official 14"
+      - "***⚡***@V2ray_official 15"
+      - "***⚡***@V2ray_official 16"
+      - "***⚡***@V2ray_official 17"
+      - "***⚡***@V2ray_official 18"
+      - "***⚡***@V2ray_official 19"
+      - "***⚡***@V2ray_official 20"
+      - "***⚡***@V2ray_official 21"
+      - "***⚡***@V2ray_official 22"
+      - "***⚡***@V2ray_official 23"
+      - "***⚡***@V2ray_official 24"
+      - "***⚡***@V2ray_official 25"
+      - "***⚡***@V2ray_official 26"
+      - "***⚡***@V2ray_official 27"
+      - "***⚡***@V2ray_official 28"
+      - "***⚡***@V2ray_official 29"
+      - "***⚡***@V2ray_official 30"
+      - "***⚡***@V2ray_official 31"
+      - "***⚡***@V2ray_official 32"
+      - "***⚡***@V2ray_official 33"
+      - "***⚡***@V2ray_official 34"
+      - "***⚡***@V2ray_official 35"
+      - "***🚀***@V2ray_official 5"
+      - "***🚀***@V2ray_official 6"
+      - "***🚀***@V2ray_official 7"
+      - "***🚀***@V2ray_official 8"
+      - "***🚀***@V2ray_official 9"
+      - "***🚀***@V2ray_official 10"
+      - "***🚀***@V2ray_official 11"
+      - "***🚀***@V2ray_official 12"
+      - "***🚀***@V2ray_official 13"
+      - "***🚀***@V2ray_official 14"
+      - "***🚀***@V2ray_official 15"
+      - "***🚀***@V2ray_official 16"
+      - "***🚀***@V2ray_official 17"
+      - "***🚀***@V2ray_official 18"
+      - "***🚀***@V2ray_official 19"
+      - "***🚀***@V2ray_official 20"
+      - "***🚀***@V2ray_official 21"
+      - "***🚀***@V2ray_official 22"
+      - "@V2ray_official"
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
@@ -517,6 +613,54 @@ proxy-groups:
       - "***⚡***@V2ray_official 8"
       - "***⚡***@V2ray_official 9"
       - "***⚡***@V2ray_official 10"
+      - "***🚀***@V2ray_official"
+      - "***🚀***@V2ray_official 2"
+      - "***⚡***@V2ray_official 11"
+      - "***🚀***@V2ray_official 3"
+      - "***🚀***@V2ray_official 4"
+      - "***⚡***@V2ray_official 12"
+      - "***⚡***@V2ray_official 13"
+      - "***⚡***@V2ray_official 14"
+      - "***⚡***@V2ray_official 15"
+      - "***⚡***@V2ray_official 16"
+      - "***⚡***@V2ray_official 17"
+      - "***⚡***@V2ray_official 18"
+      - "***⚡***@V2ray_official 19"
+      - "***⚡***@V2ray_official 20"
+      - "***⚡***@V2ray_official 21"
+      - "***⚡***@V2ray_official 22"
+      - "***⚡***@V2ray_official 23"
+      - "***⚡***@V2ray_official 24"
+      - "***⚡***@V2ray_official 25"
+      - "***⚡***@V2ray_official 26"
+      - "***⚡***@V2ray_official 27"
+      - "***⚡***@V2ray_official 28"
+      - "***⚡***@V2ray_official 29"
+      - "***⚡***@V2ray_official 30"
+      - "***⚡***@V2ray_official 31"
+      - "***⚡***@V2ray_official 32"
+      - "***⚡***@V2ray_official 33"
+      - "***⚡***@V2ray_official 34"
+      - "***⚡***@V2ray_official 35"
+      - "***🚀***@V2ray_official 5"
+      - "***🚀***@V2ray_official 6"
+      - "***🚀***@V2ray_official 7"
+      - "***🚀***@V2ray_official 8"
+      - "***🚀***@V2ray_official 9"
+      - "***🚀***@V2ray_official 10"
+      - "***🚀***@V2ray_official 11"
+      - "***🚀***@V2ray_official 12"
+      - "***🚀***@V2ray_official 13"
+      - "***🚀***@V2ray_official 14"
+      - "***🚀***@V2ray_official 15"
+      - "***🚀***@V2ray_official 16"
+      - "***🚀***@V2ray_official 17"
+      - "***🚀***@V2ray_official 18"
+      - "***🚀***@V2ray_official 19"
+      - "***🚀***@V2ray_official 20"
+      - "***🚀***@V2ray_official 21"
+      - "***🚀***@V2ray_official 22"
+      - "@V2ray_official"
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
@@ -533,6 +677,54 @@ proxy-groups:
       - "***⚡***@V2ray_official 8"
       - "***⚡***@V2ray_official 9"
       - "***⚡***@V2ray_official 10"
+      - "***🚀***@V2ray_official"
+      - "***🚀***@V2ray_official 2"
+      - "***⚡***@V2ray_official 11"
+      - "***🚀***@V2ray_official 3"
+      - "***🚀***@V2ray_official 4"
+      - "***⚡***@V2ray_official 12"
+      - "***⚡***@V2ray_official 13"
+      - "***⚡***@V2ray_official 14"
+      - "***⚡***@V2ray_official 15"
+      - "***⚡***@V2ray_official 16"
+      - "***⚡***@V2ray_official 17"
+      - "***⚡***@V2ray_official 18"
+      - "***⚡***@V2ray_official 19"
+      - "***⚡***@V2ray_official 20"
+      - "***⚡***@V2ray_official 21"
+      - "***⚡***@V2ray_official 22"
+      - "***⚡***@V2ray_official 23"
+      - "***⚡***@V2ray_official 24"
+      - "***⚡***@V2ray_official 25"
+      - "***⚡***@V2ray_official 26"
+      - "***⚡***@V2ray_official 27"
+      - "***⚡***@V2ray_official 28"
+      - "***⚡***@V2ray_official 29"
+      - "***⚡***@V2ray_official 30"
+      - "***⚡***@V2ray_official 31"
+      - "***⚡***@V2ray_official 32"
+      - "***⚡***@V2ray_official 33"
+      - "***⚡***@V2ray_official 34"
+      - "***⚡***@V2ray_official 35"
+      - "***🚀***@V2ray_official 5"
+      - "***🚀***@V2ray_official 6"
+      - "***🚀***@V2ray_official 7"
+      - "***🚀***@V2ray_official 8"
+      - "***🚀***@V2ray_official 9"
+      - "***🚀***@V2ray_official 10"
+      - "***🚀***@V2ray_official 11"
+      - "***🚀***@V2ray_official 12"
+      - "***🚀***@V2ray_official 13"
+      - "***🚀***@V2ray_official 14"
+      - "***🚀***@V2ray_official 15"
+      - "***🚀***@V2ray_official 16"
+      - "***🚀***@V2ray_official 17"
+      - "***🚀***@V2ray_official 18"
+      - "***🚀***@V2ray_official 19"
+      - "***🚀***@V2ray_official 20"
+      - "***🚀***@V2ray_official 21"
+      - "***🚀***@V2ray_official 22"
+      - "@V2ray_official"
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -558,6 +750,54 @@ proxy-groups:
       - "***⚡***@V2ray_official 8"
       - "***⚡***@V2ray_official 9"
       - "***⚡***@V2ray_official 10"
+      - "***🚀***@V2ray_official"
+      - "***🚀***@V2ray_official 2"
+      - "***⚡***@V2ray_official 11"
+      - "***🚀***@V2ray_official 3"
+      - "***🚀***@V2ray_official 4"
+      - "***⚡***@V2ray_official 12"
+      - "***⚡***@V2ray_official 13"
+      - "***⚡***@V2ray_official 14"
+      - "***⚡***@V2ray_official 15"
+      - "***⚡***@V2ray_official 16"
+      - "***⚡***@V2ray_official 17"
+      - "***⚡***@V2ray_official 18"
+      - "***⚡***@V2ray_official 19"
+      - "***⚡***@V2ray_official 20"
+      - "***⚡***@V2ray_official 21"
+      - "***⚡***@V2ray_official 22"
+      - "***⚡***@V2ray_official 23"
+      - "***⚡***@V2ray_official 24"
+      - "***⚡***@V2ray_official 25"
+      - "***⚡***@V2ray_official 26"
+      - "***⚡***@V2ray_official 27"
+      - "***⚡***@V2ray_official 28"
+      - "***⚡***@V2ray_official 29"
+      - "***⚡***@V2ray_official 30"
+      - "***⚡***@V2ray_official 31"
+      - "***⚡***@V2ray_official 32"
+      - "***⚡***@V2ray_official 33"
+      - "***⚡***@V2ray_official 34"
+      - "***⚡***@V2ray_official 35"
+      - "***🚀***@V2ray_official 5"
+      - "***🚀***@V2ray_official 6"
+      - "***🚀***@V2ray_official 7"
+      - "***🚀***@V2ray_official 8"
+      - "***🚀***@V2ray_official 9"
+      - "***🚀***@V2ray_official 10"
+      - "***🚀***@V2ray_official 11"
+      - "***🚀***@V2ray_official 12"
+      - "***🚀***@V2ray_official 13"
+      - "***🚀***@V2ray_official 14"
+      - "***🚀***@V2ray_official 15"
+      - "***🚀***@V2ray_official 16"
+      - "***🚀***@V2ray_official 17"
+      - "***🚀***@V2ray_official 18"
+      - "***🚀***@V2ray_official 19"
+      - "***🚀***@V2ray_official 20"
+      - "***🚀***@V2ray_official 21"
+      - "***🚀***@V2ray_official 22"
+      - "@V2ray_official"
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
@@ -574,6 +814,54 @@ proxy-groups:
       - "***⚡***@V2ray_official 8"
       - "***⚡***@V2ray_official 9"
       - "***⚡***@V2ray_official 10"
+      - "***🚀***@V2ray_official"
+      - "***🚀***@V2ray_official 2"
+      - "***⚡***@V2ray_official 11"
+      - "***🚀***@V2ray_official 3"
+      - "***🚀***@V2ray_official 4"
+      - "***⚡***@V2ray_official 12"
+      - "***⚡***@V2ray_official 13"
+      - "***⚡***@V2ray_official 14"
+      - "***⚡***@V2ray_official 15"
+      - "***⚡***@V2ray_official 16"
+      - "***⚡***@V2ray_official 17"
+      - "***⚡***@V2ray_official 18"
+      - "***⚡***@V2ray_official 19"
+      - "***⚡***@V2ray_official 20"
+      - "***⚡***@V2ray_official 21"
+      - "***⚡***@V2ray_official 22"
+      - "***⚡***@V2ray_official 23"
+      - "***⚡***@V2ray_official 24"
+      - "***⚡***@V2ray_official 25"
+      - "***⚡***@V2ray_official 26"
+      - "***⚡***@V2ray_official 27"
+      - "***⚡***@V2ray_official 28"
+      - "***⚡***@V2ray_official 29"
+      - "***⚡***@V2ray_official 30"
+      - "***⚡***@V2ray_official 31"
+      - "***⚡***@V2ray_official 32"
+      - "***⚡***@V2ray_official 33"
+      - "***⚡***@V2ray_official 34"
+      - "***⚡***@V2ray_official 35"
+      - "***🚀***@V2ray_official 5"
+      - "***🚀***@V2ray_official 6"
+      - "***🚀***@V2ray_official 7"
+      - "***🚀***@V2ray_official 8"
+      - "***🚀***@V2ray_official 9"
+      - "***🚀***@V2ray_official 10"
+      - "***🚀***@V2ray_official 11"
+      - "***🚀***@V2ray_official 12"
+      - "***🚀***@V2ray_official 13"
+      - "***🚀***@V2ray_official 14"
+      - "***🚀***@V2ray_official 15"
+      - "***🚀***@V2ray_official 16"
+      - "***🚀***@V2ray_official 17"
+      - "***🚀***@V2ray_official 18"
+      - "***🚀***@V2ray_official 19"
+      - "***🚀***@V2ray_official 20"
+      - "***🚀***@V2ray_official 21"
+      - "***🚀***@V2ray_official 22"
+      - "@V2ray_official"
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
@@ -590,6 +878,54 @@ proxy-groups:
       - "***⚡***@V2ray_official 8"
       - "***⚡***@V2ray_official 9"
       - "***⚡***@V2ray_official 10"
+      - "***🚀***@V2ray_official"
+      - "***🚀***@V2ray_official 2"
+      - "***⚡***@V2ray_official 11"
+      - "***🚀***@V2ray_official 3"
+      - "***🚀***@V2ray_official 4"
+      - "***⚡***@V2ray_official 12"
+      - "***⚡***@V2ray_official 13"
+      - "***⚡***@V2ray_official 14"
+      - "***⚡***@V2ray_official 15"
+      - "***⚡***@V2ray_official 16"
+      - "***⚡***@V2ray_official 17"
+      - "***⚡***@V2ray_official 18"
+      - "***⚡***@V2ray_official 19"
+      - "***⚡***@V2ray_official 20"
+      - "***⚡***@V2ray_official 21"
+      - "***⚡***@V2ray_official 22"
+      - "***⚡***@V2ray_official 23"
+      - "***⚡***@V2ray_official 24"
+      - "***⚡***@V2ray_official 25"
+      - "***⚡***@V2ray_official 26"
+      - "***⚡***@V2ray_official 27"
+      - "***⚡***@V2ray_official 28"
+      - "***⚡***@V2ray_official 29"
+      - "***⚡***@V2ray_official 30"
+      - "***⚡***@V2ray_official 31"
+      - "***⚡***@V2ray_official 32"
+      - "***⚡***@V2ray_official 33"
+      - "***⚡***@V2ray_official 34"
+      - "***⚡***@V2ray_official 35"
+      - "***🚀***@V2ray_official 5"
+      - "***🚀***@V2ray_official 6"
+      - "***🚀***@V2ray_official 7"
+      - "***🚀***@V2ray_official 8"
+      - "***🚀***@V2ray_official 9"
+      - "***🚀***@V2ray_official 10"
+      - "***🚀***@V2ray_official 11"
+      - "***🚀***@V2ray_official 12"
+      - "***🚀***@V2ray_official 13"
+      - "***🚀***@V2ray_official 14"
+      - "***🚀***@V2ray_official 15"
+      - "***🚀***@V2ray_official 16"
+      - "***🚀***@V2ray_official 17"
+      - "***🚀***@V2ray_official 18"
+      - "***🚀***@V2ray_official 19"
+      - "***🚀***@V2ray_official 20"
+      - "***🚀***@V2ray_official 21"
+      - "***🚀***@V2ray_official 22"
+      - "@V2ray_official"
   - name: دانلود منیجر 📥
     type: select
     proxies:

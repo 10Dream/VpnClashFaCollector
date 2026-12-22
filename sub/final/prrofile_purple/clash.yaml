@@ -465,16 +465,15 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: "@prrofile_purple (تلگرام)", server: 3.254.102.136, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=, udp: true, tfo: false}
-  - {name: "@prrofile_purple (تلگرام)***🏖***", server: 13.40.45.212, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=, udp: true, tfo: false}
-  - {name: "@prrofile_purple (تلگرام)***🏜***", server: 3.9.165.141, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=, udp: true, tfo: false}
-  - {name: "@prrofile_purple (تلگرام)***🏝***", server: 35.177.5.130, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=, udp: true, tfo: false}
-  - {name: "@prrofile_purple (تلگرام)***🏩***", server: 152.233.20.225, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
-  - {name: "@prrofile_purple (تلگرام)***🎠***", server: 178.93.212.189, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
-  - {name: "@prrofile_purple (تلگرام)***💒***", server: 38.22.17.231, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
-  - {name: "@prrofile_purple (تلگرام)***🏔***", server: 79.127.184.118, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
-  - {name: "@prrofile_purple (تلگرام)***🗼***", server: 89.222.112.197, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
-  - {name: "@prrofile_purple (تلگرام)***🏕***", server: 93.177.115.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)***🟢***", server: 140.150.199.26, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)***🔵***", server: 148.72.132.154, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)***⚫️***", server: 151.242.31.126, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)***⚪️***", server: 151.247.88.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)***🟣***", server: 178.83.209.171, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)***🔴***", server: 185.116.172.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)***🟠***", server: 185.204.92.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)***🟡***", server: 38.91.101.201, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)", server: Zero-dawn-ger2.velnux.ir, port: 2091, type: vless, tls: true, packet-encoding: xudp, uuid: 76603821-674f-4381-9cac-6c1d69d01d76, host: dynu.com, path: /, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -491,48 +490,45 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
+      - "@prrofile_purple (تلگرام)***🟢***"
+      - "@prrofile_purple (تلگرام)***🔵***"
+      - "@prrofile_purple (تلگرام)***⚫️***"
+      - "@prrofile_purple (تلگرام)***⚪️***"
+      - "@prrofile_purple (تلگرام)***🟣***"
+      - "@prrofile_purple (تلگرام)***🔴***"
+      - "@prrofile_purple (تلگرام)***🟠***"
+      - "@prrofile_purple (تلگرام)***🟡***"
       - "@prrofile_purple (تلگرام)"
-      - "@prrofile_purple (تلگرام)***🏖***"
-      - "@prrofile_purple (تلگرام)***🏜***"
-      - "@prrofile_purple (تلگرام)***🏝***"
-      - "@prrofile_purple (تلگرام)***🏩***"
-      - "@prrofile_purple (تلگرام)***🎠***"
-      - "@prrofile_purple (تلگرام)***💒***"
-      - "@prrofile_purple (تلگرام)***🏔***"
-      - "@prrofile_purple (تلگرام)***🗼***"
-      - "@prrofile_purple (تلگرام)***🏕***"
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     tolerance: 50
     proxies:
+      - "@prrofile_purple (تلگرام)***🟢***"
+      - "@prrofile_purple (تلگرام)***🔵***"
+      - "@prrofile_purple (تلگرام)***⚫️***"
+      - "@prrofile_purple (تلگرام)***⚪️***"
+      - "@prrofile_purple (تلگرام)***🟣***"
+      - "@prrofile_purple (تلگرام)***🔴***"
+      - "@prrofile_purple (تلگرام)***🟠***"
+      - "@prrofile_purple (تلگرام)***🟡***"
       - "@prrofile_purple (تلگرام)"
-      - "@prrofile_purple (تلگرام)***🏖***"
-      - "@prrofile_purple (تلگرام)***🏜***"
-      - "@prrofile_purple (تلگرام)***🏝***"
-      - "@prrofile_purple (تلگرام)***🏩***"
-      - "@prrofile_purple (تلگرام)***🎠***"
-      - "@prrofile_purple (تلگرام)***💒***"
-      - "@prrofile_purple (تلگرام)***🏔***"
-      - "@prrofile_purple (تلگرام)***🗼***"
-      - "@prrofile_purple (تلگرام)***🏕***"
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 50
     proxies:
+      - "@prrofile_purple (تلگرام)***🟢***"
+      - "@prrofile_purple (تلگرام)***🔵***"
+      - "@prrofile_purple (تلگرام)***⚫️***"
+      - "@prrofile_purple (تلگرام)***⚪️***"
+      - "@prrofile_purple (تلگرام)***🟣***"
+      - "@prrofile_purple (تلگرام)***🔴***"
+      - "@prrofile_purple (تلگرام)***🟠***"
+      - "@prrofile_purple (تلگرام)***🟡***"
       - "@prrofile_purple (تلگرام)"
-      - "@prrofile_purple (تلگرام)***🏖***"
-      - "@prrofile_purple (تلگرام)***🏜***"
-      - "@prrofile_purple (تلگرام)***🏝***"
-      - "@prrofile_purple (تلگرام)***🏩***"
-      - "@prrofile_purple (تلگرام)***🎠***"
-      - "@prrofile_purple (تلگرام)***💒***"
-      - "@prrofile_purple (تلگرام)***🏔***"
-      - "@prrofile_purple (تلگرام)***🗼***"
-      - "@prrofile_purple (تلگرام)***🏕***"
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -548,48 +544,45 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - "@prrofile_purple (تلگرام)***🟢***"
+      - "@prrofile_purple (تلگرام)***🔵***"
+      - "@prrofile_purple (تلگرام)***⚫️***"
+      - "@prrofile_purple (تلگرام)***⚪️***"
+      - "@prrofile_purple (تلگرام)***🟣***"
+      - "@prrofile_purple (تلگرام)***🔴***"
+      - "@prrofile_purple (تلگرام)***🟠***"
+      - "@prrofile_purple (تلگرام)***🟡***"
       - "@prrofile_purple (تلگرام)"
-      - "@prrofile_purple (تلگرام)***🏖***"
-      - "@prrofile_purple (تلگرام)***🏜***"
-      - "@prrofile_purple (تلگرام)***🏝***"
-      - "@prrofile_purple (تلگرام)***🏩***"
-      - "@prrofile_purple (تلگرام)***🎠***"
-      - "@prrofile_purple (تلگرام)***💒***"
-      - "@prrofile_purple (تلگرام)***🏔***"
-      - "@prrofile_purple (تلگرام)***🗼***"
-      - "@prrofile_purple (تلگرام)***🏕***"
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - "@prrofile_purple (تلگرام)***🟢***"
+      - "@prrofile_purple (تلگرام)***🔵***"
+      - "@prrofile_purple (تلگرام)***⚫️***"
+      - "@prrofile_purple (تلگرام)***⚪️***"
+      - "@prrofile_purple (تلگرام)***🟣***"
+      - "@prrofile_purple (تلگرام)***🔴***"
+      - "@prrofile_purple (تلگرام)***🟠***"
+      - "@prrofile_purple (تلگرام)***🟡***"
       - "@prrofile_purple (تلگرام)"
-      - "@prrofile_purple (تلگرام)***🏖***"
-      - "@prrofile_purple (تلگرام)***🏜***"
-      - "@prrofile_purple (تلگرام)***🏝***"
-      - "@prrofile_purple (تلگرام)***🏩***"
-      - "@prrofile_purple (تلگرام)***🎠***"
-      - "@prrofile_purple (تلگرام)***💒***"
-      - "@prrofile_purple (تلگرام)***🏔***"
-      - "@prrofile_purple (تلگرام)***🗼***"
-      - "@prrofile_purple (تلگرام)***🏕***"
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - "@prrofile_purple (تلگرام)***🟢***"
+      - "@prrofile_purple (تلگرام)***🔵***"
+      - "@prrofile_purple (تلگرام)***⚫️***"
+      - "@prrofile_purple (تلگرام)***⚪️***"
+      - "@prrofile_purple (تلگرام)***🟣***"
+      - "@prrofile_purple (تلگرام)***🔴***"
+      - "@prrofile_purple (تلگرام)***🟠***"
+      - "@prrofile_purple (تلگرام)***🟡***"
       - "@prrofile_purple (تلگرام)"
-      - "@prrofile_purple (تلگرام)***🏖***"
-      - "@prrofile_purple (تلگرام)***🏜***"
-      - "@prrofile_purple (تلگرام)***🏝***"
-      - "@prrofile_purple (تلگرام)***🏩***"
-      - "@prrofile_purple (تلگرام)***🎠***"
-      - "@prrofile_purple (تلگرام)***💒***"
-      - "@prrofile_purple (تلگرام)***🏔***"
-      - "@prrofile_purple (تلگرام)***🗼***"
-      - "@prrofile_purple (تلگرام)***🏕***"
   - name: دانلود منیجر 📥
     type: select
     proxies:

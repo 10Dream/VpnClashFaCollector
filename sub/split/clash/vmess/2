@@ -465,48 +465,45 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: "@v2rayconfigamir 1537", server: 47.244.120.197, port: 44867, type: vmess, uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: "/arki?ed=2048", headers: {Host: 47.244.120.197}}, udp: true, tfo: false}
-  - {name: "@icv2ray", server: 5.34.216.149, port: 6003, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "🇯🇵 [openproxylist.com] vmess-JP", server: 5.34.216.149, port: 6003, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "🇯🇵 [openproxylist.com] vmess-JP 2", server: 5.34.216.149, port: 6003, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "[21986] - Telegram : @configraygan", server: 94.183.149.127, port: 3911, type: vmess, uuid: 4d48dc13-7c9d-45b4-b9ed-7ecbf15066c1, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "🇭🇰 [openproxylist.com] vmess-HK", server: 103.143.238.196, port: 21879, type: vmess, uuid: 1e1a6b3b-14b2-4ae4-9aa9-880ba5dff6fa, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: www.cloudflare.com}}, udp: true, tfo: false}
-  - {name: "@filembad", server: 212.87.198.109, port: 51384, type: vmess, uuid: 7e1ebb0d-68c0-4d26-94fd-04d14ca55351, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 4Nika-13520, server: 216.238.87.47, port: 27502, type: vmess, uuid: b8155ce4-7e08-4c40-800f-8671312b7124, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 2", server: 217.218.52.1, port: 10048, type: vmess, uuid: 5959a8d8-984f-4264-8da7-401411b36e1a, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 3", server: 217.218.52.1, port: 10048, type: vmess, uuid: 5959a8d8-984f-4264-8da7-401411b36e1a, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 4Nika-13634, server: 2wsde.12i.ccwu.cc, port: 443, type: vmess, uuid: ae72f958-c1f6-4fc2-a310-1f007af3d11f, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /WcCs2x2YwawFa6Csfk0uFDF, headers: {Host: 2wsde.12i.ccwu.cc}}, udp: true, tfo: false}
-  - {name: "@filembad 4", server: 2wsde.12i.ccwu.cc, port: 443, type: vmess, uuid: ae72f958-c1f6-4fc2-a310-1f007af3d11f, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /WcCs2x2YwawFa6Csfk0uFDF, headers: {Host: 2wsde.12i.ccwu.cc}}, udp: true, tfo: false}
-  - {name: "@configraygan 1", server: tr1.iranishops.com, port: 443, type: vmess, uuid: b8507e0e-89f1-52b5-9a24-62632cb40b28, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@configraygan A9", server: tr1.iranishops.com, port: 443, type: vmess, uuid: b8507e0e-89f1-52b5-9a24-62632cb40b28, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@configraygan A2", server: tr1.iranishops.com, port: 443, type: vmess, uuid: b8507e0e-89f1-52b5-9a24-62632cb40b28, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 〘 🇺🇸 | 🦾 @configraygan 」, server: tun.p2p1.sbs, port: 2015, type: vmess, uuid: 580bf938-8cae-431d-b2a4-87ec95d156d8, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@configraygan 2", server: uk1.iranishops.com, port: 443, type: vmess, uuid: b8507e0e-89f1-52b5-9a24-62632cb40b28, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 5", server: yyynm.2nn.ccwu.cc, port: 80, type: vmess, uuid: 4e45c1b4-9107-45dd-9995-cdf7cbb44d9d, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: yyynm.2nn.ccwu.cc}}, udp: true, tfo: false}
-  - {name: "@configraygan", server: DEU.IPSENTER.NET, port: 443, type: vmess, uuid: 3b38b729-981f-4f23-8746-7358c6282e42, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@configraygan A11", server: Dc-2.CeNtRaLnEt.cV, port: 3003, type: vmess, uuid: fc65868c-97fd-4a8b-bf3c-b30fe06b38a9, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "[openproxylist.com] vmess-AT", server: cn02.365cloud5878.com, port: 6043, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "🇭🇰 [openproxylist.com] vmess-HK 2", server: cn02.365cloud5878.com, port: 6001, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "[openproxylist.com] vmess-HU", server: cn02.365cloud5878.com, port: 6029, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "🇸🇬 [openproxylist.com] vmess-SG", server: cn02.365cloud5878.com, port: 6004, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "🇸🇬 [openproxylist.com] vmess-SG 2", server: cn02.365cloud5878.com, port: 6004, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "🇩🇪 [openproxylist.com] vmess-DE", server: cn02.365cloud5878.com, port: 6019, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "[openproxylist.com] vmess-AT 2", server: cn02.365cloud5878.com, port: 6043, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@configraygan A13", server: dC-1.cEnTrAlNeT.Cv, port: 3003, type: vmess, uuid: 05941c9a-8820-4181-bb28-8f535f56a381, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@configraygan A12", server: dC-1.cEnTrAlNeT.Cv, port: 3003, type: vmess, uuid: 62d8245f-8bc6-42ee-8e56-c77cdfc2e1c6, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@configraygan A10", server: dC-2.cENtRaLnEt.ClIcK, port: 3003, type: vmess, uuid: 040bf359-f6ad-4553-9e69-05bb65288d0c, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "🇬🇧 [openproxylist.com] vmess-GB", server: fsdns1.ectunnelvpn.me, port: 80, type: vmess, uuid: 6b2d86e5-df05-4511-a79f-82d53ce99b36, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /vmess, headers: {Host: fsdns1.ectunnelvpn.me}}, udp: true, tfo: false}
-  - {name: "@EsTunnel - Psiphon+V2rayNG", server: gsmvpn.gsmvx.com, port: 5006, type: vmess, uuid: b17345b9-6266-47f2-a473-8c57cbfe9ef9, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@vasl_bashim - Psiphon+V2rayNG", server: gsmvpn.gsmvx.com, port: 5006, type: vmess, uuid: b17345b9-6266-47f2-a473-8c57cbfe9ef9, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@Hiddify_Nexttt + Psiphon", server: gsmvpn.gsmvx.com, port: 5006, type: vmess, uuid: b17345b9-6266-47f2-a473-8c57cbfe9ef9, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@saministamm", server: gsmvpn.gsmvx.com, port: 5006, type: vmess, uuid: b17345b9-6266-47f2-a473-8c57cbfe9ef9, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 6", server: gsmvpn.gsmvx.com, port: 5006, type: vmess, uuid: ef6e8954-20af-4266-a393-cccffa9db7c4, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@crayingroom تلگرام", server: gsmvpn.gsmvx.com, port: 5006, type: vmess, uuid: ef6e8954-20af-4266-a393-cccffa9db7c4, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 7", server: gsmvpn.gsmvx.com, port: 5006, type: vmess, uuid: ef6e8954-20af-4266-a393-cccffa9db7c4, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 1 📱 @unvisible_drops, server: n1753598452.wpg27.xyz, port: 443, type: vmess, uuid: 4f23eb7c-ef2f-43b0-90dd-f2b8a75954a5, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: n1753598452.wpg27.xyz}}, udp: true, tfo: false}
-  - {name: "@filembad 8", server: gsmvpn.gsmvx.com, port: 5006, type: vmess, uuid: b17345b9-6266-47f2-a473-8c57cbfe9ef9, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 9", server: gsmvpn.gsmvx.com, port: 5006, type: vmess, uuid: ef6e8954-20af-4266-a393-cccffa9db7c4, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 10", server: cn02.365cloud5878.com, port: 6029, type: vmess, uuid: 9f1ecfca-13a9-488d-ac84-aaeb73a8d574, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248051 | @SOSkeyNET, server: leviko-sk1622.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: 248100 | @LonUp_M, server: leviko-sk1622.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@meliproxyy", server: leviko-sk1622.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@chillguy_vpn", server: leviko-sk1622.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@meliproxyy 2", server: leviko-sk5332.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@chillguy_vpn 2", server: leviko-sk5332.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: 248025 | @SOSkeyNET, server: leviko-sk5332.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: 248074 | @LonUp_M, server: leviko-sk5332.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@chillguy_vpn 3", server: leviko-sk5332.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@chillguy_vpn 4", server: leviko-tj4084.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: 248049 | @LonUp_M, server: leviko-tj4084.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: 248000 | @SOSkeyNET, server: leviko-tj4084.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@meliproxyy 3", server: leviko-tj4084.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@meliproxyy 4", server: leviko-tm4499.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@chillguy_vpn 5", server: leviko-tm4499.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: 248066 | @LonUp_M, server: leviko-tm4499.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: 248017 | @SOSkeyNET, server: leviko-tm4499.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@chillguy_vpn 6", server: leviko-tm4499.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@configraygan", server: leviko-us0357.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@meliproxyy 5", server: leviko-us0357.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@chillguy_vpn 7", server: leviko-us0357.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: 248043 | @SOSkeyNET, server: leviko-us0357.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: 248092 | @LonUp_M, server: leviko-us0357.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@chillguy_vpn 8", server: leviko-us0357.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: 248464 | @SOSkeyNET, server: mko.bb1.indevs.in, port: 443, type: vmess, uuid: b020865b-7404-4894-ba65-a7414b10cda3, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: mko.bb1.indevs.in, network: ws, ws-opts: {path: /, headers: {Host: mko.bb1.indevs.in}}, udp: true, tfo: false}
+  - {name: 248513 | @LonUp_M, server: mko.bb1.indevs.in, port: 443, type: vmess, uuid: b020865b-7404-4894-ba65-a7414b10cda3, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: mko.bb1.indevs.in, network: ws, ws-opts: {path: /, headers: {Host: mko.bb1.indevs.in}}, udp: true, tfo: false}
+  - {name: "@chillguy_vpn 9", server: node8.liudonghoe.com, port: 443, type: vmess, uuid: 47050e4e-965d-41ca-976d-73c1f11e6905, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: node8.liudonghoe.com, network: ws, ws-opts: {path: /hoe8, headers: {Host: node8.liudonghoe.com}}, udp: true, tfo: false}
+  - {name: "@chillguy_vpn 10", server: sabet3x2.blazevx.ir, port: 42760, type: vmess, uuid: 93d1b8f7-04da-4d8c-bfd9-7bf8961363e9, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@chillguy_vpn 11", server: shopify.com, port: 80, type: vmess, uuid: 36bd9969-bb96-4bdd-a6df-960bbd8e4439, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: tguk.cloudflare.quest}}, udp: true, tfo: false}
+  - {name: "@chillguy_vpn 12", server: siderail-production-fbfe.up.railway.app, port: 443, type: vmess, uuid: a039c6ac-5e2f-4f7e-a79b-27582a8d61e0, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: siderail-production-fbfe.up.railway.app, network: ws, ws-opts: {path: /api/IVSugr, headers: {Host: siderail-production-fbfe.up.railway.app}}, udp: true, tfo: false}
+  - {name: "@Vpn_Tehran 💝 کانال تلگرام", server: www.windowssearchtools.com, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
+  - {name: "@Vpn_Tehran 💝 کانال تلگرام 2", server: www.windowssearchtools.com, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowssearchtools.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
+  - {name: "@chillguy_vpn 13", server: www.windowssearchtools.com, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowssearchtools.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
+  - {name: "@chillguy_vpn 14", server: thugicd.thugiping.com, port: 80, type: vmess, uuid: db266163-bcd8-4d17-bd11-89dc2d47fe71, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248337 | @SOSkeyNET, server: tunel-lxxn.povrak.ir, port: 1122, type: vmess, uuid: 3ce657b3-57bd-48ff-b402-3a9ed91583a7, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /api, headers: {Host: tunel-lxxn.povrak.ir}}, udp: true, tfo: false}
+  - {name: 248386 | @LonUp_M, server: tunel-lxxn.povrak.ir, port: 1122, type: vmess, uuid: 3ce657b3-57bd-48ff-b402-3a9ed91583a7, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /api, headers: {Host: tunel-lxxn.povrak.ir}}, udp: true, tfo: false}
+  - {name: "@chillguy_vpn 15", server: x18.topspeedarash.com, port: 42188, type: vmess, uuid: 87e642fc-c249-4fc6-acfa-57c8af1db351, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 247876 | @LonUp_M, server: x18.topspeedarash.com, port: 42188, type: vmess, uuid: c34c20c5-b70c-4b8a-ac53-ef660e491382, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 247827 | @SOSkeyNET, server: x18.topspeedarash.com, port: 42188, type: vmess, uuid: c34c20c5-b70c-4b8a-ac53-ef660e491382, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -523,144 +520,135 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
-      - "@v2rayconfigamir 1537"
-      - "@icv2ray"
-      - 🇯🇵 [openproxylist.com] vmess-JP
-      - 🇯🇵 [openproxylist.com] vmess-JP 2
-      - "[21986] - Telegram : @configraygan"
-      - 🇭🇰 [openproxylist.com] vmess-HK
-      - "@filembad"
-      - 4Nika-13520
-      - "@filembad 2"
-      - "@filembad 3"
-      - 4Nika-13634
-      - "@filembad 4"
-      - "@configraygan 1"
-      - "@configraygan A9"
-      - "@configraygan A2"
-      - 〘 🇺🇸 | 🦾 @configraygan 」
-      - "@configraygan 2"
-      - "@filembad 5"
+      - 248051 | @SOSkeyNET
+      - 248100 | @LonUp_M
+      - "@meliproxyy"
+      - "@chillguy_vpn"
+      - "@meliproxyy 2"
+      - "@chillguy_vpn 2"
+      - 248025 | @SOSkeyNET
+      - 248074 | @LonUp_M
+      - "@chillguy_vpn 3"
+      - "@chillguy_vpn 4"
+      - 248049 | @LonUp_M
+      - 248000 | @SOSkeyNET
+      - "@meliproxyy 3"
+      - "@meliproxyy 4"
+      - "@chillguy_vpn 5"
+      - 248066 | @LonUp_M
+      - 248017 | @SOSkeyNET
+      - "@chillguy_vpn 6"
       - "@configraygan"
-      - "@configraygan A11"
-      - "[openproxylist.com] vmess-AT"
-      - 🇭🇰 [openproxylist.com] vmess-HK 2
-      - "[openproxylist.com] vmess-HU"
-      - 🇸🇬 [openproxylist.com] vmess-SG
-      - 🇸🇬 [openproxylist.com] vmess-SG 2
-      - 🇩🇪 [openproxylist.com] vmess-DE
-      - "[openproxylist.com] vmess-AT 2"
-      - "@configraygan A13"
-      - "@configraygan A12"
-      - "@configraygan A10"
-      - 🇬🇧 [openproxylist.com] vmess-GB
-      - "@EsTunnel - Psiphon+V2rayNG"
-      - "@vasl_bashim - Psiphon+V2rayNG"
-      - "@Hiddify_Nexttt + Psiphon"
-      - "@saministamm"
-      - "@filembad 6"
-      - "@crayingroom تلگرام"
-      - "@filembad 7"
-      - 1 📱 @unvisible_drops
-      - "@filembad 8"
-      - "@filembad 9"
-      - "@filembad 10"
+      - "@meliproxyy 5"
+      - "@chillguy_vpn 7"
+      - 248043 | @SOSkeyNET
+      - 248092 | @LonUp_M
+      - "@chillguy_vpn 8"
+      - 248464 | @SOSkeyNET
+      - 248513 | @LonUp_M
+      - "@chillguy_vpn 9"
+      - "@chillguy_vpn 10"
+      - "@chillguy_vpn 11"
+      - "@chillguy_vpn 12"
+      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - "@Vpn_Tehran 💝 کانال تلگرام 2"
+      - "@chillguy_vpn 13"
+      - "@chillguy_vpn 14"
+      - 248337 | @SOSkeyNET
+      - 248386 | @LonUp_M
+      - "@chillguy_vpn 15"
+      - 247876 | @LonUp_M
+      - 247827 | @SOSkeyNET
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     tolerance: 50
     proxies:
-      - "@v2rayconfigamir 1537"
-      - "@icv2ray"
-      - 🇯🇵 [openproxylist.com] vmess-JP
-      - 🇯🇵 [openproxylist.com] vmess-JP 2
-      - "[21986] - Telegram : @configraygan"
-      - 🇭🇰 [openproxylist.com] vmess-HK
-      - "@filembad"
-      - 4Nika-13520
-      - "@filembad 2"
-      - "@filembad 3"
-      - 4Nika-13634
-      - "@filembad 4"
-      - "@configraygan 1"
-      - "@configraygan A9"
-      - "@configraygan A2"
-      - 〘 🇺🇸 | 🦾 @configraygan 」
-      - "@configraygan 2"
-      - "@filembad 5"
+      - 248051 | @SOSkeyNET
+      - 248100 | @LonUp_M
+      - "@meliproxyy"
+      - "@chillguy_vpn"
+      - "@meliproxyy 2"
+      - "@chillguy_vpn 2"
+      - 248025 | @SOSkeyNET
+      - 248074 | @LonUp_M
+      - "@chillguy_vpn 3"
+      - "@chillguy_vpn 4"
+      - 248049 | @LonUp_M
+      - 248000 | @SOSkeyNET
+      - "@meliproxyy 3"
+      - "@meliproxyy 4"
+      - "@chillguy_vpn 5"
+      - 248066 | @LonUp_M
+      - 248017 | @SOSkeyNET
+      - "@chillguy_vpn 6"
       - "@configraygan"
-      - "@configraygan A11"
-      - "[openproxylist.com] vmess-AT"
-      - 🇭🇰 [openproxylist.com] vmess-HK 2
-      - "[openproxylist.com] vmess-HU"
-      - 🇸🇬 [openproxylist.com] vmess-SG
-      - 🇸🇬 [openproxylist.com] vmess-SG 2
-      - 🇩🇪 [openproxylist.com] vmess-DE
-      - "[openproxylist.com] vmess-AT 2"
-      - "@configraygan A13"
-      - "@configraygan A12"
-      - "@configraygan A10"
-      - 🇬🇧 [openproxylist.com] vmess-GB
-      - "@EsTunnel - Psiphon+V2rayNG"
-      - "@vasl_bashim - Psiphon+V2rayNG"
-      - "@Hiddify_Nexttt + Psiphon"
-      - "@saministamm"
-      - "@filembad 6"
-      - "@crayingroom تلگرام"
-      - "@filembad 7"
-      - 1 📱 @unvisible_drops
-      - "@filembad 8"
-      - "@filembad 9"
-      - "@filembad 10"
+      - "@meliproxyy 5"
+      - "@chillguy_vpn 7"
+      - 248043 | @SOSkeyNET
+      - 248092 | @LonUp_M
+      - "@chillguy_vpn 8"
+      - 248464 | @SOSkeyNET
+      - 248513 | @LonUp_M
+      - "@chillguy_vpn 9"
+      - "@chillguy_vpn 10"
+      - "@chillguy_vpn 11"
+      - "@chillguy_vpn 12"
+      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - "@Vpn_Tehran 💝 کانال تلگرام 2"
+      - "@chillguy_vpn 13"
+      - "@chillguy_vpn 14"
+      - 248337 | @SOSkeyNET
+      - 248386 | @LonUp_M
+      - "@chillguy_vpn 15"
+      - 247876 | @LonUp_M
+      - 247827 | @SOSkeyNET
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 50
     proxies:
-      - "@v2rayconfigamir 1537"
-      - "@icv2ray"
-      - 🇯🇵 [openproxylist.com] vmess-JP
-      - 🇯🇵 [openproxylist.com] vmess-JP 2
-      - "[21986] - Telegram : @configraygan"
-      - 🇭🇰 [openproxylist.com] vmess-HK
-      - "@filembad"
-      - 4Nika-13520
-      - "@filembad 2"
-      - "@filembad 3"
-      - 4Nika-13634
-      - "@filembad 4"
-      - "@configraygan 1"
-      - "@configraygan A9"
-      - "@configraygan A2"
-      - 〘 🇺🇸 | 🦾 @configraygan 」
-      - "@configraygan 2"
-      - "@filembad 5"
+      - 248051 | @SOSkeyNET
+      - 248100 | @LonUp_M
+      - "@meliproxyy"
+      - "@chillguy_vpn"
+      - "@meliproxyy 2"
+      - "@chillguy_vpn 2"
+      - 248025 | @SOSkeyNET
+      - 248074 | @LonUp_M
+      - "@chillguy_vpn 3"
+      - "@chillguy_vpn 4"
+      - 248049 | @LonUp_M
+      - 248000 | @SOSkeyNET
+      - "@meliproxyy 3"
+      - "@meliproxyy 4"
+      - "@chillguy_vpn 5"
+      - 248066 | @LonUp_M
+      - 248017 | @SOSkeyNET
+      - "@chillguy_vpn 6"
       - "@configraygan"
-      - "@configraygan A11"
-      - "[openproxylist.com] vmess-AT"
-      - 🇭🇰 [openproxylist.com] vmess-HK 2
-      - "[openproxylist.com] vmess-HU"
-      - 🇸🇬 [openproxylist.com] vmess-SG
-      - 🇸🇬 [openproxylist.com] vmess-SG 2
-      - 🇩🇪 [openproxylist.com] vmess-DE
-      - "[openproxylist.com] vmess-AT 2"
-      - "@configraygan A13"
-      - "@configraygan A12"
-      - "@configraygan A10"
-      - 🇬🇧 [openproxylist.com] vmess-GB
-      - "@EsTunnel - Psiphon+V2rayNG"
-      - "@vasl_bashim - Psiphon+V2rayNG"
-      - "@Hiddify_Nexttt + Psiphon"
-      - "@saministamm"
-      - "@filembad 6"
-      - "@crayingroom تلگرام"
-      - "@filembad 7"
-      - 1 📱 @unvisible_drops
-      - "@filembad 8"
-      - "@filembad 9"
-      - "@filembad 10"
+      - "@meliproxyy 5"
+      - "@chillguy_vpn 7"
+      - 248043 | @SOSkeyNET
+      - 248092 | @LonUp_M
+      - "@chillguy_vpn 8"
+      - 248464 | @SOSkeyNET
+      - 248513 | @LonUp_M
+      - "@chillguy_vpn 9"
+      - "@chillguy_vpn 10"
+      - "@chillguy_vpn 11"
+      - "@chillguy_vpn 12"
+      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - "@Vpn_Tehran 💝 کانال تلگرام 2"
+      - "@chillguy_vpn 13"
+      - "@chillguy_vpn 14"
+      - 248337 | @SOSkeyNET
+      - 248386 | @LonUp_M
+      - "@chillguy_vpn 15"
+      - 247876 | @LonUp_M
+      - 247827 | @SOSkeyNET
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -676,144 +664,135 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@v2rayconfigamir 1537"
-      - "@icv2ray"
-      - 🇯🇵 [openproxylist.com] vmess-JP
-      - 🇯🇵 [openproxylist.com] vmess-JP 2
-      - "[21986] - Telegram : @configraygan"
-      - 🇭🇰 [openproxylist.com] vmess-HK
-      - "@filembad"
-      - 4Nika-13520
-      - "@filembad 2"
-      - "@filembad 3"
-      - 4Nika-13634
-      - "@filembad 4"
-      - "@configraygan 1"
-      - "@configraygan A9"
-      - "@configraygan A2"
-      - 〘 🇺🇸 | 🦾 @configraygan 」
-      - "@configraygan 2"
-      - "@filembad 5"
+      - 248051 | @SOSkeyNET
+      - 248100 | @LonUp_M
+      - "@meliproxyy"
+      - "@chillguy_vpn"
+      - "@meliproxyy 2"
+      - "@chillguy_vpn 2"
+      - 248025 | @SOSkeyNET
+      - 248074 | @LonUp_M
+      - "@chillguy_vpn 3"
+      - "@chillguy_vpn 4"
+      - 248049 | @LonUp_M
+      - 248000 | @SOSkeyNET
+      - "@meliproxyy 3"
+      - "@meliproxyy 4"
+      - "@chillguy_vpn 5"
+      - 248066 | @LonUp_M
+      - 248017 | @SOSkeyNET
+      - "@chillguy_vpn 6"
       - "@configraygan"
-      - "@configraygan A11"
-      - "[openproxylist.com] vmess-AT"
-      - 🇭🇰 [openproxylist.com] vmess-HK 2
-      - "[openproxylist.com] vmess-HU"
-      - 🇸🇬 [openproxylist.com] vmess-SG
-      - 🇸🇬 [openproxylist.com] vmess-SG 2
-      - 🇩🇪 [openproxylist.com] vmess-DE
-      - "[openproxylist.com] vmess-AT 2"
-      - "@configraygan A13"
-      - "@configraygan A12"
-      - "@configraygan A10"
-      - 🇬🇧 [openproxylist.com] vmess-GB
-      - "@EsTunnel - Psiphon+V2rayNG"
-      - "@vasl_bashim - Psiphon+V2rayNG"
-      - "@Hiddify_Nexttt + Psiphon"
-      - "@saministamm"
-      - "@filembad 6"
-      - "@crayingroom تلگرام"
-      - "@filembad 7"
-      - 1 📱 @unvisible_drops
-      - "@filembad 8"
-      - "@filembad 9"
-      - "@filembad 10"
+      - "@meliproxyy 5"
+      - "@chillguy_vpn 7"
+      - 248043 | @SOSkeyNET
+      - 248092 | @LonUp_M
+      - "@chillguy_vpn 8"
+      - 248464 | @SOSkeyNET
+      - 248513 | @LonUp_M
+      - "@chillguy_vpn 9"
+      - "@chillguy_vpn 10"
+      - "@chillguy_vpn 11"
+      - "@chillguy_vpn 12"
+      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - "@Vpn_Tehran 💝 کانال تلگرام 2"
+      - "@chillguy_vpn 13"
+      - "@chillguy_vpn 14"
+      - 248337 | @SOSkeyNET
+      - 248386 | @LonUp_M
+      - "@chillguy_vpn 15"
+      - 247876 | @LonUp_M
+      - 247827 | @SOSkeyNET
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@v2rayconfigamir 1537"
-      - "@icv2ray"
-      - 🇯🇵 [openproxylist.com] vmess-JP
-      - 🇯🇵 [openproxylist.com] vmess-JP 2
-      - "[21986] - Telegram : @configraygan"
-      - 🇭🇰 [openproxylist.com] vmess-HK
-      - "@filembad"
-      - 4Nika-13520
-      - "@filembad 2"
-      - "@filembad 3"
-      - 4Nika-13634
-      - "@filembad 4"
-      - "@configraygan 1"
-      - "@configraygan A9"
-      - "@configraygan A2"
-      - 〘 🇺🇸 | 🦾 @configraygan 」
-      - "@configraygan 2"
-      - "@filembad 5"
+      - 248051 | @SOSkeyNET
+      - 248100 | @LonUp_M
+      - "@meliproxyy"
+      - "@chillguy_vpn"
+      - "@meliproxyy 2"
+      - "@chillguy_vpn 2"
+      - 248025 | @SOSkeyNET
+      - 248074 | @LonUp_M
+      - "@chillguy_vpn 3"
+      - "@chillguy_vpn 4"
+      - 248049 | @LonUp_M
+      - 248000 | @SOSkeyNET
+      - "@meliproxyy 3"
+      - "@meliproxyy 4"
+      - "@chillguy_vpn 5"
+      - 248066 | @LonUp_M
+      - 248017 | @SOSkeyNET
+      - "@chillguy_vpn 6"
       - "@configraygan"
-      - "@configraygan A11"
-      - "[openproxylist.com] vmess-AT"
-      - 🇭🇰 [openproxylist.com] vmess-HK 2
-      - "[openproxylist.com] vmess-HU"
-      - 🇸🇬 [openproxylist.com] vmess-SG
-      - 🇸🇬 [openproxylist.com] vmess-SG 2
-      - 🇩🇪 [openproxylist.com] vmess-DE
-      - "[openproxylist.com] vmess-AT 2"
-      - "@configraygan A13"
-      - "@configraygan A12"
-      - "@configraygan A10"
-      - 🇬🇧 [openproxylist.com] vmess-GB
-      - "@EsTunnel - Psiphon+V2rayNG"
-      - "@vasl_bashim - Psiphon+V2rayNG"
-      - "@Hiddify_Nexttt + Psiphon"
-      - "@saministamm"
-      - "@filembad 6"
-      - "@crayingroom تلگرام"
-      - "@filembad 7"
-      - 1 📱 @unvisible_drops
-      - "@filembad 8"
-      - "@filembad 9"
-      - "@filembad 10"
+      - "@meliproxyy 5"
+      - "@chillguy_vpn 7"
+      - 248043 | @SOSkeyNET
+      - 248092 | @LonUp_M
+      - "@chillguy_vpn 8"
+      - 248464 | @SOSkeyNET
+      - 248513 | @LonUp_M
+      - "@chillguy_vpn 9"
+      - "@chillguy_vpn 10"
+      - "@chillguy_vpn 11"
+      - "@chillguy_vpn 12"
+      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - "@Vpn_Tehran 💝 کانال تلگرام 2"
+      - "@chillguy_vpn 13"
+      - "@chillguy_vpn 14"
+      - 248337 | @SOSkeyNET
+      - 248386 | @LonUp_M
+      - "@chillguy_vpn 15"
+      - 247876 | @LonUp_M
+      - 247827 | @SOSkeyNET
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@v2rayconfigamir 1537"
-      - "@icv2ray"
-      - 🇯🇵 [openproxylist.com] vmess-JP
-      - 🇯🇵 [openproxylist.com] vmess-JP 2
-      - "[21986] - Telegram : @configraygan"
-      - 🇭🇰 [openproxylist.com] vmess-HK
-      - "@filembad"
-      - 4Nika-13520
-      - "@filembad 2"
-      - "@filembad 3"
-      - 4Nika-13634
-      - "@filembad 4"
-      - "@configraygan 1"
-      - "@configraygan A9"
-      - "@configraygan A2"
-      - 〘 🇺🇸 | 🦾 @configraygan 」
-      - "@configraygan 2"
-      - "@filembad 5"
+      - 248051 | @SOSkeyNET
+      - 248100 | @LonUp_M
+      - "@meliproxyy"
+      - "@chillguy_vpn"
+      - "@meliproxyy 2"
+      - "@chillguy_vpn 2"
+      - 248025 | @SOSkeyNET
+      - 248074 | @LonUp_M
+      - "@chillguy_vpn 3"
+      - "@chillguy_vpn 4"
+      - 248049 | @LonUp_M
+      - 248000 | @SOSkeyNET
+      - "@meliproxyy 3"
+      - "@meliproxyy 4"
+      - "@chillguy_vpn 5"
+      - 248066 | @LonUp_M
+      - 248017 | @SOSkeyNET
+      - "@chillguy_vpn 6"
       - "@configraygan"
-      - "@configraygan A11"
-      - "[openproxylist.com] vmess-AT"
-      - 🇭🇰 [openproxylist.com] vmess-HK 2
-      - "[openproxylist.com] vmess-HU"
-      - 🇸🇬 [openproxylist.com] vmess-SG
-      - 🇸🇬 [openproxylist.com] vmess-SG 2
-      - 🇩🇪 [openproxylist.com] vmess-DE
-      - "[openproxylist.com] vmess-AT 2"
-      - "@configraygan A13"
-      - "@configraygan A12"
-      - "@configraygan A10"
-      - 🇬🇧 [openproxylist.com] vmess-GB
-      - "@EsTunnel - Psiphon+V2rayNG"
-      - "@vasl_bashim - Psiphon+V2rayNG"
-      - "@Hiddify_Nexttt + Psiphon"
-      - "@saministamm"
-      - "@filembad 6"
-      - "@crayingroom تلگرام"
-      - "@filembad 7"
-      - 1 📱 @unvisible_drops
-      - "@filembad 8"
-      - "@filembad 9"
-      - "@filembad 10"
+      - "@meliproxyy 5"
+      - "@chillguy_vpn 7"
+      - 248043 | @SOSkeyNET
+      - 248092 | @LonUp_M
+      - "@chillguy_vpn 8"
+      - 248464 | @SOSkeyNET
+      - 248513 | @LonUp_M
+      - "@chillguy_vpn 9"
+      - "@chillguy_vpn 10"
+      - "@chillguy_vpn 11"
+      - "@chillguy_vpn 12"
+      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - "@Vpn_Tehran 💝 کانال تلگرام 2"
+      - "@chillguy_vpn 13"
+      - "@chillguy_vpn 14"
+      - 248337 | @SOSkeyNET
+      - 248386 | @LonUp_M
+      - "@chillguy_vpn 15"
+      - 247876 | @LonUp_M
+      - 247827 | @SOSkeyNET
   - name: دانلود منیجر 📥
     type: select
     proxies:

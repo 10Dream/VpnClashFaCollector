@@ -465,24 +465,45 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
+  - {name: 248308 | ⚡️Telegram - t.me/SOSkeyNET, server: 104.26.5.57, port: 443, type: trojan, password: bpb-trojan, sni: kargar001.pages.dev, skip-cert-verify: false, network: ws, ws-opts: {path: /tr, headers: {Host: kargar001.pages.dev}}, udp: true, tfo: false}
+  - {name: 248357 | ⚡️Telegram - t.me/LonUp_M, server: 104.26.5.57, port: 443, type: trojan, password: bpb-trojan, sni: kargar001.pages.dev, skip-cert-verify: false, network: ws, ws-opts: {path: /tr, headers: {Host: kargar001.pages.dev}}, udp: true, tfo: false}
   - {name: 104.16.63.239:80, server: 104.16.63.239, port: 80, type: vless, tls: true, packet-encoding: xudp, uuid: 04969b01-ac6a-4056-b5cd-852ccf45f100, network: ws, ws-opts: {path: /, headers: {Host: netherlands.vipserver14.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248757 | ⚡️Telegram - t.me/SOSkeyNET, server: 94.247.142.1, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 0a5df297-511f-411f-91a4-b7c86caec831, servername: 1fckussrnb.2eudh6nc7l.workers.dev, network: ws, ws-opts: {path: /, headers: {Host: 1fckussrnb.2eudh6nc7l.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248806 | ⚡️Telegram - t.me/LonUp_M, server: 94.247.142.1, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 0a5df297-511f-411f-91a4-b7c86caec831, servername: 1fckussrnb.2eudh6nc7l.workers.dev, network: ws, ws-opts: {path: /, headers: {Host: 1fckussrnb.2eudh6nc7l.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 104.18.12.229:2052, server: 104.18.12.229, port: 2052, type: vless, tls: true, packet-encoding: xudp, uuid: 12d75b7d-8fdf-4785-8d62-d836854e7e63, network: ws, ws-opts: {path: /, headers: {Host: parking-nfchbwa1-v2.parking-1ab.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 104.18.13.229:2052, server: 104.18.13.229, port: 2052, type: vless, tls: true, packet-encoding: xudp, uuid: 12d75b7d-8fdf-4785-8d62-d836854e7e63, network: ws, ws-opts: {path: /, headers: {Host: parking-nfchbwa1-v2.parking-1ab.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 104.18.32.47:2052, server: 104.18.32.47, port: 2052, type: vless, tls: true, packet-encoding: xudp, uuid: 12d75b7d-8fdf-4785-8d62-d836854e7e63, network: ws, ws-opts: {path: /, headers: {Host: parking-nfchbwa1-v2.parking-1ab.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 172.64.155.209:2052, server: 172.64.155.209, port: 2052, type: vless, tls: true, packet-encoding: xudp, uuid: 12d75b7d-8fdf-4785-8d62-d836854e7e63, network: ws, ws-opts: {path: /, headers: {Host: parking-nfchbwa1-v2.parking-1ab.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 104.19.173.68:8080, server: 104.19.173.68, port: 8080, type: vless, tls: true, packet-encoding: xudp, uuid: 2500e602-671c-4654-a602-c518b7282167, network: ws, ws-opts: {path: /, headers: {Host: 2639w-throbbing-band-3840.xphnn6jp.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 244977 | ⚡️Telegram - t.me/SOSkeyNET, server: 104.19.173.68, port: 8080, type: vless, tls: true, packet-encoding: xudp, uuid: 2500e602-671c-4654-a602-c518b7282167, network: ws, ws-opts: {path: /, headers: {Host: 2639w-throbbing-band-3840.xphnn6jp.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 245026 | ⚡️Telegram - t.me/LonUp_M, server: 104.19.173.68, port: 8080, type: vless, tls: true, packet-encoding: xudp, uuid: 2500e602-671c-4654-a602-c518b7282167, network: ws, ws-opts: {path: /, headers: {Host: 2639w-throbbing-band-3840.xphnn6jp.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 104.16.9.24:80, server: 104.16.9.24, port: 80, type: vless, tls: true, packet-encoding: xudp, uuid: 2ac6e527-6410-48ce-b9ba-cc8135ee2a3b, network: ws, ws-opts: {path: /, headers: {Host: fragrant-recipe-09f4.wopecuyubak61.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 104.24.45.247:80, server: 104.24.45.247, port: 80, type: vless, tls: true, packet-encoding: xudp, uuid: 2e71d8fc-d2e8-44fc-89bd-c8a449a193aa, network: ws, ws-opts: {path: /, headers: {Host: odd-bread-435d.ahmadrezasteamacc.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: cdn.vsida.ir:25565, server: cdn.vsida.ir, port: 25565, type: vless, tls: true, packet-encoding: xudp, uuid: 2f9c84f8-0b0d-0004-a40b-9f14a6fae12d, host: chatgpt.com, path: /, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 104.21.0.128:443, server: 104.21.0.128, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 38715482-05f5-4ea0-aebf-60d3b8c71f30, servername: myserviran.serviran.workers.dev, network: ws, ws-opts: {path: "/?ed", headers: {Host: myserviran.serviran.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 104.16.246.132:443, server: 104.16.246.132, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c, servername: senflarelink-node-qzvkhg.pages.dev, network: ws, ws-opts: {path: /, headers: {Host: senflarelink-node-qzvkhg.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 104.24.181.93:8443, server: 104.24.181.93, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 50414e45-4c5f-5a45-5553-02f655f579ee, servername: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev, network: ws, ws-opts: {path: /stream/PANEL_ZEUS/02f655f579ee, headers: {Host: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 188.114.99.0:2053, server: 188.114.99.0, port: 2053, type: vless, tls: true, packet-encoding: xudp, uuid: 50414e45-4c5f-5a45-5553-07902cac71cb, servername: drzv20e4uihs.pages.dev, network: ws, ws-opts: {path: /stream/PANEL_ZEUS/07902cac71cb/loc-1, headers: {Host: drzv20e4uihs.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248554 | ⚡️Telegram - t.me/SOSkeyNET, server: 188.114.99.0, port: 2053, type: vless, tls: true, packet-encoding: xudp, uuid: 50414e45-4c5f-5a45-5553-07902cac71cb, servername: drzv20e4uihs.pages.dev, network: ws, ws-opts: {path: /stream/PANEL_ZEUS/07902cac71cb/loc-1, headers: {Host: drzv20e4uihs.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248603 | ⚡️Telegram - t.me/LonUp_M, server: 188.114.99.0, port: 2053, type: vless, tls: true, packet-encoding: xudp, uuid: 50414e45-4c5f-5a45-5553-07902cac71cb, servername: drzv20e4uihs.pages.dev, network: ws, ws-opts: {path: /stream/PANEL_ZEUS/07902cac71cb/loc-1, headers: {Host: drzv20e4uihs.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 188.114.99.0:2096, server: 188.114.99.0, port: 2096, type: vless, tls: true, packet-encoding: xudp, uuid: 50414e45-4c5f-5a45-5553-07902cac71cb, servername: drzv20e4uihs.pages.dev, network: ws, ws-opts: {path: /stream/PANEL_ZEUS/07902cac71cb, headers: {Host: drzv20e4uihs.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248552 | ⚡️Telegram - t.me/SOSkeyNET, server: 188.114.99.0, port: 2096, type: vless, tls: true, packet-encoding: xudp, uuid: 50414e45-4c5f-5a45-5553-07902cac71cb, servername: drzv20e4uihs.pages.dev, network: ws, ws-opts: {path: /stream/PANEL_ZEUS/07902cac71cb, headers: {Host: drzv20e4uihs.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248601 | ⚡️Telegram - t.me/LonUp_M, server: 188.114.99.0, port: 2096, type: vless, tls: true, packet-encoding: xudp, uuid: 50414e45-4c5f-5a45-5553-07902cac71cb, servername: drzv20e4uihs.pages.dev, network: ws, ws-opts: {path: /stream/PANEL_ZEUS/07902cac71cb, headers: {Host: drzv20e4uihs.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 188.114.99.0:8443, server: 188.114.99.0, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 50414e45-4c5f-5a45-5553-07902cac71cb, servername: drzv20e4uihs.pages.dev, network: ws, ws-opts: {path: /stream/PANEL_ZEUS/07902cac71cb/loc-2, headers: {Host: drzv20e4uihs.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248553 | ⚡️Telegram - t.me/SOSkeyNET, server: 188.114.99.0, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 50414e45-4c5f-5a45-5553-07902cac71cb, servername: drzv20e4uihs.pages.dev, network: ws, ws-opts: {path: /stream/PANEL_ZEUS/07902cac71cb/loc-2, headers: {Host: drzv20e4uihs.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248602 | ⚡️Telegram - t.me/LonUp_M, server: 188.114.99.0, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 50414e45-4c5f-5a45-5553-07902cac71cb, servername: drzv20e4uihs.pages.dev, network: ws, ws-opts: {path: /stream/PANEL_ZEUS/07902cac71cb/loc-2, headers: {Host: drzv20e4uihs.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: chatgpt.com:2053, server: chatgpt.com, port: 2053, type: vless, tls: true, packet-encoding: xudp, uuid: 50414e45-4c5f-5a45-5553-07902cac71cb, servername: drzv20e4uihs.pages.dev, network: ws, ws-opts: {path: /stream/PANEL_ZEUS/07902cac71cb, headers: {Host: drzv20e4uihs.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248551 | ⚡️Telegram - t.me/SOSkeyNET, server: chatgpt.com, port: 2053, type: vless, tls: true, packet-encoding: xudp, uuid: 50414e45-4c5f-5a45-5553-07902cac71cb, servername: drzv20e4uihs.pages.dev, network: ws, ws-opts: {path: /stream/PANEL_ZEUS/07902cac71cb, headers: {Host: drzv20e4uihs.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248600 | ⚡️Telegram - t.me/LonUp_M, server: chatgpt.com, port: 2053, type: vless, tls: true, packet-encoding: xudp, uuid: 50414e45-4c5f-5a45-5553-07902cac71cb, servername: drzv20e4uihs.pages.dev, network: ws, ws-opts: {path: /stream/PANEL_ZEUS/07902cac71cb, headers: {Host: drzv20e4uihs.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: chatgpt.com:2087, server: chatgpt.com, port: 2087, type: vless, tls: true, packet-encoding: xudp, uuid: 50414e45-4c5f-5a45-5553-07902cac71cb, servername: drzv20e4uihs.pages.dev, network: ws, ws-opts: {path: /stream/PANEL_ZEUS/07902cac71cb, headers: {Host: drzv20e4uihs.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248550 | ⚡️Telegram - t.me/SOSkeyNET, server: chatgpt.com, port: 2087, type: vless, tls: true, packet-encoding: xudp, uuid: 50414e45-4c5f-5a45-5553-07902cac71cb, servername: drzv20e4uihs.pages.dev, network: ws, ws-opts: {path: /stream/PANEL_ZEUS/07902cac71cb, headers: {Host: drzv20e4uihs.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248599 | ⚡️Telegram - t.me/LonUp_M, server: chatgpt.com, port: 2087, type: vless, tls: true, packet-encoding: xudp, uuid: 50414e45-4c5f-5a45-5553-07902cac71cb, servername: drzv20e4uihs.pages.dev, network: ws, ws-opts: {path: /stream/PANEL_ZEUS/07902cac71cb, headers: {Host: drzv20e4uihs.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 104.27.56.173:443, server: 104.27.56.173, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 50414e45-4c5f-5a45-5553-c67e6a7b76e9, servername: kwzu1yelu3ms.ouzrzee5u7rs.workers.dev, network: ws, ws-opts: {path: /stream/PANEL_ZEUS/c67e6a7b76e9, headers: {Host: kwzu1yelu3ms.ouzrzee5u7rs.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248282 | ⚡️Telegram - t.me/SOSkeyNET, server: 95.179.140.212, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b, servername: cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev, network: ws, ws-opts: {path: /, headers: {Host: cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248331 | ⚡️Telegram - t.me/LonUp_M, server: 95.179.140.212, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b, servername: cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev, network: ws, ws-opts: {path: /, headers: {Host: cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 104.17.147.22:2096, server: 104.17.147.22, port: 2096, type: vless, tls: true, packet-encoding: xudp, uuid: 5238a315-4427-4915-a1de-4978e3029a1c, servername: loNg-modE-2783.SEpna114.WOrkERs.dEV, network: ws, ws-opts: {path: /eyJqdW5rIjoiZjBrTGJtaWQ2MSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0, headers: {Host: loNg-modE-2783.SEpna114.WOrkERs.dEV}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 104.18.4.46:8880, server: 104.18.4.46, port: 8880, type: vless, tls: true, packet-encoding: xudp, uuid: 5b002005-7fb1-413e-8cbd-08e50c87c2ea, network: ws, ws-opts: {path: /, headers: {Host: wetfleagidc-8tsbi8xd-v3.wet-flea-gidc.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: cf.008500.xyz:443, server: cf.008500.xyz, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63, servername: powered-by-surena.configfarsi6982dd6e0355e.workers.dev, network: ws, ws-opts: {path: /, headers: {Host: powered-by-surena.configfarsi6982dd6e0355e.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 45.131.4.192:80, server: 45.131.4.192, port: 80, type: vless, tls: true, packet-encoding: xudp, uuid: 5f4845b4-11dc-41d6-9508-4ff6a02e36c1, network: ws, ws-opts: {path: /, headers: {Host: silent-paper-fa57.fipiyag989.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 104.18.4.46:8880 2, server: 104.18.4.46, port: 8880, type: vless, tls: true, packet-encoding: xudp, uuid: 623d675e-8748-4881-ac0f-dc1a10b595b1, network: ws, ws-opts: {path: /, headers: {Host: vahidasd1988-se08ot-3.vahidasd1988.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 104.18.5.46:8880, server: 104.18.5.46, port: 8880, type: vless, tls: true, packet-encoding: xudp, uuid: 623d675e-8748-4881-ac0f-dc1a10b595b1, network: ws, ws-opts: {path: /, headers: {Host: vahidasd1988-se08ot-3.vahidasd1988.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: play.rivenbrook.com:25565, server: play.rivenbrook.com, port: 25565, type: vless, tls: true, packet-encoding: xudp, uuid: 696811aa-dd70-00ff-83e8-fd1215cc62c0, host: chatgpt.com, path: /, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 172.64.155.209:80, server: 172.64.155.209, port: 80, type: vless, tls: true, packet-encoding: xudp, uuid: 787b3724-16c8-4e58-a038-2b8013cdc6d9, network: ws, ws-opts: {path: /eyJqdW5rIjoiTG1jRlUwNjNwVUxvYyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=, headers: {Host: c3linogp4x20x5acoguup217nstesdu1.nobodyface4b13.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 104.19.173.68:443, server: 104.19.173.68, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 7e346122-2ee0-406e-b964-a8ee665f1814, servername: paRMis-1Tk63J.PArMiS.WoRkeRs.DeV, network: ws, ws-opts: {path: /, headers: {Host: paRMis-1Tk63J.PArMiS.WoRkeRs.DeV}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 104.21.224.5:80, server: 104.21.224.5, port: 80, type: vless, tls: true, packet-encoding: xudp, uuid: 93526fcb-8dbf-442e-a656-eb304f1da4ef, network: ws, ws-opts: {path: /, headers: {Host: lucky-voice-d6f3.difat89954-0c6.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
@@ -495,13 +516,17 @@ proxies:
   - {name: 104.18.12.229:2052 2, server: 104.18.12.229, port: 2052, type: vless, tls: true, packet-encoding: xudp, uuid: cdec8542-a21f-4377-9da3-ea60bb6d3a30, network: ws, ws-opts: {path: 🔒, headers: {Host: chosenflyesqt-q3y28ipf-v2.chosen-fly-esqt.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 104.20.5.134:2086, server: 104.20.5.134, port: 2086, type: vless, tls: true, packet-encoding: xudp, uuid: d342d11e-d424-4583-b36e-524ab1f0afa4, network: ws, ws-opts: {path: /PdgTMW8NBNZYo6L23v, headers: {Host: index.0x15.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 104.19.173.68:2053, server: 104.19.173.68, port: 2053, type: vless, tls: true, packet-encoding: xudp, uuid: d37a75db-76b6-4db8-b213-0d5b044d138d, servername: hio-awx.pages.dev, network: ws, ws-opts: {path: /, headers: {Host: hio-awx.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 8.6.112.0:443, server: 8.6.112.0, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: e324f793-580c-43b7-9d23-58119efbcc9d, servername: worker3.cexop17836.workers.dev, network: ws, ws-opts: {path: /, headers: {Host: worker3.cexop17836.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248718 | ⚡️Telegram - t.me/SOSkeyNET, server: 8.6.112.0, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: e324f793-580c-43b7-9d23-58119efbcc9d, servername: worker3.cexop17836.workers.dev, network: ws, ws-opts: {path: /, headers: {Host: worker3.cexop17836.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248767 | ⚡️Telegram - t.me/LonUp_M, server: 8.6.112.0, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: e324f793-580c-43b7-9d23-58119efbcc9d, servername: worker3.cexop17836.workers.dev, network: ws, ws-opts: {path: /, headers: {Host: worker3.cexop17836.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 162.159.38.129:80, server: 162.159.38.129, port: 80, type: vless, tls: true, packet-encoding: xudp, uuid: e388fffb-03b0-4227-ac2c-2b5cec1f5c34, network: ws, ws-opts: {path: "/?ed%3D2048", headers: {Host: leecher56.matinheydri.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 162.159.38.129:80 2, server: 162.159.38.129, port: 80, type: vless, tls: true, packet-encoding: xudp, uuid: e388fffb-03b0-4227-ac2c-2b5cec1f5c34, network: ws, ws-opts: {path: /, headers: {Host: leecher56.matinheydri.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 104.26.3.125:2052, server: 104.26.3.125, port: 2052, type: vless, tls: true, packet-encoding: xudp, uuid: e8d06b09-acd9-448c-9874-3c36151d36ee, network: ws, ws-opts: {path: /, headers: {Host: icy-wildflower-2590.lihuifeng595.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 104.24.68.193:443, server: 104.24.68.193, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: ed0e05af-49ab-4ea8-a39c-634855811b03, servername: wild-grass-1917.tmpduardoolfsonerluke15.workers.dev, network: ws, ws-opts: {path: ws, headers: {Host: wild-grass-1917.tmpduardoolfsonerluke15.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 244935 | ⚡️Telegram - t.me/SOSkeyNET, server: 79.137.199.52, port: 21, type: vless, tls: true, packet-encoding: xudp, uuid: f346f223-ebf6-4da3-955e-425de7e9c372, servername: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev, network: ws, ws-opts: {path: /@Marisa_kristifp=firefox, headers: {Host: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 244984 | ⚡️Telegram - t.me/LonUp_M, server: 79.137.199.52, port: 21, type: vless, tls: true, packet-encoding: xudp, uuid: f346f223-ebf6-4da3-955e-425de7e9c372, servername: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev, network: ws, ws-opts: {path: /@Marisa_kristifp=firefox, headers: {Host: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 172.67.131.125:2083, server: 172.67.131.125, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: f418674e-f518-4318-8ff9-e10000000046, servername: smart-edge-424.arti98399-1905.workers.dev, network: ws, ws-opts: {path: /, headers: {Host: smart-edge-424.arti98399-1905.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 104.17.15.87:80, server: 104.17.15.87, port: 80, type: vless, tls: true, packet-encoding: xudp, uuid: f929cc78-e2a1-4ce3-8051-3e9538405144, network: ws, ws-opts: {path: /@WireXnet, headers: {Host: britain.xydcqd.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248310 | ⚡️Telegram - t.me/SOSkeyNET, server: 178.105.133.160, port: 4443, type: vless, tls: true, packet-encoding: xudp, uuid: fb12f9ee-5e6c-4b38-8fad-41a478aab6b6, servername: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev, network: ws, ws-opts: {path: /@Marisa_kristifp=chrome, headers: {Host: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248359 | ⚡️Telegram - t.me/LonUp_M, server: 178.105.133.160, port: 4443, type: vless, tls: true, packet-encoding: xudp, uuid: fb12f9ee-5e6c-4b38-8fad-41a478aab6b6, servername: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev, network: ws, ws-opts: {path: /@Marisa_kristifp=chrome, headers: {Host: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 104.18.32.47:443, server: 104.18.32.47, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: ffc1bcfa-4846-4bee-be26-5d7464f91e3d, servername: WiTheReD-hAll-2564.AliREZAIsAmAzing.wOrKERS.deV, network: ws, ws-opts: {path: /eyJqdW5rIjoiSE9KRGd1NHFzQ2Y0Y08iLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W119, headers: {Host: WiTheReD-hAll-2564.AliREZAIsAmAzing.wOrKERS.deV}}, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
@@ -519,24 +544,45 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
+      - 248308 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248357 | ⚡️Telegram - t.me/LonUp_M
       - 104.16.63.239:80
+      - 248757 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248806 | ⚡️Telegram - t.me/LonUp_M
       - 104.18.12.229:2052
       - 104.18.13.229:2052
       - 104.18.32.47:2052
       - 172.64.155.209:2052
-      - 104.19.173.68:8080
-      - 244977 | ⚡️Telegram - t.me/SOSkeyNET
-      - 245026 | ⚡️Telegram - t.me/LonUp_M
       - 104.16.9.24:80
       - 104.24.45.247:80
+      - cdn.vsida.ir:25565
       - 104.21.0.128:443
+      - 104.16.246.132:443
+      - 104.24.181.93:8443
+      - 188.114.99.0:2053
+      - 248554 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248603 | ⚡️Telegram - t.me/LonUp_M
+      - 188.114.99.0:2096
+      - 248552 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248601 | ⚡️Telegram - t.me/LonUp_M
+      - 188.114.99.0:8443
+      - 248553 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248602 | ⚡️Telegram - t.me/LonUp_M
+      - chatgpt.com:2053
+      - 248551 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248600 | ⚡️Telegram - t.me/LonUp_M
+      - chatgpt.com:2087
+      - 248550 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248599 | ⚡️Telegram - t.me/LonUp_M
+      - 104.27.56.173:443
+      - 248282 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248331 | ⚡️Telegram - t.me/LonUp_M
       - 104.17.147.22:2096
       - 104.18.4.46:8880
       - cf.008500.xyz:443
       - 45.131.4.192:80
       - 104.18.4.46:8880 2
       - 104.18.5.46:8880
-      - play.rivenbrook.com:25565
       - 172.64.155.209:80
       - 104.19.173.68:443
       - 104.21.224.5:80
@@ -549,13 +595,17 @@ proxy-groups:
       - 104.18.12.229:2052 2
       - 104.20.5.134:2086
       - 104.19.173.68:2053
+      - 8.6.112.0:443
+      - 248718 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248767 | ⚡️Telegram - t.me/LonUp_M
       - 162.159.38.129:80
       - 162.159.38.129:80 2
       - 104.26.3.125:2052
       - 104.24.68.193:443
-      - 244935 | ⚡️Telegram - t.me/SOSkeyNET
-      - 244984 | ⚡️Telegram - t.me/LonUp_M
+      - 172.67.131.125:2083
       - 104.17.15.87:80
+      - 248310 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248359 | ⚡️Telegram - t.me/LonUp_M
       - 104.18.32.47:443
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
@@ -563,24 +613,45 @@ proxy-groups:
     interval: 600
     tolerance: 50
     proxies:
+      - 248308 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248357 | ⚡️Telegram - t.me/LonUp_M
       - 104.16.63.239:80
+      - 248757 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248806 | ⚡️Telegram - t.me/LonUp_M
       - 104.18.12.229:2052
       - 104.18.13.229:2052
       - 104.18.32.47:2052
       - 172.64.155.209:2052
-      - 104.19.173.68:8080
-      - 244977 | ⚡️Telegram - t.me/SOSkeyNET
-      - 245026 | ⚡️Telegram - t.me/LonUp_M
       - 104.16.9.24:80
       - 104.24.45.247:80
+      - cdn.vsida.ir:25565
       - 104.21.0.128:443
+      - 104.16.246.132:443
+      - 104.24.181.93:8443
+      - 188.114.99.0:2053
+      - 248554 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248603 | ⚡️Telegram - t.me/LonUp_M
+      - 188.114.99.0:2096
+      - 248552 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248601 | ⚡️Telegram - t.me/LonUp_M
+      - 188.114.99.0:8443
+      - 248553 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248602 | ⚡️Telegram - t.me/LonUp_M
+      - chatgpt.com:2053
+      - 248551 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248600 | ⚡️Telegram - t.me/LonUp_M
+      - chatgpt.com:2087
+      - 248550 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248599 | ⚡️Telegram - t.me/LonUp_M
+      - 104.27.56.173:443
+      - 248282 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248331 | ⚡️Telegram - t.me/LonUp_M
       - 104.17.147.22:2096
       - 104.18.4.46:8880
       - cf.008500.xyz:443
       - 45.131.4.192:80
       - 104.18.4.46:8880 2
       - 104.18.5.46:8880
-      - play.rivenbrook.com:25565
       - 172.64.155.209:80
       - 104.19.173.68:443
       - 104.21.224.5:80
@@ -593,13 +664,17 @@ proxy-groups:
       - 104.18.12.229:2052 2
       - 104.20.5.134:2086
       - 104.19.173.68:2053
+      - 8.6.112.0:443
+      - 248718 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248767 | ⚡️Telegram - t.me/LonUp_M
       - 162.159.38.129:80
       - 162.159.38.129:80 2
       - 104.26.3.125:2052
       - 104.24.68.193:443
-      - 244935 | ⚡️Telegram - t.me/SOSkeyNET
-      - 244984 | ⚡️Telegram - t.me/LonUp_M
+      - 172.67.131.125:2083
       - 104.17.15.87:80
+      - 248310 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248359 | ⚡️Telegram - t.me/LonUp_M
       - 104.18.32.47:443
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
@@ -607,24 +682,45 @@ proxy-groups:
     interval: 600
     tolerance: 50
     proxies:
+      - 248308 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248357 | ⚡️Telegram - t.me/LonUp_M
       - 104.16.63.239:80
+      - 248757 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248806 | ⚡️Telegram - t.me/LonUp_M
       - 104.18.12.229:2052
       - 104.18.13.229:2052
       - 104.18.32.47:2052
       - 172.64.155.209:2052
-      - 104.19.173.68:8080
-      - 244977 | ⚡️Telegram - t.me/SOSkeyNET
-      - 245026 | ⚡️Telegram - t.me/LonUp_M
       - 104.16.9.24:80
       - 104.24.45.247:80
+      - cdn.vsida.ir:25565
       - 104.21.0.128:443
+      - 104.16.246.132:443
+      - 104.24.181.93:8443
+      - 188.114.99.0:2053
+      - 248554 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248603 | ⚡️Telegram - t.me/LonUp_M
+      - 188.114.99.0:2096
+      - 248552 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248601 | ⚡️Telegram - t.me/LonUp_M
+      - 188.114.99.0:8443
+      - 248553 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248602 | ⚡️Telegram - t.me/LonUp_M
+      - chatgpt.com:2053
+      - 248551 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248600 | ⚡️Telegram - t.me/LonUp_M
+      - chatgpt.com:2087
+      - 248550 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248599 | ⚡️Telegram - t.me/LonUp_M
+      - 104.27.56.173:443
+      - 248282 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248331 | ⚡️Telegram - t.me/LonUp_M
       - 104.17.147.22:2096
       - 104.18.4.46:8880
       - cf.008500.xyz:443
       - 45.131.4.192:80
       - 104.18.4.46:8880 2
       - 104.18.5.46:8880
-      - play.rivenbrook.com:25565
       - 172.64.155.209:80
       - 104.19.173.68:443
       - 104.21.224.5:80
@@ -637,13 +733,17 @@ proxy-groups:
       - 104.18.12.229:2052 2
       - 104.20.5.134:2086
       - 104.19.173.68:2053
+      - 8.6.112.0:443
+      - 248718 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248767 | ⚡️Telegram - t.me/LonUp_M
       - 162.159.38.129:80
       - 162.159.38.129:80 2
       - 104.26.3.125:2052
       - 104.24.68.193:443
-      - 244935 | ⚡️Telegram - t.me/SOSkeyNET
-      - 244984 | ⚡️Telegram - t.me/LonUp_M
+      - 172.67.131.125:2083
       - 104.17.15.87:80
+      - 248310 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248359 | ⚡️Telegram - t.me/LonUp_M
       - 104.18.32.47:443
   - name: اتصال پایدار 🔗
     type: url-test
@@ -660,24 +760,45 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - 248308 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248357 | ⚡️Telegram - t.me/LonUp_M
       - 104.16.63.239:80
+      - 248757 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248806 | ⚡️Telegram - t.me/LonUp_M
       - 104.18.12.229:2052
       - 104.18.13.229:2052
       - 104.18.32.47:2052
       - 172.64.155.209:2052
-      - 104.19.173.68:8080
-      - 244977 | ⚡️Telegram - t.me/SOSkeyNET
-      - 245026 | ⚡️Telegram - t.me/LonUp_M
       - 104.16.9.24:80
       - 104.24.45.247:80
+      - cdn.vsida.ir:25565
       - 104.21.0.128:443
+      - 104.16.246.132:443
+      - 104.24.181.93:8443
+      - 188.114.99.0:2053
+      - 248554 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248603 | ⚡️Telegram - t.me/LonUp_M
+      - 188.114.99.0:2096
+      - 248552 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248601 | ⚡️Telegram - t.me/LonUp_M
+      - 188.114.99.0:8443
+      - 248553 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248602 | ⚡️Telegram - t.me/LonUp_M
+      - chatgpt.com:2053
+      - 248551 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248600 | ⚡️Telegram - t.me/LonUp_M
+      - chatgpt.com:2087
+      - 248550 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248599 | ⚡️Telegram - t.me/LonUp_M
+      - 104.27.56.173:443
+      - 248282 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248331 | ⚡️Telegram - t.me/LonUp_M
       - 104.17.147.22:2096
       - 104.18.4.46:8880
       - cf.008500.xyz:443
       - 45.131.4.192:80
       - 104.18.4.46:8880 2
       - 104.18.5.46:8880
-      - play.rivenbrook.com:25565
       - 172.64.155.209:80
       - 104.19.173.68:443
       - 104.21.224.5:80
@@ -690,13 +811,17 @@ proxy-groups:
       - 104.18.12.229:2052 2
       - 104.20.5.134:2086
       - 104.19.173.68:2053
+      - 8.6.112.0:443
+      - 248718 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248767 | ⚡️Telegram - t.me/LonUp_M
       - 162.159.38.129:80
       - 162.159.38.129:80 2
       - 104.26.3.125:2052
       - 104.24.68.193:443
-      - 244935 | ⚡️Telegram - t.me/SOSkeyNET
-      - 244984 | ⚡️Telegram - t.me/LonUp_M
+      - 172.67.131.125:2083
       - 104.17.15.87:80
+      - 248310 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248359 | ⚡️Telegram - t.me/LonUp_M
       - 104.18.32.47:443
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
@@ -704,24 +829,45 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - 248308 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248357 | ⚡️Telegram - t.me/LonUp_M
       - 104.16.63.239:80
+      - 248757 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248806 | ⚡️Telegram - t.me/LonUp_M
       - 104.18.12.229:2052
       - 104.18.13.229:2052
       - 104.18.32.47:2052
       - 172.64.155.209:2052
-      - 104.19.173.68:8080
-      - 244977 | ⚡️Telegram - t.me/SOSkeyNET
-      - 245026 | ⚡️Telegram - t.me/LonUp_M
       - 104.16.9.24:80
       - 104.24.45.247:80
+      - cdn.vsida.ir:25565
       - 104.21.0.128:443
+      - 104.16.246.132:443
+      - 104.24.181.93:8443
+      - 188.114.99.0:2053
+      - 248554 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248603 | ⚡️Telegram - t.me/LonUp_M
+      - 188.114.99.0:2096
+      - 248552 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248601 | ⚡️Telegram - t.me/LonUp_M
+      - 188.114.99.0:8443
+      - 248553 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248602 | ⚡️Telegram - t.me/LonUp_M
+      - chatgpt.com:2053
+      - 248551 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248600 | ⚡️Telegram - t.me/LonUp_M
+      - chatgpt.com:2087
+      - 248550 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248599 | ⚡️Telegram - t.me/LonUp_M
+      - 104.27.56.173:443
+      - 248282 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248331 | ⚡️Telegram - t.me/LonUp_M
       - 104.17.147.22:2096
       - 104.18.4.46:8880
       - cf.008500.xyz:443
       - 45.131.4.192:80
       - 104.18.4.46:8880 2
       - 104.18.5.46:8880
-      - play.rivenbrook.com:25565
       - 172.64.155.209:80
       - 104.19.173.68:443
       - 104.21.224.5:80
@@ -734,13 +880,17 @@ proxy-groups:
       - 104.18.12.229:2052 2
       - 104.20.5.134:2086
       - 104.19.173.68:2053
+      - 8.6.112.0:443
+      - 248718 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248767 | ⚡️Telegram - t.me/LonUp_M
       - 162.159.38.129:80
       - 162.159.38.129:80 2
       - 104.26.3.125:2052
       - 104.24.68.193:443
-      - 244935 | ⚡️Telegram - t.me/SOSkeyNET
-      - 244984 | ⚡️Telegram - t.me/LonUp_M
+      - 172.67.131.125:2083
       - 104.17.15.87:80
+      - 248310 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248359 | ⚡️Telegram - t.me/LonUp_M
       - 104.18.32.47:443
   - name: توزیع بار (موقت) ⏳
     type: load-balance
@@ -748,24 +898,45 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - 248308 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248357 | ⚡️Telegram - t.me/LonUp_M
       - 104.16.63.239:80
+      - 248757 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248806 | ⚡️Telegram - t.me/LonUp_M
       - 104.18.12.229:2052
       - 104.18.13.229:2052
       - 104.18.32.47:2052
       - 172.64.155.209:2052
-      - 104.19.173.68:8080
-      - 244977 | ⚡️Telegram - t.me/SOSkeyNET
-      - 245026 | ⚡️Telegram - t.me/LonUp_M
       - 104.16.9.24:80
       - 104.24.45.247:80
+      - cdn.vsida.ir:25565
       - 104.21.0.128:443
+      - 104.16.246.132:443
+      - 104.24.181.93:8443
+      - 188.114.99.0:2053
+      - 248554 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248603 | ⚡️Telegram - t.me/LonUp_M
+      - 188.114.99.0:2096
+      - 248552 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248601 | ⚡️Telegram - t.me/LonUp_M
+      - 188.114.99.0:8443
+      - 248553 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248602 | ⚡️Telegram - t.me/LonUp_M
+      - chatgpt.com:2053
+      - 248551 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248600 | ⚡️Telegram - t.me/LonUp_M
+      - chatgpt.com:2087
+      - 248550 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248599 | ⚡️Telegram - t.me/LonUp_M
+      - 104.27.56.173:443
+      - 248282 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248331 | ⚡️Telegram - t.me/LonUp_M
       - 104.17.147.22:2096
       - 104.18.4.46:8880
       - cf.008500.xyz:443
       - 45.131.4.192:80
       - 104.18.4.46:8880 2
       - 104.18.5.46:8880
-      - play.rivenbrook.com:25565
       - 172.64.155.209:80
       - 104.19.173.68:443
       - 104.21.224.5:80
@@ -778,13 +949,17 @@ proxy-groups:
       - 104.18.12.229:2052 2
       - 104.20.5.134:2086
       - 104.19.173.68:2053
+      - 8.6.112.0:443
+      - 248718 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248767 | ⚡️Telegram - t.me/LonUp_M
       - 162.159.38.129:80
       - 162.159.38.129:80 2
       - 104.26.3.125:2052
       - 104.24.68.193:443
-      - 244935 | ⚡️Telegram - t.me/SOSkeyNET
-      - 244984 | ⚡️Telegram - t.me/LonUp_M
+      - 172.67.131.125:2083
       - 104.17.15.87:80
+      - 248310 | ⚡️Telegram - t.me/SOSkeyNET
+      - 248359 | ⚡️Telegram - t.me/LonUp_M
       - 104.18.32.47:443
   - name: دانلود منیجر 📥
     type: select
