@@ -1,5 +1,607 @@
 # آرشیو کانال: @shadowproxy66
-بروزرسانی: 2027-01-01 08:01:54 UTC
+بروزرسانی: 2027-01-01 16:35:26 UTC
+
+### 🕒 2027-01-01 16:06:12 UTC
+‏
+***🟣***
+ هیدیفای 
+**Hiddify v6.4.0**
+ (نسخهٔ پایدار)
+***▪️***
+‏کلاینت رایگان و متن‌باز برای اندروید، iOS، ویندوز، لینوکس و مک
+‏
+***🔌***
+ 
+**پروتکل‌های پشتیبانی‌شده:**
+‏• اصلی: VLESS، VMess، Trojan، Reality، Shadowsocks، Hysteria2، TUIC، WireGuard، SSH، AnyTLS
+‏• بقیه: XHTTP، AmneziaWG، OpenConnect (AnyConnect)، IKEv2، Mieru، Sudoku، TrustTunnel، mKCP
+‏• تونل DNS: DNSTT، VayDNS، MasterDNS، Soar
+‏• پروفایل‌های رایگان داخلی: WARP (شامل MASQUE) و Psiphon، به‌علاوهٔ Tor
+‏• فرمت اشتراک: sing-box، V2Ray (Base64 یا لینک ساده)، Clash و Clash Meta
+‏
+***🌐***
+ 
+**لینک‌ها:**
+‏• 
+[سایت رسمی](https://app.hiddify.com/)
+‏• 
+[صفحهٔ گیت‌هاب](https://github.com/hiddify/hiddify-app/releases)
+‏• 
+[گوگل پلی](https://play.google.com/store/apps/details?id=app.hiddify.com)
+‏• 
+[اپ‌استور (آیفون و آیپد)](https://apps.apple.com/us/app/hiddify-proxy-vpn/id6596777532)
+‏
+***📝***
+ 
+**مهم‌ترین تغییرات:**
+‏• هستهٔ Xray-core نسخهٔ 26.12.31
+‏• اضافه شدن روش‌های ضدفیلتر GFW-knocker (ماسک‌های ghost و tcp-reset، SNI spoof)
+‏• SNI spoof روی iOS
+‏• مبهم‌سازی webrtc برای Hysteria2
+‏• انتخاب دیتاسنترهای Cloudflare برای اسکن WARP
+‏• پشتیبانی کامل از OpenConnect (AnyConnect)
+‏• DNS جدا برای هر قانون مسیریابی
+‏• تست مسیر بر اساس سایت، IP، برنامه و پورت، حتی قبل از اتصال
+‏• فیلتر سرورها بر اساس کشور خروجی، TLS و پورت
+‏• محدود کردن تعداد پروکسی‌های فعال
+‏• رنگ آیکون وضعیت اتصال رو نشون می‌ده
+‏• اشتراک‌گذاری VPN روی شبکهٔ محلی در حالت VPN
+‏• اتصال دوباره بعد از قطعی اینترنت بدون هنگ کردن
+‏• رفع مصرف زیاد باتری در WARP
+‏• کیل‌سوییچ موقع اتصال دوباره و بعد از ری‌استارت فعال می‌مونه
+‏• رفع جابه‌جا نوشتن آپلود و دانلود در زبان فارسی
+‏
+***📥***
+ 
+**دانلود مستقیم v6.4.0:**
+‏
+***🤖***
+ اندروید:
+‏• 
+[arm64-v8a](https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Android-arm64.apk)
+ (بیشتر گوشی‌ها) — 65.4 MiB
+‏• 
+[armeabi-v7a](https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Android-arm7.apk)
+ (گوشی‌های قدیمی) — 66.8 MiB
+‏• 
+[x86_64](https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Android-x86_64.apk)
+ — 68.7 MiB
+‏• 
+[Universal](https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Android-universal.apk)
+ — 183.5 MiB
+‏
+***🪟***
+ ویندوز x64:
+‏• 
+[نصب‌کننده (exe)](https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Windows-Setup-x64.exe)
+ — 52.3 MiB
+‏• 
+[نصب‌کننده (msix)](https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Windows-Setup-x64.Msix)
+ — 74.0 MiB
+‏• 
+[پرتابل (zip)](https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Windows-Portable-x64.zip)
+ — 69.4 MiB
+‏
+***🍎***
+ مک:
+‏• 
+[dmg](https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-MacOS.dmg)
+ — 132.3 MiB
+‏
+***🐧***
+ لینوکس x64:
+‏• 
+[deb](https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-Debian-x64.deb)
+ — 53.3 MiB | 
+[rpm](https://github.com/hiddify/hiddify-app/releases/download/v6.4.0/Hiddify-rpm-x64.rpm)
+ — 68.4 MiB
+***📍***
+[لینک ساب](https://t.me/ShadowProxy66/17536)
+***📍***
+[وارپ سایفون](https://t.me/ShadowProxy66/17966?single)
+[#Hiddify](?q=%23Hiddify)
+ 
+[#هیدیفای](?q=%23%D9%87%DB%8C%D8%AF%DB%8C%D9%81%D8%A7%DB%8C)
+***🫆***
+[@ShadowProxy66](https://t.me/ShadowProxy66)
+
+---
+
+### 🕒 2027-01-01 15:27:16 UTC
+یه چند نکته نیازه عرض کنم:
+ما خرید و فروش نداریم تبلیغات نداریم بیو چنل هم درج شده
+پیامرسان دیگه‌ای فعالیت نداریم حالا اینستا یوتیوب و توییتر و...
+پیامرسان داخلی هم که اصلا و ابدا فعالیت نداریم و نخواهیم داشت
+با تشکر مدیریت کانال 
+***❤️***
+[@ShadowProxy66](https://t.me/ShadowProxy66)
+
+---
+
+### 🕒 2027-01-01 14:22:52 UTC
+‏هشت کانفیگ WhiteDNS
+
+---
+
+### 🕒 2027-01-01 13:30:52 UTC
+***📄***
+ 
+[WhiteDNS-Desktop-1.4.11-windows-x64.zip](https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-windows-x64.zip)
+***💾***
+ Size: 35.7 MB
+
+---
+
+### 🕒 2027-01-01 13:29:41 UTC
+***📄***
+ 
+[WhiteDNS-1.6.18-arm64-v8a.apk](https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.18/WhiteDNS-1.6.18-arm64-v8a.apk)
+***💾***
+ Size: 12.4 MB
+
+---
+
+### 🕒 2027-01-01 13:10:42 UTC
+‏
+***🌀***
+ 
+**WhiteDNS نسخهٔ 1.6.18 اندروید و 1.4.11 دسکتاپ**
+ ‏کلاینت تونل DNS
+‏
+***🔌***
+ موتورهای اتصال: Soar و CottenDNS و MasterDNS و StormDNS ( CottenMax آزمایشی )
+‏
+‏
+***🌐***
+ 
+[سایت رسمی پروژه و راهنمای دانلود](https://whitedns.online/en/tools/whitedns/)
+‏
+***📦***
+ 
+[صفحهٔ نسخهٔ اندروید 1.6.18 در گیت‌هاب](https://github.com/WhiteDNS/WhiteDNS-Android/releases/tag/1.6.18)
+‏
+***📦***
+ 
+[صفحهٔ نسخهٔ دسکتاپ 1.4.11 در گیت‌هاب](https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/tag/desktop-v1.4.11)
+‏
+***📦***
+ 
+[مخزن رسمی F-Droid پروژه](https://whitedns.github.io/WhiteDNS-F-Droid/)
+‏
+***📥***
+ 
+**دانلود اندروید (اندروید 7 به بالا):**
+‏• 
+[نسخهٔ arm64-v8a](https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.18/WhiteDNS-1.6.18-arm64-v8a.apk)
+ — 12.4 مگابایت (بیشتر گوشی‌های امروزی)
+‏• 
+[نسخهٔ armeabi-v7a](https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.18/WhiteDNS-1.6.18-armeabi-v7a.apk)
+ — 12.6 مگابایت (گوشی‌های قدیمی‌تر 32 بیتی)
+‏• 
+[نسخهٔ Universal](https://github.com/WhiteDNS/WhiteDNS-Android/releases/download/1.6.18/WhiteDNS-1.6.18-universal.apk)
+ — 45.4 مگابایت (اگر مطمئن نیستید)
+‏
+***📥***
+ 
+**دانلود ویندوز:**
+‏• 
+[نسخهٔ x64](https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-windows-x64.zip)
+ — 35.7 مگابایت (Intel و AMD)
+‏• 
+[نسخهٔ ARM64](https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-windows-arm64-windows-on-arm.zip)
+ — 32.5 مگابایت (فقط Windows on ARM)
+‏
+***📥***
+ 
+**دانلود مک:**
+‏• 
+[نسخهٔ Apple Silicon](https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-macos-arm64.zip)
+ — 33.4 مگابایت (M1 تا M4)
+‏• 
+[نسخهٔ Intel](https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-macos-amd64.zip)
+ — 35 مگابایت
+‏
+***📥***
+ 
+**دانلود لینوکس (x64):**
+‏• 
+[نسخهٔ deb](https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-linux-amd64.deb)
+ — 26.9 مگابایت (دبیان و اوبونتو)
+‏• 
+[نسخهٔ rpm](https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-linux-amd64.rpm)
+ — 35.2 مگابایت (فدورا)
+[#WhiteDNS](?q=%23WhiteDNS)
+ 
+[#DNS](?q=%23DNS)
+
+---
+
+### 🕒 2027-01-01 11:03:45 UTC
+آخرین نسخه SlipNet
+
+---
+
+### 🕒 2027-01-01 11:03:11 UTC
+***🚀***
+ آپدیت جدید ‏CoreForge‏ — بعد از نسخهٔ ‏1.0‏ (بیلد ۱۹۵)  
+***🌐***
+ ‏DNSForge‏ • سرورهای جدید: ‏StormDNS‏، ‏MasterDnsVPN‏ و ‏Soar‏ — آلمان، سوئیس و فرانسه • ‏Resolver Scanner‏ حالا در پس‌زمینه ادامه می‌ده و نتایج ذخیره می‌شن • با ‏LAN Sharing‏ روشن دیگه بلافاصله قطع…
+
+---
+
+### 🕒 2027-01-01 10:48:42 UTC
+1. 
+[PROXY](tg://proxy?server=116.203.56.24&amp;port=443&amp;secret=79e344818749bd7ac519130220c25d09)
+ 
+***🇩🇪***
+  2. 
+[PROXY](tg://proxy?server=116.203.46.55&amp;port=443&amp;secret=79e344818749bd7ac519130220c25d09)
+ 
+***🇩🇪***
+3. 
+[PROXY](tg://proxy?server=bookmook.hichibehichi-co.info.&amp;port=2882&amp;secret=dd10400103324995b07c030386e886e7f1)
+ 
+***🇩🇪***
+  4. 
+[PROXY](tg://proxy?server=hmde.easytome.net&amp;port=443&amp;secret=dd67fcdfeed6f4259b633d304a2db18d1b)
+ 
+***🇩🇪***
+5. 
+[PROXY](tg://proxy?server=random.ir.rotinwest.com&amp;port=8770&amp;secret=10400103324995b07c030386e886e7f1)
+ 
+***🇩🇪***
+  6. 
+[PROXY](tg://proxy?server=repo.larilarilaylay.ir&amp;port=8080&amp;secret=104462821249bd7ac519130220c25d09)
+ 
+***🇩🇪***
+7. 
+[PROXY](tg://proxy?server=web.pushinero.info&amp;port=443&amp;secret=ec742282124f04d318551341ead76457)
+ 
+***🇩🇪***
+  8. 
+[PROXY](tg://proxy?server=u8886h6.masi.ir.he6fhd.ru&amp;port=8443&amp;secret=dd104462821249bd7ac519130220c25d09)
+ 
+***🇫🇮***
+9. 
+[PROXY](tg://proxy?server=caboched.caesarism.genomic.siphuncle.vientiane.hapka.info&amp;port=46124&amp;secret=4cc9acb8dcf18a94c0723d8f9ad27389)
+ 
+***🇩🇪***
+ 10.
+[PROXY](tg://proxy?server=dns.speed-benz.co.uk&amp;port=8443&amp;secret=79e344818749bd7ac519130220c25d09)
+ 
+***🇩🇪***
+11.
+[PROXY](tg://proxy?server=amper.road-digger.info&amp;port=443&amp;secret=dd89e344818749bd7ac121330220c25d09)
+ 
+***🇩🇪***
+ 12.
+[PROXY](tg://proxy?server=premium.speed-benz.co.uk&amp;port=8443&amp;secret=79e344818749bd7ac519130220c25d09)
+ 
+***🇩🇪***
+13.
+[PROXY](tg://proxy?server=shekargah.kolbar-zahmatkesh.info&amp;port=7799&amp;secret=dd10400103324995b07c030386e886e7f1)
+ 
+***🇩🇪***
+ 14.
+[PROXY](tg://proxy?server=116.203.5.179&amp;port=8443&amp;secret=79e344818749bd7ac519130220c25d09)
+ 
+***🇩🇪***
+15.
+[PROXY](tg://proxy?server=91.107.170.251&amp;port=8443&amp;secret=79e344818749bd7ac519130220c25d09)
+ 
+***🇩🇪***
+ 16.
+[PROXY](tg://proxy?server=guardiola.pictureface.info&amp;port=7799&amp;secret=dd10400103324995b07c030386e886e7f1)
+ 
+***🇫🇷***
+17.
+[PROXY](tg://proxy?server=ramo.hono.mrdatac.ir&amp;port=443&amp;secret=1690010222018701fc030386e36c4bdd)
+ 
+***🇩🇪***
+ 18.
+[PROXY](tg://proxy?server=delist.fictile.judgeship.prescribing.recloser.umorina.info&amp;port=36167&amp;secret=c1e93aa1bcb004d184015832673e45a9)
+ 
+***🇩🇪***
+19.
+[PROXY](tg://proxy?server=91.107.150.42&amp;port=8443&amp;secret=79e344818749bd7ac519130220c25d09)
+ 
+***🇩🇪***
+ 20.
+[PROXY](tg://proxy?server=91.107.174.77&amp;port=8443&amp;secret=79e344818749bd7ac519130220c25d09)
+ 
+***🇩🇪***
+21.
+[PROXY](tg://proxy?server=91.107.177.92&amp;port=58222&amp;secret=2db729f057f7c95491929d1a29b9134b)
+ 
+***🇩🇪***
+ 22.
+[PROXY](tg://proxy?server=85.133.200.190&amp;port=8880&amp;secret=104462821249bd7ac519130220c25d09)
+ 
+***🇮🇷***
+23.
+[PROXY](tg://proxy?server=api.ir.rotinwest.com&amp;port=8770&amp;secret=10400103324995b07c030386e886e7f1)
+ 
+***🇫🇷***
+ 24.
+[PROXY](tg://proxy?server=ir-www.webmastering.info&amp;port=5500&amp;secret=88e462779949db7ec888130660c40c77)
+ 
+***🇩🇪***
+25.
+[PROXY](tg://proxy?server=85.133.199.200&amp;port=8443&amp;secret=104462821249bd7ac519130220c25d09)
+ 
+***🇮🇷***
+ 26.
+[PROXY](tg://proxy?server=8.89-bar.ir&amp;port=8443&amp;secret=104462821249bd7ac519130220c25d09)
+ 
+***🇮🇷***
+27.
+[PROXY](tg://proxy?server=85.133.200.228&amp;port=8880&amp;secret=104462821249bd7ac519130220c25d09)
+ 
+***🇮🇷***
+ 28.
+[PROXY](tg://proxy?server=85.133.199.193&amp;port=8443&amp;secret=104462821249bd7ac519130220c25d09)
+ 
+***🇮🇷***
+29.
+[PROXY](tg://proxy?server=85.133.199.14&amp;port=8443&amp;secret=104462821249bd7ac519130220c25d09)
+ 
+***🇮🇷***
+ 30.
+[PROXY](tg://proxy?server=85.133.199.91&amp;port=8443&amp;secret=104462821249bd7ac519130220c25d09)
+ 
+***🇮🇷***
+31.
+[PROXY](tg://proxy?server=sarzamin.mosbatbashim.info&amp;port=2882&amp;secret=dd10400103324995b07c030386e886e7f1)
+ 
+***🇩🇪***
+ 32.
+[PROXY](tg://proxy?server=85.133.200.73&amp;port=2096&amp;secret=79e344818749bd7ac519130220c25d09)
+ 
+***🇮🇷***
+33.
+[PROXY](tg://proxy?server=85.133.199.139&amp;port=8443&amp;secret=104462821249bd7ac519130220c25d09)
+ 
+***🇮🇷***
+ 34.
+[PROXY](tg://proxy?server=85.133.200.170&amp;port=2083&amp;secret=79e344818749bd7ac519130220c25d09)
+ 
+***🇮🇷***
+35.
+[PROXY](tg://proxy?server=91.107.170.11&amp;port=8443&amp;secret=79e344818749bd7ac519130220c25d09)
+ 
+***🇩🇪***
+ 36.
+[PROXY](tg://proxy?server=85.133.224.12&amp;port=8443&amp;secret=104462821249bd7ac519130220c25d09)
+ 
+***🇮🇷***
+37.
+[PROXY](tg://proxy?server=213.207.241.28&amp;port=8443&amp;secret=104462821249bd7ac519130220c25d09)
+ 
+***🇮🇷***
+ 38.
+[PROXY](tg://proxy?server=dah.ionox.co.uk&amp;port=8880&amp;secret=79e344818749bd7ac519130220c25d09)
+ 
+***🇮🇷***
+39.
+[PROXY](tg://proxy?server=91.107.180.53&amp;port=443&amp;secret=dd79e7010200010007f0030386e24c3add)
+ 
+***🇩🇪***
+ 40.
+[PROXY](https://t.me/ShadowProxy66)
+ 
+***🇮🇷***
+41.
+[PROXY](tg://proxy?server=85.133.224.5&amp;port=8443&amp;secret=104462821249bd7ac519130220c25d09)
+ 
+***🇮🇷***
+ 42.
+[PROXY](tg://proxy?server=85.133.200.84&amp;port=2096&amp;secret=79e344818749bd7ac519130220c25d09)
+ 
+***🇮🇷***
+43.
+[PROXY](tg://proxy?server=handbell.jude.meet.motoring.shake-up.watchpinoyteleserye.com&amp;port=1150&amp;secret=9c3dd2c3b66976461382216193e8e323)
+ 
+***🇩🇪***
+ 44.
+[PROXY](tg://proxy?server=85.133.199.21&amp;port=8443&amp;secret=104462821249bd7ac519130220c25d09)
+ 
+***🇮🇷***
+45.
+[PROXY](tg://proxy?server=i.mismari.com&amp;port=443&amp;secret=b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9)
+ 
+***🇩🇪***
+ 46.
+[PROXY](tg://proxy?server=188.245.80.85&amp;port=8443&amp;secret=dd104462821249bd7ac519130220c25d09)
+ 
+***🇩🇪***
+47.
+[PROXY](tg://proxy?server=91.107.190.68&amp;port=8443&amp;secret=79e344818749bd7ac519130220c25d09)
+ 
+***🇩🇪***
+ 48.
+[PROXY](tg://proxy?server=jhndoes.co.uk&amp;port=8443&amp;secret=79e344818749bd7ac519130220c25d09)
+ 
+***🇩🇪***
+49.
+[PROXY](tg://proxy?server=wood.road-digger.info&amp;port=443&amp;secret=d88db99ee3721f0fcb40a4ff63b5cd28)
+ 
+***🇫🇷***
+ 50.
+[PROXY](tg://proxy?server=85.133.224.2&amp;port=8443&amp;secret=104462821249bd7ac519130220c25d09)
+ 
+***🇮🇷***
+51.
+[PROXY](tg://proxy?server=85.133.199.135&amp;port=8443&amp;secret=104462821249bd7ac519130220c25d09)
+ 
+***🇮🇷***
+ 52.
+[PROXY](tg://proxy?server=85.133.200.229&amp;port=8880&amp;secret=104462821249bd7ac519130220c25d09)
+ 
+***🇮🇷***
+53.
+[PROXY](tg://proxy?server=vbn.o5l.ir&amp;port=8443&amp;secret=104462821249bd7ac519130220c25d09)
+ 
+***🇮🇷***
+ 54.
+[PROXY](tg://proxy?server=se.torob.ir.solzairanbad.ir&amp;port=8880&amp;secret=79e344818749bd7ac519130220c25d09)
+ 
+***🇮🇷***
+55.
+[PROXY](tg://proxy?server=85.133.200.42&amp;port=8880&amp;secret=dd79e344818749bd7ac519130220c25d09)
+ 
+***🇮🇷***
+ 56.
+[PROXY](tg://proxy?server=sq.oy.8v.9m.f.f6.6ld.ir&amp;port=8443&amp;secret=104462821249bd7ac519130220c25d09)
+ 
+***🇮🇷***
+57.
+[PROXY](tg://proxy?server=49.13.190.14&amp;port=8443&amp;secret=dd104462821249bd7ac519130220c25d09)
+ 
+***🇩🇪***
+ 58.
+[PROXY](tg://proxy?server=91.107.140.144&amp;port=443&amp;secret=dd79e7010200010007f0030386e24c3add)
+ 
+***🇩🇪***
+59.
+[PROXY](tg://proxy?server=85.133.200.41&amp;port=8880&amp;secret=dd79e344818749bd7ac519130220c25d09)
+ 
+***🇮🇷***
+ 60.
+[PROXY](tg://proxy?server=85.133.199.17&amp;port=8443&amp;secret=104462821249bd7ac519130220c25d09)
+ 
+***🇮🇷***
+
+---
+
+### 🕒 2027-01-01 10:39:00 UTC
+***📄***
+ 
+[Throne-1.5.1-windows64.zip](https://github.com/throneproj/Throne/releases/download/1.5.1/Throne-1.5.1-windows64.zip)
+***💾***
+ Size: 54.0 MB
+
+---
+
+### 🕒 2027-01-01 10:36:26 UTC
+***📄***
+ 
+[Throne-2.2.2-arm64-v8a.apk](https://github.com/throneproj/ThroneForAndroid/releases/download/v2.2.2/Throne-2.2.2-arm64-v8a.apk)
+***💾***
+ Size: 44.8 MB
+
+---
+
+### 🕒 2027-01-01 09:47:35 UTC
+‏
+***👑***
+ 
+**Throne Client (Android & Desktop)**
+‏Throne ادامهٔ مسیر Nekoray و NekoBox هست. نسخهٔ اندروید و دسکتاپ هستهٔ مشترک بر پایهٔ sing-box دارن و پروفایل‌ها، لینک‌ها و بکاپ‌ها بین دو نسخه جابه‌جا می‌شن. رایگان و متن‌بازه (GPL-3.0).
+‏
+***📲***
+ 
+**تغییرات نسخهٔ اندروید 2.2.2:**
+‏• طراحی تازهٔ برنامه، هم‌شکل تم Throne نسخهٔ دسکتاپ
+‏• انتخاب ظاهر نوار پایین: ساده، رنگی یا شیشه‌ای (اندروید 12 به بالا)
+‏• کپی و پیست قانون‌های مسیریابی بین پروفایل‌های مسیریابی
+‏• وارد کردن پروفایل‌های Naive از اشتراک‌های Clash
+‏• ویرایش متنی و تکمیل خودکار آدرس برای سرورهای DNS
+‏• یک ویرایشگر Extra JSON به‌جای گزینه‌های جداگانهٔ XHTTP
+‏• جابه‌جایی راحت‌تر در Android TV
+‏• رفع نشت ترافیک IPv6 دستگاه‌های وصل به هات‌اسپات در حالت روت
+‏• رفع کار نکردن هندشیک از طریق پروفایل دیگه با WARP
+‏• رفع خطای چک آپدیت وقتی گیت‌هاب IP پروکسی رو محدود می‌کنه
+‏• رفع بریده شدن دکمهٔ Update در بخش آپدیت
+‏• به‌روزرسانی هستهٔ sing-box و رفع اشکال‌های دیگه
+‏
+***🔗***
+ 
+[گیت‌هاب نسخهٔ اندروید](https://github.com/throneproj/ThroneForAndroid)
+ | 
+[صفحهٔ دانلود اندروید 2.2.2](https://github.com/throneproj/ThroneForAndroid/releases/tag/v2.2.2)
+‏
+***📥***
+ 
+**دانلود مستقیم اندروید 2.2.2**
+ (اندروید 7 به بالا و Android TV):
+‏• 
+[arm64-v8a](https://github.com/throneproj/ThroneForAndroid/releases/download/v2.2.2/Throne-2.2.2-arm64-v8a.apk)
+ — 44.8 مگابایت
+‏• 
+[armeabi-v7a](https://github.com/throneproj/ThroneForAndroid/releases/download/v2.2.2/Throne-2.2.2-armeabi-v7a.apk)
+ — 45.3 مگابایت
+‏• 
+[x86_64](https://github.com/throneproj/ThroneForAndroid/releases/download/v2.2.2/Throne-2.2.2-x86_64.apk)
+ — 47.4 مگابایت
+‏
+***💻***
+ 
+**تغییرات نسخهٔ دسکتاپ 1.5.1:**
+‏• اضافه شدن تم Throne و پیش‌فرض شدنش
+‏• کپی قانون‌های مسیریابی بین پروفایل‌های مسیریابی
+‏• وارد کردن پروفایل‌های Naive از اشتراک‌های Clash
+‏• اجرای دوبارهٔ پروفایل فعال بعد از ری‌استارت هسته
+‏• رفع کار نکردن هندشیک از طریق پروفایل دیگه با WARP
+‏• رفع بالا نیامدن حالت Tun بعد از کرش در ویندوز
+‏• رفع خطای چک آپدیت به‌خاطر محدودیت گیت‌هاب
+‏• رفع نبودن دکمهٔ Update وقتی برنامه با دسترسی ادمین در ویندوز اجرا می‌شه
+‏• رفع باز شدن منوی تری پشت تسک‌بار در ویندوز
+‏• رفع بزرگ شدن بیش از اندازهٔ Network Settings با DNSهای زیاد
+‏• رفع رنگ‌های اشتباه تم در مک
+‏• به‌روزرسانی هستهٔ sing-box و رفع اشکال‌های دیگه
+‏
+***🔗***
+ 
+[گیت‌هاب نسخهٔ دسکتاپ](https://github.com/throneproj/Throne)
+ | 
+[صفحهٔ دانلود دسکتاپ 1.5.1](https://github.com/throneproj/Throne/releases/tag/1.5.1)
+‏
+***📥***
+ 
+**دانلود مستقیم دسکتاپ 1.5.1:**
+‏• ویندوز: 
+[نسخهٔ 64 بیتی](https://github.com/throneproj/Throne/releases/download/1.5.1/Throne-1.5.1-windows64.zip)
+ — 54.0 مگابایت
+‏• ویندوز: 
+[نسخهٔ 32 بیتی](https://github.com/throneproj/Throne/releases/download/1.5.1/Throne-1.5.1-windows32.zip)
+ — 46.6 مگابایت
+‏• ویندوز: 
+[نسخهٔ ARM64](https://github.com/throneproj/Throne/releases/download/1.5.1/Throne-1.5.1-windows-arm64.zip)
+ — 50.0 مگابایت
+‏• ویندوز: 
+[اینستالر](https://github.com/throneproj/Throne/releases/download/1.5.1/Throne-1.5.1-windows-universal-installer.exe)
+ — 109.0 مگابایت
+‏• لینوکس: 
+[deb نسخهٔ amd64](https://github.com/throneproj/Throne/releases/download/1.5.1/Throne-1.5.1-debian-amd64.deb)
+ — 52.8 مگابایت
+‏• لینوکس: 
+[rpm نسخهٔ amd64](https://github.com/throneproj/Throne/releases/download/1.5.1/Throne-1.5.1-fedora-amd64.rpm)
+ — 56.3 مگابایت
+‏• مک: 
+[نسخهٔ arm64 (M1 به بالا)](https://github.com/throneproj/Throne/releases/download/1.5.1/Throne-1.5.1-macos-arm64.zip)
+ — 53.5 مگابایت
+‏• مک: 
+[نسخهٔ اینتل](https://github.com/throneproj/Throne/releases/download/1.5.1/Throne-1.5.1-macos-amd64.zip)
+ — 59.5 مگابایت
+‏
+***▪️***
+[آموزش استفاده اندروید](https://t.me/ShadowProxy66/17337)
+‏
+***▪️***
+[آموزش استفاده ویندوز](https://t.me/ShadowProxy66/6424)
+‏
+***▪️***
+[تعدادی لینک ساب](https://t.me/ShadowProxy66/17536)
+‏
+***🔥***
+[**آموزش ساخت و استفاده از کانفیگ MASQUE/H2 و زنجیره با V2ray & Open**](https://t.me/ShadowProxy66/17864)
+[#Throne](?q=%23Throne)
+ 
+[#Client](?q=%23Client)
+***🫆***
+[@ShadowProxy66](https://t.me/ShadowProxy66)
+
+---
 
 ### 🕒 2026-12-31 21:54:54 UTC
 ***📶***
@@ -275,171 +877,6 @@
 ‏سال 2027 هم با کلاینت‌ها، کانفیگ‌ها و آموزش‌های تازه کنارتونیم.
 ‏سال نو میلادی مبارک 
 ***🎉***
-***🫆***
-[@ShadowProxy66](https://t.me/ShadowProxy66)
-
----
-
-### 🕒 2026-12-31 11:02:45 UTC
-***📄***
- 
-[v2rayNG_2.4.10_universal.apk](https://github.com/2dust/v2rayNG/releases/tag/2.4.10)
-
----
-
-### 🕒 2026-12-31 10:48:47 UTC
-***🔗***
-لینک‌های ساب دائمی و اختصاصی چنل  
-***📍***
-آپدیت هر ۷ ساعت  ■لینک ساب 1 https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e#ShadowProxy66(1) ■لینک ساب 2 https://sub.shadowproxy66.workers.dev/sub/e298329f-2274-4b24-8d7c-84183c77dba8#ShadowProxy66(2)…
-
----
-
-### 🕒 2026-12-31 10:21:49 UTC
-***📄***
- 
-[PattN-windows-64.zip](https://github.com/patterniha/PattN/releases/tag/8.0.7-P57)
-***💾***
- Size: 192.7 MB
-
----
-
-### 🕒 2026-12-31 10:12:16 UTC
-***📄***
- 
-[PattNG_2.4.9-P88_universal.apk](https://github.com/patterniha/PattNG/releases/tag/2.4.9-P88)
-***💾***
- Size: 164.1 MB
-
----
-
-### 🕒 2026-12-31 09:00:28 UTC
-***📲***
- 
-**PattNG 2.4.9-P88**
-***🖥***
- 
-**PattN 8.0.7-P57**
-**کلاینت‌های v2ray بر پایهٔ v2rayNG و v2rayN، بهینه‌شده برای اینترنت ایران.**
-‏
-**📱 PattNG 2.4.9-P88 (اندروید):**
-‏
-***🛠***
- 
-**تغییرات:**
-‏• بهتر شدن SNI-Spoofing (Decoy222)
-‏
-***🔗***
- 
-[صفحهٔ دانلود PattNG در GitHub](https://github.com/patterniha/PattNG/releases/tag/2.4.9-P88)
-‏
-**📥 دانلود مستقیم اندروید:**
-‏• 
-[arm64-v8a](https://github.com/patterniha/PattNG/releases/download/2.4.9-P88/PattNG_2.4.9-P88_arm64-v8a.apk)
- — بیشتر گوشی‌ها — 81.1 MiB
-‏• 
-[armeabi-v7a](https://github.com/patterniha/PattNG/releases/download/2.4.9-P88/PattNG_2.4.9-P88_armeabi-v7a.apk)
- — گوشی‌های قدیمی‌تر — 81.4 MiB
-‏• 
-[universal](https://github.com/patterniha/PattNG/releases/download/2.4.9-P88/PattNG_2.4.9-P88_universal.apk)
- — همه پردازنده‌ها — 164.1 MiB
-‏• 
-[x86_64](https://github.com/patterniha/PattNG/releases/download/2.4.9-P88/PattNG_2.4.9-P88_x86_64.apk)
- — 84.4 MiB
-‏• 
-[x86](https://github.com/patterniha/PattNG/releases/download/2.4.9-P88/PattNG_2.4.9-P88_x86.apk)
- — 61.5 MiB
-‏
-**💻 PattN 8.0.7-P57 (دسکتاپ):**
-‏
-***🛠***
- 
-**تغییرات:**
-‏• رفع مشکل اجرا نشدن خودکار برنامه موقع روشن شدن ویندوز در حالت باتری و بعد از ۷۲ ساعت
-‏• رفع مشکل ذخیره نشدن قوانین مسیریابی در WebAPI
-‏• خواندن درست لینک‌های قدیمی socks که در رمز آن‌ها @ یا : هست
-‏• نمایش اتصال‌های بسته‌شده
-‏• فیلتر در نمایش پروفایل‌ها
-‏• نادیده گرفتن توضیحات انتهای خط در hosts دی‌ان‌اس
-‏• رفع چند مشکل تونل (TUN) در مک و sing-box
-‏• انتقال گزینهٔ بررسی به‌روزرسانی به نوار بالای برنامه
-‏• ترجمهٔ بخش Mux به فارسی و روسی
-‏
-***🔗***
- 
-[صفحهٔ دانلود PattN در GitHub](https://github.com/patterniha/PattN/releases/tag/8.0.7-P57)
-‏
-**📥 ویندوز:**
-‏• 
-[۶۴بیتی](https://github.com/patterniha/PattN/releases/download/8.0.7-P57/PattN-windows-64.zip)
- — 192.7 MiB
-‏• 
-[۳۲بیتی](https://github.com/patterniha/PattN/releases/download/8.0.7-P57/PattN-windows-86.zip)
- — 162.6 MiB
-‏• 
-[ARM](https://github.com/patterniha/PattN/releases/download/8.0.7-P57/PattN-windows-arm64.zip)
- — 180.0 MiB
-‏
-**📥 مک:**
-‏• 
-[M1 به بعد](https://github.com/patterniha/PattN/releases/download/8.0.7-P57/PattN-macos-arm64.dmg)
- — 157.1 MiB
-‏• 
-[اینتل](https://github.com/patterniha/PattN/releases/download/8.0.7-P57/PattN-macos-64.dmg)
- — 165.9 MiB
-‏
-**📥 لینوکس:**
-‏• 
-[deb](https://github.com/patterniha/PattN/releases/download/8.0.7-P57/PattN-linux-64.deb)
- — 104.5 MiB
-‏• 
-[rpm](https://github.com/patterniha/PattN/releases/download/8.0.7-P57/PattN-linux-rhel-64.rpm)
- — 115.1 MiB
-‏• 
-[Arch](https://github.com/patterniha/PattN/releases/download/8.0.7-P57/PattN-linux-arch-64.pkg.tar.zst)
- — 140.5 MiB
-‏• 
-[deb ARM](https://github.com/patterniha/PattN/releases/download/8.0.7-P57/PattN-linux-arm64.deb)
- — 94.0 MiB
-‏
-***🔺***
- 
-[آموزش fragment+fingerprint](https://t.me/ShadowProxy66/16625)
-‏
-***🔻***
- 
-[آموزش استفاده از کانفیگ Aether](https://t.me/ShadowProxy66/17093)
-‏
-***🔺***
- 
-[آموزش استفاده از کانفیگ MASQUE](https://t.me/ShadowProxy66/17750)
-‏
-***🔻***
- 
-[کانفیگ‌های سرورلس](https://t.me/ShadowProxy66/16284)
-‏
-***🔺***
- 
-[لینک ساب اختصاصی](https://t.me/ShadowProxy66/16719)
-‏
-***🔻***
- 
-[پیدا کردن آی‌پی تمیز](https://t.me/ShadowProxy66/16779?single)
-‏
-***🔺***
- 
-[آموزش زنجیره](https://t.me/ShadowProxy66/17141)
-‏
-***🔻***
- 
-[آموزش اتصال وارپ+سایفون](https://t.me/ShadowProxy66/17240)
-‏
-***🔺***
- 
-[آموزش SNI-Spoofing](https://t.me/ShadowProxy66/18195)
-[#PattNg](?q=%23PattNg)
- 
-[#PattN](?q=%23PattN)
 ***🫆***
 [@ShadowProxy66](https://t.me/ShadowProxy66)
 
