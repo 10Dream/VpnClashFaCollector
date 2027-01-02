@@ -1,5 +1,312 @@
 # آرشیو کانال: @varkana0
-بروزرسانی: 2027-01-02 03:22:22 UTC
+بروزرسانی: 2027-01-02 11:24:27 UTC
+
+### 🕒 2027-01-02 11:24:03 UTC
+صداوسیما: تا الان ۹۷ نفر بر اثر حملات اسرائیل و آمریکا به ایران به شهادت رسیدن و دست‌کم ۳۰۰ نفر مجروح شدن.
+[@varkana0](https://t.me/varkana0)
+
+---
+
+### 🕒 2027-01-02 11:15:59 UTC
+[https://t.me/proxy?server=62.60.190.253&port=8443&secret=1603010200010001fc030386e24c3add](https://t.me/proxy?server=62.60.190.253&port=8443&secret=1603010200010001fc030386e24c3add)
+با این مخابرات پر سرعت
+[@varkana0](https://t.me/varkana0)
+
+---
+
+### 🕒 2027-01-02 11:12:09 UTC
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiN1ZrTXJvSmVLelhwWGxiaXp0MldaOGVrM05uTmRGTw@
+[87.107.127.156:11644#@varkana0](http://87.107.127.156:11644/#@varkana0)
+
+---
+
+### 🕒 2027-01-02 11:04:01 UTC
+- ایرانسل تست شده متصل 
+- نکته اگر به پروکسی متصل هستید به هیچ وجه برای تست باقی پروکسی ها اونو قطع نکنید چون ممکنه قبلیم براتون وصل نشه
+***✅***
+[https://t.me/proxy?server=62.60.190.252&port=8443&secret=1603010200010001fc030386e24c3add](https://t.me/proxy?server=62.60.190.252&port=8443&secret=1603010200010001fc030386e24c3add)
+[https://t.me/proxy?server=62.60.190.252&port=8443&secret=1603010200010001fc030386e24c3add](http://T.me/HipHopFree)
+
+---
+
+### 🕒 2027-01-02 10:59:13 UTC
+{   "log": {     "access": "",     "error": "",     "loglevel": "warning"   },   "inbounds": [     {       "tag": "socks",       "port": 10808,       "listen": "0.0.0.0",       "protocol": "socks",       "sniffing": {         "enabled": true,         "destOverride":…
+
+---
+
+### 🕒 2027-01-02 10:58:59 UTC
+{
+  "log": {
+    "access": "",
+    "error": "",
+    "loglevel": "warning"
+  },
+  "inbounds": [
+    {
+      "tag": "socks",
+      "port": 10808,
+      "listen": "
+[0.0.0.0](http://0.0.0.0/)
+",
+      "protocol": "socks",
+      "sniffing": {
+        "enabled": true,
+        "destOverride": [
+          "http",
+          "tls",
+          "quic",
+          "fakedns"
+        ],
+        "routeOnly": false
+      },
+      "settings": {
+        "auth": "noauth",
+        "udp": true,
+        "allowTransparent": false
+      }
+    },
+    {
+      "tag": "http",
+      "port": 10809,
+      "listen": "
+[0.0.0.0](http://0.0.0.0/)
+",
+      "protocol": "http",
+      "sniffing": {
+        "enabled": true,
+        "destOverride": [
+          "http",
+          "tls",
+          "quic",
+          "fakedns"
+        ],
+        "routeOnly": false
+      },
+      "settings": {
+        "auth": "noauth",
+        "udp": true,
+        "allowTransparent": false
+      }
+    }
+  ],
+  "outbounds": [
+    {
+      "protocol": "shadowsocks",
+      "tag": "proxy",
+      "settings": {
+        "servers": [
+          {
+            "address": "
+[46.38.143.226](http://46.38.143.226/)
+",
+            "port": 443,
+            "password": "Wku7AIUtSXqn5cot6G0I9Q==:WMwi2+4JGe13DnFscOdEwA==",
+            "method": "2022-blake3-aes-128-gcm"
+          }
+        ]
+      }
+    },
+    {
+      "protocol": "freedom",
+      "tag": "DIRECT"
+    },
+    {
+      "protocol": "blackhole",
+      "tag": "BLOCK"
+    },
+    {
+      "protocol": "dns",
+      "tag": "dns-out"
+    }
+  ],
+  "dns": {
+    "servers": [
+      "
+[https://8.8.8.8/dns-query](https://8.8.8.8/dns-query)
+",
+      "
+[https://1.1.1.1/dns-query](https://1.1.1.1/dns-query)
+"
+    ]
+  },
+  "routing": {
+    "domainStrategy": "AsIs",
+    "rules": [
+      {
+        "type": "field",
+        "port": "53",
+        "outboundTag": "dns-out"
+      },
+      {
+        "ip": [
+          "
+[1.1.1.1](http://1.1.1.1/)
+",
+          "
+[8.8.8.8](http://8.8.8.8/)
+"
+        ],
+        "port": "0-65535",
+        "outboundTag": "proxy"
+      },
+      {
+        "type": "field",
+        "ip": [
+          "geoip:ir"
+        ],
+        "outboundTag": "DIRECT"
+      }
+    ]
+  },
+  "remarks": "
+***🇳🇱***
+",
+  "stats": {},
+  "policy": {
+    "system": {
+      "statsOutboundUplink": true,
+      "statsOutboundDownlink": true
+    }
+  }
+}
+
+---
+
+### 🕒 2027-01-02 10:54:58 UTC
+***🔴***
+عراقچی : رهبر در سلامت کامله و داره امور جنگ رو اداره میکنه
+
+---
+
+### 🕒 2027-01-02 10:51:56 UTC
+[https://t.me/proxy?server=62.60.190.253.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D](https://t.me/proxy?server=62.60.190.253.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D)
+
+---
+
+### 🕒 2027-01-02 10:46:25 UTC
+***🔴***
+عراقچی : رهبر در سلامت کامله و داره امور جنگ رو اداره میکنه
+
+---
+
+### 🕒 2027-01-02 10:44:09 UTC
+[https://t.me/proxy?server=62.60.190.253&port=8443&secret=1603010200010001fc030386e24c3add](https://t.me/proxy?server=62.60.190.253&port=8443&secret=1603010200010001fc030386e24c3add)
+
+---
+
+### 🕒 2027-01-02 10:34:32 UTC
+[https://t.me/proxy?server=62.60.190.253&port=8443&secret=1603010200010001fc030386e24c3add](https://t.me/proxy?server=62.60.190.253&port=8443&secret=1603010200010001fc030386e24c3add)
+[https://t.me/proxy?server=62.60.190.254&port=8443&secret=1603010200010001fc030386e24c3add](https://t.me/proxy?server=62.60.190.254&port=8443&secret=1603010200010001fc030386e24c3add)
+وصل
+***✅***
+
+---
+
+### 🕒 2027-01-02 10:21:54 UTC
+روبیکا ترکید؟
+
+---
+
+### 🕒 2027-01-02 10:18:48 UTC
+***🔴***
+پاکستان:
+ آماده میزبانی مجدد از آمریکا و ایران برای برگزاری مذاکرات هستیم.
+
+---
+
+### 🕒 2027-01-02 10:13:07 UTC
+[https://t.me/proxy?server=62.60.190.253&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%253D%253D%0A](https://t.me/proxy?server=62.60.190.253&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%253D%253D%0A)
+[https://t.me/proxy?server=213.207.241.14&port=8443&secret=1603010200010001fc030386e24c3add%0A%0A](https://t.me/proxy?server=213.207.241.14&port=8443&secret=1603010200010001fc030386e24c3add%0A%0A)
+[https://t.me/proxy?server=213.207.241.2&port=8443&secret=1603010200010001fc030386e24c3add](https://t.me/proxy?server=213.207.241.2&port=8443&secret=1603010200010001fc030386e24c3add)
+[https://t.me/proxy?server=213.207.241.25&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ](https://t.me/proxy?server=213.207.241.25&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ)
+[https://t.me/proxy?server=213.207.241.11&port=8443&secret=1603010200010001fc030386e24c3add](https://t.me/proxy?server=213.207.241.11&port=8443&secret=1603010200010001fc030386e24c3add)
+[https://t.me/proxy?server=62.60.190.102&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D](https://t.me/proxy?server=62.60.190.102&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D)
+[https://t.me/proxy?server=62.60.190.103&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3Dtg://proxy?server=62.60.190.102&port=2020&secret=00000000000000000000000000000000](https://t.me/proxy?server=62.60.190.103&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3Dtg://proxy?server=62.60.190.102&port=2020&secret=00000000000000000000000000000000)
+متصل
+***✅***
+
+---
+
+### 🕒 2027-01-02 09:48:56 UTC
+[tg://proxy?server=62.60.190.253.suser.ir&port=2020&secret=00000000000000000000000000000000](tg://proxy?server=62.60.190.253.suser.ir&port=2020&secret=00000000000000000000000000000000)
+متصل
+***✅***
+
+---
+
+### 🕒 2027-01-02 09:46:51 UTC
+فقط ۲٪ وصلن!
+
+---
+
+### 🕒 2027-01-02 09:34:38 UTC
+[https://t.me/proxy?server=213.207.241.25&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ](https://t.me/proxy?server=213.207.241.25&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ)
+متصل
+[@varkana6](https://t.me/varkana6)
+
+---
+
+### 🕒 2027-01-02 09:27:29 UTC
+***🚨***
+***🚨***
+***🚨***
+فیلترشکنای پولی هم دارن قطع میشن
+
+---
+
+### 🕒 2027-01-02 09:27:19 UTC
+***🚨***
+***🚨***
+***🚨***
+اینترنت رسما ملی شد 
+پروکسی و کانفیگ رایگان دیگه وصل نمیشن
+
+---
+
+### 🕒 2027-01-02 09:08:48 UTC
+[https://t.me/proxy?server=62.60.190.104&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D](https://t.me/proxy?server=62.60.190.104&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D)
+وصل
+***✅***
+[@varkana0](https://t.me/varkana0)
+
+---
+
+### 🕒 2027-01-02 03:49:38 UTC
+[https://t.me/proxy?server=62.60.184.125&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ](https://t.me/proxy?server=62.60.184.125&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ)
+[https://t.me/proxy?server=62.60.184.46&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ](https://t.me/proxy?server=62.60.184.46&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ)
+[https://t.me/proxy?server=62.60.184.141&port=8880&secret=EERighJJvXrFGRMCIMJdCQ](https://t.me/proxy?server=62.60.184.141&port=8880&secret=EERighJJvXrFGRMCIMJdCQ)
+[https://t.me/proxy?server=62.60.190.252.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D](https://t.me/proxy?server=62.60.190.252.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D)
+[https://t.me/proxy?server=62.60.184.133&port=8880&secret=EERighJJvXrFGRMCIMJdCQ](https://t.me/proxy?server=62.60.184.133&port=8880&secret=EERighJJvXrFGRMCIMJdCQ)
+[https://t.me/proxy?server=85.133.219.137&port=8443&secret=EERighJJvXrFGRMCIMJdCQ](https://t.me/proxy?server=85.133.219.137&port=8443&secret=EERighJJvXrFGRMCIMJdCQ)
+[https://t.me/proxy?server=62.60.184.142&port=8880&secret=EERighJJvXrFGRMCIMJdCQ](https://t.me/proxy?server=62.60.184.142&port=8880&secret=EERighJJvXrFGRMCIMJdCQ)
+[https://t.me/proxy?server=62.60.184.144&port=8880&secret=EERighJJvXrFGRMCIMJdCQ](https://t.me/proxy?server=62.60.184.144&port=8880&secret=EERighJJvXrFGRMCIMJdCQ)
+[https://t.me/proxy?server=62.60.184.176&port=8880&secret=EERighJJvXrFGRMCIMJdCQ](https://t.me/proxy?server=62.60.184.176&port=8880&secret=EERighJJvXrFGRMCIMJdCQ)
+[https://t.me/proxy?server=62.60.184.143&port=8880&secret=EERighJJvXrFGRMCIMJdCQ](https://t.me/proxy?server=62.60.184.143&port=8880&secret=EERighJJvXrFGRMCIMJdCQ)
+[https://t.me/proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ](https://t.me/proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ)
+[https://t.me/proxy?server=62.60.184.177&port=8880&secret=EERighJJvXrFGRMCIMJdCQ](https://t.me/proxy?server=62.60.184.177&port=8880&secret=EERighJJvXrFGRMCIMJdCQ)
+لیست پروکسی متصل
+
+---
+
+### 🕒 2027-01-02 03:30:31 UTC
+vless://91c183f9-b57c-49f9-aa0c-7e67832fa0dc@ir1.mobileemdad.top:443?sni=tgju.org&headerType=none&pbk=PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ&fp=firefox&type=tcp&flow=xtls-rprx-vision&encryption=none&security=reality&sid=070a23aed243#Varkana0
+vless://5d8e94f8-2f1f-4845-826e-3377c8b1f41a@m.subtopmark.top:2055?sni=www.filimo.com&headerType=none&pbk=pHLwWZgifzU4_CcsXpz4pTpnPNMb4qBB9GdAUqbMHDw&fp=chrome&type=tcp&flow=xtls-rprx-vision&encryption=mlkem768x25519plus.native.0rtt.gScQjQjKbbaJCKaGrpe55vITbzBt9kJ_9igf6pg8DltdCFs6xwu3B9ZiFGlno4tuOANHA5rHYVOQodgzYfoQxBUn0ERNHNYjOSUwsCC651QEMSyMTKl2T7Nt9iTLq6KNWvFnMIMVA6JlmmGb4EAUz9kr1-lbaUlpACSsLEdBWSA-02YKpiFXU3xpsEOqeSK4V6WIOoPFXWGLL8OXSQJ-xNNCCqZZseMAFxZS1qWbyQYDEWAUPzawlteMM7eYK4wUe8VbPfNOjittnSpY1OZj0FUXhphxRNdTlERnJ9uA-fZfo1WKpGWtQNMWh9iUX4HEKXQvO1kSuupeFNOZWwZnSfRG5AtJjvwQJNltI-ODGAIqO4ZwT7QzrewmnKvNlNaYHnxPe-Nh0QWTrYMw3ORKNxxvScZmU2hzEvk-NAmbB1ZIb7oeOkSuj0kI1dMO0AQlHESB7yMjtgR-v6m1gzA6HqA_sRQnw7OVTXugpsMlcziCAoOs2iMQQpZPHThf5DNdZxHKNStrzycMJAKIUOmVKpEixkejvhRbelpS01c_4JpYVKUfj9Nn3QygkmZJ0TwjWnO9_2Sr2sIZQHpW1ZuYwsFWITyWQ5BZabK4A4BPTNYI24YUhnDKnkRKknaA5TRqCJfGhyplk9J5p5lgCdyRoEZVc-RTByPP3NlWg4w7UysJtQZNPxRWPbieT1lPqVtbAca9Q_QR3-IqKoqUUWUhdmS9Ope1xmkldvIk2sm_5RpqCByUO9a-oiit9wsxj_WGcWRu-DXFSxh3o9B2f0GSEJrCLjydzLGP8pAa6aUQvPqwSIZJwruuPWzAdWulD6wb82uvC_KW0sS0Djlux5QEomio2lwVzAudCccw5Mar1NAqHypbYeUYsSRARrCJsgLC1CyeBGmaxeWiMoLO3kuvC0MZH8W9cUIfOSN0oBC1rKQUoothx5OuvTIGm8Sk64IXo0ViO1Vt3RMMgYp9wtIMiXtz58Ytc1iyYsEdQOe4jHN1zVQ7YOFPAzm-11mO_xMx5BHH8MofmnFMMOa18QbIHLps5agt6mAC51yCYhCBqqxPlGtO1IpzNYlH-cJxWvRNFWil1FWT4GFIoOd3FtZRPIWFxZma3SXPHPKoeIM88JmSrnSwhzbG6AtbjwwcAeTN0skU3bQWLgK789qJufl-2ZAhethV1TsjMpQoL-yYNgu53xHAGdk50VpWrOQdMwCnimVu5MaJNVCcqICm59EwwsDCxfgEAxFEYWzFAzkA2fe4BJBla2HPhpCmSgJpHpGQzpmuMuZh5oa-APysimbJCJp9KXwCc7XItcxBNWolmxJ84OKwyxSli3ihHEKR7INT7RDEzpRx_8BvcBu_UVACvCeOvLFhsUwNZ7i8-YSTAjAqc6CIGgCbToO_WJep5tC4YVfNOiNK_HnLrvKsMZt9CTo6rcJCuzR4XkRGDdQnQiWdlDt9dBemm-ttt2mz-EeUnuMX2BZvG8GaLEmoF1PMicAkK0InmByZO7OzPBiQ4xxRxHcZdlqZZxYbLsKkxOheKMF1e0cRPsEhIZ-zfwskZz2EXDZ5tXeh19tLhU7K4bc&security=reality&sid=1e21d048c47acd9a#Varkana0
+پینگ‌نگیرید وصله 
+یکدرصد نشد ترکیبی بزنید
+
+---
+
+### 🕒 2027-01-02 03:24:32 UTC
+چیزی بود تو گپ بگید 
+[@varkanagp](https://t.me/varkanagp)
+
+---
+
+### 🕒 2027-01-02 03:22:40 UTC
+پرسرعته خودم بااین فیلم دان کردم
+[https://t.me/proxy?server=62.60.184.190&port=2053&secret=79e344818749bd7ac519130220c25d09](https://t.me/proxy?server=62.60.184.190&port=2053&secret=79e344818749bd7ac519130220c25d09)
+
+---
 
 ### 🕒 2027-01-02 03:10:06 UTC
 ناموسن کی فردا میره سرکار
@@ -1207,14 +1514,6 @@ CDN fronting
 
 ### 🕒 2027-01-01 13:25:27 UTC
 سالگرد جاویدنام ها انقد وحشت انداخته بهتون که دارین به هر دری میزنید که ارتباط مردم رو باهم قطع کنید تو‌شبکه های اجتماعی،ننگ‌ بر حاکمیتی که برای بقای خودش دست به هر جنایتی میزنه.
-
----
-
-### 🕒 2027-01-01 11:19:48 UTC
-***🔴***
-پکت لاس ایران به ایران هرجا دنیا اینو بگی بستریت میکنن
- وضع نت به شدت افتضاحه
-اکثر vpn  های رایگان هم از کار افتادن
 
 ---
 
