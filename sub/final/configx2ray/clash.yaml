@@ -465,13 +465,96 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: "@ConfigX2ray 13", server: ipfaast1.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@ConfigX2ray 10", server: ipfaast1.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@ConfigX2ray 11", server: ipfaast2.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@ConfigX2ray 12", server: ipfaast2.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@ConfigX2ray 14", server: ipfaast2.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@ConfigX2ray 9", server: 217.216.242.7, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@ConfigX2ray 3", server: 81.22.36.16, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 27", server: 13.37.239.225, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 46", server: 13.37.239.225, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 38", server: 35.180.75.134, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 49", server: 35.180.75.134, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 26", server: 52.209.66.43, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: /8uKX0IjXwPx5O2wY7noT+JBjLDFIvNOSPQJVjZJJGM=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 34", server: 16.60.116.242, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 50", server: 16.60.116.242, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 47", server: 18.171.168.158, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 28", server: 54.77.116.251, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: RMTfD9z/4DphOlER/p/vZvT94gmsybPp3G8PAXy6UNE=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 51", server: 54.77.116.251, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: RMTfD9z/4DphOlER/p/vZvT94gmsybPp3G8PAXy6UNE=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 29", server: 54.171.74.179, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: WMSC2Nq0GUL1TuMM+548SQOxkX3l/2fvTSdihjaemJA=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 48", server: 54.171.74.179, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: WMSC2Nq0GUL1TuMM+548SQOxkX3l/2fvTSdihjaemJA=, udp: true, tfo: false}
+  - {name: ConfigX2ray35, server: 47.87.184.147, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 23", server: dc.goharirad.sbs, port: 55315, type: ss, cipher: 2022-blake3-aes-256-gcm, password: 2Pq22x4kCwMqUDdYttru2GF2fAO4Rq6BQZcFTl4Fa+4=, udp: true, tfo: false}
+  - {name: ConfigX2ray34, server: 82.38.31.180, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: 52oj7TfWwYIH7IhsS5TR8b, udp: true, tfo: false}
+  - {name: ConfigX2ray33, server: 82.38.31.185, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: 52oj7TfWwYIH7IhsS5TR8b, udp: true, tfo: false}
+  - {name: ConfigX2ray32, server: 82.38.31.192, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: 52oj7TfWwYIH7IhsS5TR8b, udp: true, tfo: false}
+  - {name: ConfigX2ray31, server: 82.38.31.195, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: 52oj7TfWwYIH7IhsS5TR8b, udp: true, tfo: false}
+  - {name: ConfigX2ray30, server: 2001, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: zjrumsfbprkxuv3c, udp: true, tfo: false}
+  - {name: ConfigX2ray29, server: 152.53.1.57, port: 8388, type: ss, cipher: chacha20-ietf-poly1305, password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx, udp: true, tfo: false}
+  - {name: ConfigX2ray28, server: 169.197.141.84, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: TyWIy6paiFUX, udp: true, tfo: false}
+  - {name: ConfigX2ray27, server: 82.38.31.176, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 30", server: 82.38.31.189, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: ConfigX2ray26, server: 82.38.31.189, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: ConfigX2ray25, server: 82.38.31.202, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: ConfigX2ray23, server: 82.38.31.205, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: ConfigX2ray22, server: 82.38.31.217, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: ConfigX2ray21, server: 108.181.121.170, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: qItG8SueYQcP, udp: true, tfo: false}
+  - {name: ConfigX2ray14, server: 103.14.27.239, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: ConfigX2ray10, server: 109.104.152.86, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: ConfigX2ray9, server: 140.150.199.26, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: ConfigX2ray8, server: 140.150.199.42, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: ConfigX2ray7, server: 149.40.57.134, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 16", server: 15.204.106.165, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 7", server: 15.204.106.185, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 5", server: 167.88.61.61, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 14", server: 167.88.61.95, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 12", server: 167.88.62.69, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 17", server: 169.197.141.183, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 13", server: 169.197.142.84, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: ConfigX2ray6, server: 172.111.36.89, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: ConfigX2ray13, server: 172.111.36.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: ConfigX2ray5, server: 216.106.178.242, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: ConfigX2ray4, server: 216.106.182.139, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: ConfigX2ray3, server: 216.106.182.239, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: ConfigX2ray12, server: 216.152.149.158, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 11", server: 23.157.40.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 15", server: 23.157.40.78, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray11", server: 38.22.17.129, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 9", server: 38.91.101.201, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: ConfigX2ray, server: 38.91.101.201, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: ConfigX2ray2, server: 38.91.101.201, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 61", server: 67.219.151.70, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray", server: 69.30.254.115, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray1", server: 69.30.254.115, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 6", server: 79.110.53.234, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 10", server: 82.102.30.34, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 8", server: 82.102.31.194, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 24", server: 89.222.112.206, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 8 2", server: 95.177.109.35, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: ConfigX2ray24, server: 188.114.96.3, port: 443, type: trojan, password: mitivpn, sni: www.clouds.lifestyle, skip-cert-verify: false, network: ws, ws-opts: {path: /31641/mitivpn, headers: {Host: www.clouds.lifestyle}}, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 7 2", server: 216.24.57.18, port: 443, type: trojan, password: mitivpn, sni: www.clouds.lifestyle, skip-cert-verify: false, network: ws, ws-opts: {path: /31642/mitivpn, headers: {Host: www.clouds.lifestyle}}, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 6 2", server: 216.24.57.18, port: 443, type: trojan, password: mitivpn, sni: www.khadamat-24.ir, skip-cert-verify: false, network: ws, ws-opts: {path: /45763/mitivpn, headers: {Host: www.khadamat-24.ir}}, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 22", server: welcome.klikvps.ru, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 01717139-0d84-43c7-943e-11e57c477eb0, servername: welcome.klikvps.ru, host: welcome.klikvps.ru, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: m6X2_QbKUWAY1tIMWDJoqauPMTFG7FudYL4hG2sp7XU, short-id: b878ae6472188818}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 44", server: 216.106.187.170, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 03fcc618-b93d-6796-6aed-8a38c975d581, servername: kuruish.org, host: kuruish.org, path: /, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 21", server: 37.49.225.94, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 06285b43-b428-4512-9e49-715154406d4a, servername: nl-globalcdn.msemse.ru, host: nl-globalcdn.msemse.ru, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: uFBRHtAheJie6q5FT2yUwIPslSOBwoZb9uZzsolSKTE, short-id: c68cb2aa8432aeb8}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 20", server: 45.137.201.93, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 06285b43-b428-4512-9e49-715154406d4a, servername: bl3-mwscloud.msemse.ru, host: bl3-mwscloud.msemse.ru, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM, short-id: bf1e9d96359b4450}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 31", server: nl-globalcdn.msemse.ru, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 06285b43-b428-4512-9e49-715154406d4a, servername: nl-globalcdn.msemse.ru, host: nl-globalcdn.msemse.ru, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: uFBRHtAheJie6q5FT2yUwIPslSOBwoZb9uZzsolSKTE, short-id: c68cb2aa8432aeb8}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 25", server: static.155.75.238.62.clients.your-server.de, port: 3030, type: vless, tls: true, packet-encoding: xudp, uuid: 16198f39-1a77-4ba0-ba1e-fd435377a1bf, host: tgju.org, path: /, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 45", server: aws20-a6b4.ir-learn.com, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 39934ef3-de9f-479f-870e-17a5bb1d6080, servername: aws20-a6b4.ir-learn.com, alpn: [http%2F1.1], network: ws, ws-opts: {path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf, headers: {Host: aws20-a6b4.ir-learn.com}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 3", server: aws20-a6b4.ir-learn.com, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 39934ef3-de9f-479f-870e-17a5bb1d6080, servername: aws20-a6b4.ir-learn.com, alpn: [http%2F1.1], network: ws, ws-opts: {path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf, headers: {Host: aws20-a6b4.ir-learn.com}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 4", server: ger2v6.zedmodeonfu.cyou, port: 25565, type: vless, tls: true, packet-encoding: xudp, uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1, host: ger2v6.zedmodeonfu.cyou, path: /, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 37", server: 67.219.151.70, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 39", server: fin.linkroute.ru, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 755fc463-e20f-40ee-88c6-2783f85da778, servername: fin.linkroute.ru, host: fin.linkroute.ru, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4, short-id: a1b2c3d4e5f6}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 36", server: 34.255.236.200, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229, servername: aws23-5f99.ir-learn.com, alpn: [http%2F1.1], network: ws, ws-opts: {path: "/Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", headers: {Host: aws23-5f99.ir-learn.com}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 19", server: tr.subscriptionservice.ir, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 8fe8e9d1-0767-42ad-8a9f-829954eaffe5, host: play.googleapis.com, path: /, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 56", server: dl.code-academy.ir, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: a133853b-6954-43c1-ad87-4a133874d8f0, servername: dl.code-academy.ir, alpn: [http%2F1.1], network: ws, ws-opts: {path: "/?ed=2048", headers: {Host: dl.code-academy.ir}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 52", server: fdn3.code-academy.ir, port: 8080, type: vless, tls: true, packet-encoding: xudp, uuid: a133853b-6954-43c1-ad87-4a133874d8f0, servername: tgju.org, host: tgju.org, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc, short-id: eb11f7630faaaf60}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 60", server: fdn6.code-academy.ir, port: 8080, type: vless, tls: true, packet-encoding: xudp, uuid: a133853b-6954-43c1-ad87-4a133874d8f0, servername: tgju.org, host: tgju.org, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc, short-id: eb11f7630faaaf60}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 58", server: frn3.mobileemdad.top, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: a133853b-6954-43c1-ad87-4a133874d8f0, servername: delivery.mp.microsoft.com, host: delivery.mp.microsoft.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ, short-id: aefc7f3722}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 59", server: nln66.mobileemdad.top, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: a133853b-6954-43c1-ad87-4a133874d8f0, servername: delivery.mp.microsoft.com, host: delivery.mp.microsoft.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ, short-id: 08}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 55", server: ona.cryo-networks.com, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: a133853b-6954-43c1-ad87-4a133874d8f0, servername: tgju.org, host: tgju.org, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc, short-id: eb11f7630faaaf60}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 54", server: rom.cryo-networks.com, port: 80, type: vless, tls: true, packet-encoding: xudp, uuid: a133853b-6954-43c1-ad87-4a133874d8f0, host: tgju.org, path: /, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 53", server: sv10.speedur.ir, port: 8080, type: vless, tls: true, packet-encoding: xudp, uuid: a133853b-6954-43c1-ad87-4a133874d8f0, host: graphs.4cdn.de, path: /, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 57", server: trn27.mobileemdad.top, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: a133853b-6954-43c1-ad87-4a133874d8f0, servername: delivery.mp.microsoft.com, host: delivery.mp.microsoft.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ, short-id: e8f4426268c05621}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 32", server: 82.41.119.31, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322, servername: cdn-static.aleque-cdn.net, alpn: [http%2F1.1], network: ws, ws-opts: {path: /entry/aleque/xzone, headers: {Host: cdn-static.aleque-cdn.net}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 35", server: 3.97.54.16, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: f08dd7d5-13d4-4bfa-9796-248feb4d1796, servername: aws21-d83b.ir-learn.com, alpn: [http%2F1.1], network: ws, ws-opts: {path: /Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2, headers: {Host: aws21-d83b.ir-learn.com}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 43", server: aws21-d83b.ir-learn.com, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: f08dd7d5-13d4-4bfa-9796-248feb4d1796, servername: aws21-d83b.ir-learn.com, alpn: [http%2F1.1], network: ws, ws-opts: {path: /Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2, headers: {Host: aws21-d83b.ir-learn.com}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 40", server: fi-hs-004.superfast-vpn.com, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: fbadd970-1013-45f5-b935-cae7f1f89cf6, servername: www.googletagmanager.com, host: www.googletagmanager.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: nghLpPYdTb9_5hjwW3b8WxfzgxtCeYMR0pbkHyJ90Fg, short-id: df1984da}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@ConfigX2ray 41", server: 143.246.195.56, port: 8448, type: vless, tls: true, packet-encoding: xudp, uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3, servername: www.loopia.se, host: www.loopia.se, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: ipT42Jd5c_HMbbi-x0Qt12BGl2lGfJuZ5Im87DMfNGI, short-id: 497b9fa9b6050f45}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -488,39 +571,288 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
-      - "@ConfigX2ray 13"
-      - "@ConfigX2ray 10"
-      - "@ConfigX2ray 11"
-      - "@ConfigX2ray 12"
+      - "@ConfigX2ray 27"
+      - "@ConfigX2ray 46"
+      - "@ConfigX2ray 38"
+      - "@ConfigX2ray 49"
+      - "@ConfigX2ray 26"
+      - "@ConfigX2ray 34"
+      - "@ConfigX2ray 50"
+      - "@ConfigX2ray 47"
+      - "@ConfigX2ray 28"
+      - "@ConfigX2ray 51"
+      - "@ConfigX2ray 29"
+      - "@ConfigX2ray 48"
+      - ConfigX2ray35
+      - "@ConfigX2ray 23"
+      - ConfigX2ray34
+      - ConfigX2ray33
+      - ConfigX2ray32
+      - ConfigX2ray31
+      - ConfigX2ray30
+      - ConfigX2ray29
+      - ConfigX2ray28
+      - ConfigX2ray27
+      - "@ConfigX2ray 30"
+      - ConfigX2ray26
+      - ConfigX2ray25
+      - ConfigX2ray23
+      - ConfigX2ray22
+      - ConfigX2ray21
+      - ConfigX2ray14
+      - ConfigX2ray10
+      - ConfigX2ray9
+      - ConfigX2ray8
+      - ConfigX2ray7
+      - "@ConfigX2ray 16"
+      - "@ConfigX2ray 7"
+      - "@ConfigX2ray 5"
       - "@ConfigX2ray 14"
+      - "@ConfigX2ray 12"
+      - "@ConfigX2ray 17"
+      - "@ConfigX2ray 13"
+      - ConfigX2ray6
+      - ConfigX2ray13
+      - ConfigX2ray5
+      - ConfigX2ray4
+      - ConfigX2ray3
+      - ConfigX2ray12
+      - "@ConfigX2ray 11"
+      - "@ConfigX2ray 15"
+      - "@ConfigX2ray11"
       - "@ConfigX2ray 9"
+      - ConfigX2ray
+      - ConfigX2ray2
+      - "@ConfigX2ray 61"
+      - "@ConfigX2ray"
+      - "@ConfigX2ray1"
+      - "@ConfigX2ray 6"
+      - "@ConfigX2ray 10"
+      - "@ConfigX2ray 8"
+      - "@ConfigX2ray 24"
+      - "@ConfigX2ray 8 2"
+      - ConfigX2ray24
+      - "@ConfigX2ray 7 2"
+      - "@ConfigX2ray 6 2"
+      - "@ConfigX2ray 22"
+      - "@ConfigX2ray 44"
+      - "@ConfigX2ray 21"
+      - "@ConfigX2ray 20"
+      - "@ConfigX2ray 31"
+      - "@ConfigX2ray 25"
+      - "@ConfigX2ray 45"
       - "@ConfigX2ray 3"
+      - "@ConfigX2ray 4"
+      - "@ConfigX2ray 37"
+      - "@ConfigX2ray 39"
+      - "@ConfigX2ray 36"
+      - "@ConfigX2ray 19"
+      - "@ConfigX2ray 56"
+      - "@ConfigX2ray 52"
+      - "@ConfigX2ray 60"
+      - "@ConfigX2ray 58"
+      - "@ConfigX2ray 59"
+      - "@ConfigX2ray 55"
+      - "@ConfigX2ray 54"
+      - "@ConfigX2ray 53"
+      - "@ConfigX2ray 57"
+      - "@ConfigX2ray 32"
+      - "@ConfigX2ray 35"
+      - "@ConfigX2ray 43"
+      - "@ConfigX2ray 40"
+      - "@ConfigX2ray 41"
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     tolerance: 50
     proxies:
-      - "@ConfigX2ray 13"
-      - "@ConfigX2ray 10"
-      - "@ConfigX2ray 11"
-      - "@ConfigX2ray 12"
+      - "@ConfigX2ray 27"
+      - "@ConfigX2ray 46"
+      - "@ConfigX2ray 38"
+      - "@ConfigX2ray 49"
+      - "@ConfigX2ray 26"
+      - "@ConfigX2ray 34"
+      - "@ConfigX2ray 50"
+      - "@ConfigX2ray 47"
+      - "@ConfigX2ray 28"
+      - "@ConfigX2ray 51"
+      - "@ConfigX2ray 29"
+      - "@ConfigX2ray 48"
+      - ConfigX2ray35
+      - "@ConfigX2ray 23"
+      - ConfigX2ray34
+      - ConfigX2ray33
+      - ConfigX2ray32
+      - ConfigX2ray31
+      - ConfigX2ray30
+      - ConfigX2ray29
+      - ConfigX2ray28
+      - ConfigX2ray27
+      - "@ConfigX2ray 30"
+      - ConfigX2ray26
+      - ConfigX2ray25
+      - ConfigX2ray23
+      - ConfigX2ray22
+      - ConfigX2ray21
+      - ConfigX2ray14
+      - ConfigX2ray10
+      - ConfigX2ray9
+      - ConfigX2ray8
+      - ConfigX2ray7
+      - "@ConfigX2ray 16"
+      - "@ConfigX2ray 7"
+      - "@ConfigX2ray 5"
       - "@ConfigX2ray 14"
+      - "@ConfigX2ray 12"
+      - "@ConfigX2ray 17"
+      - "@ConfigX2ray 13"
+      - ConfigX2ray6
+      - ConfigX2ray13
+      - ConfigX2ray5
+      - ConfigX2ray4
+      - ConfigX2ray3
+      - ConfigX2ray12
+      - "@ConfigX2ray 11"
+      - "@ConfigX2ray 15"
+      - "@ConfigX2ray11"
       - "@ConfigX2ray 9"
+      - ConfigX2ray
+      - ConfigX2ray2
+      - "@ConfigX2ray 61"
+      - "@ConfigX2ray"
+      - "@ConfigX2ray1"
+      - "@ConfigX2ray 6"
+      - "@ConfigX2ray 10"
+      - "@ConfigX2ray 8"
+      - "@ConfigX2ray 24"
+      - "@ConfigX2ray 8 2"
+      - ConfigX2ray24
+      - "@ConfigX2ray 7 2"
+      - "@ConfigX2ray 6 2"
+      - "@ConfigX2ray 22"
+      - "@ConfigX2ray 44"
+      - "@ConfigX2ray 21"
+      - "@ConfigX2ray 20"
+      - "@ConfigX2ray 31"
+      - "@ConfigX2ray 25"
+      - "@ConfigX2ray 45"
       - "@ConfigX2ray 3"
+      - "@ConfigX2ray 4"
+      - "@ConfigX2ray 37"
+      - "@ConfigX2ray 39"
+      - "@ConfigX2ray 36"
+      - "@ConfigX2ray 19"
+      - "@ConfigX2ray 56"
+      - "@ConfigX2ray 52"
+      - "@ConfigX2ray 60"
+      - "@ConfigX2ray 58"
+      - "@ConfigX2ray 59"
+      - "@ConfigX2ray 55"
+      - "@ConfigX2ray 54"
+      - "@ConfigX2ray 53"
+      - "@ConfigX2ray 57"
+      - "@ConfigX2ray 32"
+      - "@ConfigX2ray 35"
+      - "@ConfigX2ray 43"
+      - "@ConfigX2ray 40"
+      - "@ConfigX2ray 41"
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 50
     proxies:
-      - "@ConfigX2ray 13"
-      - "@ConfigX2ray 10"
-      - "@ConfigX2ray 11"
-      - "@ConfigX2ray 12"
+      - "@ConfigX2ray 27"
+      - "@ConfigX2ray 46"
+      - "@ConfigX2ray 38"
+      - "@ConfigX2ray 49"
+      - "@ConfigX2ray 26"
+      - "@ConfigX2ray 34"
+      - "@ConfigX2ray 50"
+      - "@ConfigX2ray 47"
+      - "@ConfigX2ray 28"
+      - "@ConfigX2ray 51"
+      - "@ConfigX2ray 29"
+      - "@ConfigX2ray 48"
+      - ConfigX2ray35
+      - "@ConfigX2ray 23"
+      - ConfigX2ray34
+      - ConfigX2ray33
+      - ConfigX2ray32
+      - ConfigX2ray31
+      - ConfigX2ray30
+      - ConfigX2ray29
+      - ConfigX2ray28
+      - ConfigX2ray27
+      - "@ConfigX2ray 30"
+      - ConfigX2ray26
+      - ConfigX2ray25
+      - ConfigX2ray23
+      - ConfigX2ray22
+      - ConfigX2ray21
+      - ConfigX2ray14
+      - ConfigX2ray10
+      - ConfigX2ray9
+      - ConfigX2ray8
+      - ConfigX2ray7
+      - "@ConfigX2ray 16"
+      - "@ConfigX2ray 7"
+      - "@ConfigX2ray 5"
       - "@ConfigX2ray 14"
+      - "@ConfigX2ray 12"
+      - "@ConfigX2ray 17"
+      - "@ConfigX2ray 13"
+      - ConfigX2ray6
+      - ConfigX2ray13
+      - ConfigX2ray5
+      - ConfigX2ray4
+      - ConfigX2ray3
+      - ConfigX2ray12
+      - "@ConfigX2ray 11"
+      - "@ConfigX2ray 15"
+      - "@ConfigX2ray11"
       - "@ConfigX2ray 9"
+      - ConfigX2ray
+      - ConfigX2ray2
+      - "@ConfigX2ray 61"
+      - "@ConfigX2ray"
+      - "@ConfigX2ray1"
+      - "@ConfigX2ray 6"
+      - "@ConfigX2ray 10"
+      - "@ConfigX2ray 8"
+      - "@ConfigX2ray 24"
+      - "@ConfigX2ray 8 2"
+      - ConfigX2ray24
+      - "@ConfigX2ray 7 2"
+      - "@ConfigX2ray 6 2"
+      - "@ConfigX2ray 22"
+      - "@ConfigX2ray 44"
+      - "@ConfigX2ray 21"
+      - "@ConfigX2ray 20"
+      - "@ConfigX2ray 31"
+      - "@ConfigX2ray 25"
+      - "@ConfigX2ray 45"
       - "@ConfigX2ray 3"
+      - "@ConfigX2ray 4"
+      - "@ConfigX2ray 37"
+      - "@ConfigX2ray 39"
+      - "@ConfigX2ray 36"
+      - "@ConfigX2ray 19"
+      - "@ConfigX2ray 56"
+      - "@ConfigX2ray 52"
+      - "@ConfigX2ray 60"
+      - "@ConfigX2ray 58"
+      - "@ConfigX2ray 59"
+      - "@ConfigX2ray 55"
+      - "@ConfigX2ray 54"
+      - "@ConfigX2ray 53"
+      - "@ConfigX2ray 57"
+      - "@ConfigX2ray 32"
+      - "@ConfigX2ray 35"
+      - "@ConfigX2ray 43"
+      - "@ConfigX2ray 40"
+      - "@ConfigX2ray 41"
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -536,39 +868,288 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@ConfigX2ray 13"
-      - "@ConfigX2ray 10"
-      - "@ConfigX2ray 11"
-      - "@ConfigX2ray 12"
+      - "@ConfigX2ray 27"
+      - "@ConfigX2ray 46"
+      - "@ConfigX2ray 38"
+      - "@ConfigX2ray 49"
+      - "@ConfigX2ray 26"
+      - "@ConfigX2ray 34"
+      - "@ConfigX2ray 50"
+      - "@ConfigX2ray 47"
+      - "@ConfigX2ray 28"
+      - "@ConfigX2ray 51"
+      - "@ConfigX2ray 29"
+      - "@ConfigX2ray 48"
+      - ConfigX2ray35
+      - "@ConfigX2ray 23"
+      - ConfigX2ray34
+      - ConfigX2ray33
+      - ConfigX2ray32
+      - ConfigX2ray31
+      - ConfigX2ray30
+      - ConfigX2ray29
+      - ConfigX2ray28
+      - ConfigX2ray27
+      - "@ConfigX2ray 30"
+      - ConfigX2ray26
+      - ConfigX2ray25
+      - ConfigX2ray23
+      - ConfigX2ray22
+      - ConfigX2ray21
+      - ConfigX2ray14
+      - ConfigX2ray10
+      - ConfigX2ray9
+      - ConfigX2ray8
+      - ConfigX2ray7
+      - "@ConfigX2ray 16"
+      - "@ConfigX2ray 7"
+      - "@ConfigX2ray 5"
       - "@ConfigX2ray 14"
+      - "@ConfigX2ray 12"
+      - "@ConfigX2ray 17"
+      - "@ConfigX2ray 13"
+      - ConfigX2ray6
+      - ConfigX2ray13
+      - ConfigX2ray5
+      - ConfigX2ray4
+      - ConfigX2ray3
+      - ConfigX2ray12
+      - "@ConfigX2ray 11"
+      - "@ConfigX2ray 15"
+      - "@ConfigX2ray11"
       - "@ConfigX2ray 9"
+      - ConfigX2ray
+      - ConfigX2ray2
+      - "@ConfigX2ray 61"
+      - "@ConfigX2ray"
+      - "@ConfigX2ray1"
+      - "@ConfigX2ray 6"
+      - "@ConfigX2ray 10"
+      - "@ConfigX2ray 8"
+      - "@ConfigX2ray 24"
+      - "@ConfigX2ray 8 2"
+      - ConfigX2ray24
+      - "@ConfigX2ray 7 2"
+      - "@ConfigX2ray 6 2"
+      - "@ConfigX2ray 22"
+      - "@ConfigX2ray 44"
+      - "@ConfigX2ray 21"
+      - "@ConfigX2ray 20"
+      - "@ConfigX2ray 31"
+      - "@ConfigX2ray 25"
+      - "@ConfigX2ray 45"
       - "@ConfigX2ray 3"
+      - "@ConfigX2ray 4"
+      - "@ConfigX2ray 37"
+      - "@ConfigX2ray 39"
+      - "@ConfigX2ray 36"
+      - "@ConfigX2ray 19"
+      - "@ConfigX2ray 56"
+      - "@ConfigX2ray 52"
+      - "@ConfigX2ray 60"
+      - "@ConfigX2ray 58"
+      - "@ConfigX2ray 59"
+      - "@ConfigX2ray 55"
+      - "@ConfigX2ray 54"
+      - "@ConfigX2ray 53"
+      - "@ConfigX2ray 57"
+      - "@ConfigX2ray 32"
+      - "@ConfigX2ray 35"
+      - "@ConfigX2ray 43"
+      - "@ConfigX2ray 40"
+      - "@ConfigX2ray 41"
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@ConfigX2ray 13"
-      - "@ConfigX2ray 10"
-      - "@ConfigX2ray 11"
-      - "@ConfigX2ray 12"
+      - "@ConfigX2ray 27"
+      - "@ConfigX2ray 46"
+      - "@ConfigX2ray 38"
+      - "@ConfigX2ray 49"
+      - "@ConfigX2ray 26"
+      - "@ConfigX2ray 34"
+      - "@ConfigX2ray 50"
+      - "@ConfigX2ray 47"
+      - "@ConfigX2ray 28"
+      - "@ConfigX2ray 51"
+      - "@ConfigX2ray 29"
+      - "@ConfigX2ray 48"
+      - ConfigX2ray35
+      - "@ConfigX2ray 23"
+      - ConfigX2ray34
+      - ConfigX2ray33
+      - ConfigX2ray32
+      - ConfigX2ray31
+      - ConfigX2ray30
+      - ConfigX2ray29
+      - ConfigX2ray28
+      - ConfigX2ray27
+      - "@ConfigX2ray 30"
+      - ConfigX2ray26
+      - ConfigX2ray25
+      - ConfigX2ray23
+      - ConfigX2ray22
+      - ConfigX2ray21
+      - ConfigX2ray14
+      - ConfigX2ray10
+      - ConfigX2ray9
+      - ConfigX2ray8
+      - ConfigX2ray7
+      - "@ConfigX2ray 16"
+      - "@ConfigX2ray 7"
+      - "@ConfigX2ray 5"
       - "@ConfigX2ray 14"
+      - "@ConfigX2ray 12"
+      - "@ConfigX2ray 17"
+      - "@ConfigX2ray 13"
+      - ConfigX2ray6
+      - ConfigX2ray13
+      - ConfigX2ray5
+      - ConfigX2ray4
+      - ConfigX2ray3
+      - ConfigX2ray12
+      - "@ConfigX2ray 11"
+      - "@ConfigX2ray 15"
+      - "@ConfigX2ray11"
       - "@ConfigX2ray 9"
+      - ConfigX2ray
+      - ConfigX2ray2
+      - "@ConfigX2ray 61"
+      - "@ConfigX2ray"
+      - "@ConfigX2ray1"
+      - "@ConfigX2ray 6"
+      - "@ConfigX2ray 10"
+      - "@ConfigX2ray 8"
+      - "@ConfigX2ray 24"
+      - "@ConfigX2ray 8 2"
+      - ConfigX2ray24
+      - "@ConfigX2ray 7 2"
+      - "@ConfigX2ray 6 2"
+      - "@ConfigX2ray 22"
+      - "@ConfigX2ray 44"
+      - "@ConfigX2ray 21"
+      - "@ConfigX2ray 20"
+      - "@ConfigX2ray 31"
+      - "@ConfigX2ray 25"
+      - "@ConfigX2ray 45"
       - "@ConfigX2ray 3"
+      - "@ConfigX2ray 4"
+      - "@ConfigX2ray 37"
+      - "@ConfigX2ray 39"
+      - "@ConfigX2ray 36"
+      - "@ConfigX2ray 19"
+      - "@ConfigX2ray 56"
+      - "@ConfigX2ray 52"
+      - "@ConfigX2ray 60"
+      - "@ConfigX2ray 58"
+      - "@ConfigX2ray 59"
+      - "@ConfigX2ray 55"
+      - "@ConfigX2ray 54"
+      - "@ConfigX2ray 53"
+      - "@ConfigX2ray 57"
+      - "@ConfigX2ray 32"
+      - "@ConfigX2ray 35"
+      - "@ConfigX2ray 43"
+      - "@ConfigX2ray 40"
+      - "@ConfigX2ray 41"
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@ConfigX2ray 13"
-      - "@ConfigX2ray 10"
-      - "@ConfigX2ray 11"
-      - "@ConfigX2ray 12"
+      - "@ConfigX2ray 27"
+      - "@ConfigX2ray 46"
+      - "@ConfigX2ray 38"
+      - "@ConfigX2ray 49"
+      - "@ConfigX2ray 26"
+      - "@ConfigX2ray 34"
+      - "@ConfigX2ray 50"
+      - "@ConfigX2ray 47"
+      - "@ConfigX2ray 28"
+      - "@ConfigX2ray 51"
+      - "@ConfigX2ray 29"
+      - "@ConfigX2ray 48"
+      - ConfigX2ray35
+      - "@ConfigX2ray 23"
+      - ConfigX2ray34
+      - ConfigX2ray33
+      - ConfigX2ray32
+      - ConfigX2ray31
+      - ConfigX2ray30
+      - ConfigX2ray29
+      - ConfigX2ray28
+      - ConfigX2ray27
+      - "@ConfigX2ray 30"
+      - ConfigX2ray26
+      - ConfigX2ray25
+      - ConfigX2ray23
+      - ConfigX2ray22
+      - ConfigX2ray21
+      - ConfigX2ray14
+      - ConfigX2ray10
+      - ConfigX2ray9
+      - ConfigX2ray8
+      - ConfigX2ray7
+      - "@ConfigX2ray 16"
+      - "@ConfigX2ray 7"
+      - "@ConfigX2ray 5"
       - "@ConfigX2ray 14"
+      - "@ConfigX2ray 12"
+      - "@ConfigX2ray 17"
+      - "@ConfigX2ray 13"
+      - ConfigX2ray6
+      - ConfigX2ray13
+      - ConfigX2ray5
+      - ConfigX2ray4
+      - ConfigX2ray3
+      - ConfigX2ray12
+      - "@ConfigX2ray 11"
+      - "@ConfigX2ray 15"
+      - "@ConfigX2ray11"
       - "@ConfigX2ray 9"
+      - ConfigX2ray
+      - ConfigX2ray2
+      - "@ConfigX2ray 61"
+      - "@ConfigX2ray"
+      - "@ConfigX2ray1"
+      - "@ConfigX2ray 6"
+      - "@ConfigX2ray 10"
+      - "@ConfigX2ray 8"
+      - "@ConfigX2ray 24"
+      - "@ConfigX2ray 8 2"
+      - ConfigX2ray24
+      - "@ConfigX2ray 7 2"
+      - "@ConfigX2ray 6 2"
+      - "@ConfigX2ray 22"
+      - "@ConfigX2ray 44"
+      - "@ConfigX2ray 21"
+      - "@ConfigX2ray 20"
+      - "@ConfigX2ray 31"
+      - "@ConfigX2ray 25"
+      - "@ConfigX2ray 45"
       - "@ConfigX2ray 3"
+      - "@ConfigX2ray 4"
+      - "@ConfigX2ray 37"
+      - "@ConfigX2ray 39"
+      - "@ConfigX2ray 36"
+      - "@ConfigX2ray 19"
+      - "@ConfigX2ray 56"
+      - "@ConfigX2ray 52"
+      - "@ConfigX2ray 60"
+      - "@ConfigX2ray 58"
+      - "@ConfigX2ray 59"
+      - "@ConfigX2ray 55"
+      - "@ConfigX2ray 54"
+      - "@ConfigX2ray 53"
+      - "@ConfigX2ray 57"
+      - "@ConfigX2ray 32"
+      - "@ConfigX2ray 35"
+      - "@ConfigX2ray 43"
+      - "@ConfigX2ray 40"
+      - "@ConfigX2ray 41"
   - name: دانلود منیجر 📥
     type: select
     proxies:

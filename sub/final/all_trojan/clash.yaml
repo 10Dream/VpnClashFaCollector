@@ -465,47 +465,51 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: 248746 | ⚡️Telegram - t.me/SOSkeyNET, server: tyy129.magiclampcloud.com, port: 59443, type: trojan, password: 0255972f1b5cc33c6f87fbc561085684, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 248795 | ⚡️Telegram - t.me/LonUp_M, server: tyy129.magiclampcloud.com, port: 59443, type: trojan, password: 0255972f1b5cc33c6f87fbc561085684, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 248730 | ⚡️Telegram - t.me/SOSkeyNET, server: 193.8.139.22, port: 443, type: trojan, password: DyxOlYWfEYVf, sni: sb24.ir, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 248779 | ⚡️Telegram - t.me/LonUp_M, server: 193.8.139.22, port: 443, type: trojan, password: DyxOlYWfEYVf, sni: sb24.ir, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: configraygan, server: ssl-ger.zorfel.ir, port: 8443, type: trojan, password: F1V7MhBl382cAjQnT8MJ9y9DUSQ1uN2J, sni: play.google.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 248565 | ⚡️Telegram - t.me/SOSkeyNET, server: tr.itgyounes.ir, port: 2053, type: trojan, password: I5Xy4mxHTWyptAkmPJ-CadfMrOKv_1Eu, sni: www.speedtest.net, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 248567 | ⚡️Telegram - t.me/SOSkeyNET, server: tr.itgyounes.ir, port: 2053, type: trojan, password: I5Xy4mxHTWyptAkmPJ-CadfMrOKv_1Eu, sni: www.speedtest.net, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 248614 | ⚡️Telegram - t.me/LonUp_M, server: tr.itgyounes.ir, port: 2053, type: trojan, password: I5Xy4mxHTWyptAkmPJ-CadfMrOKv_1Eu, sni: www.speedtest.net, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 248616 | ⚡️Telegram - t.me/LonUp_M, server: tr.itgyounes.ir, port: 2053, type: trojan, password: I5Xy4mxHTWyptAkmPJ-CadfMrOKv_1Eu, sni: www.speedtest.net, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 169.197.140.218:443, server: 169.197.140.218, port: 443, type: trojan, password: 0ab6c98dae3b48e8b9c4a776b6c9c19a, sni: learn.discoverfreshgraduatejobsstartyourprofessionaljourney.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 256460 | ⚡️Telegram - t.me/SOSkeyNET, server: 169.197.140.218, port: 443, type: trojan, password: 0ab6c98dae3b48e8b9c4a776b6c9c19a, sni: learn.discoverfreshgraduatejobsstartyourprofessionaljourney.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 256509 | ⚡️Telegram - t.me/LonUp_M, server: 169.197.140.218, port: 443, type: trojan, password: 0ab6c98dae3b48e8b9c4a776b6c9c19a, sni: learn.discoverfreshgraduatejobsstartyourprofessionaljourney.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 169.197.140.245:443, server: 169.197.140.245, port: 443, type: trojan, password: 0ab6c98dae3b48e8b9c4a776b6c9c19a, sni: www.discoverfreshgraduatejobsstartyourprofessionaljourney.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 256465 | ⚡️Telegram - t.me/SOSkeyNET, server: 169.197.140.245, port: 443, type: trojan, password: 0ab6c98dae3b48e8b9c4a776b6c9c19a, sni: www.discoverfreshgraduatejobsstartyourprofessionaljourney.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 256514 | ⚡️Telegram - t.me/LonUp_M, server: 169.197.140.245, port: 443, type: trojan, password: 0ab6c98dae3b48e8b9c4a776b6c9c19a, sni: www.discoverfreshgraduatejobsstartyourprofessionaljourney.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 170.101.101.53:443, server: 170.101.101.53, port: 443, type: trojan, password: 0ab6c98dae3b48e8b9c4a776b6c9c19a, sni: www.explorecreativejobsandenhanceyourcareerportfolio.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 256494 | ⚡️Telegram - t.me/SOSkeyNET, server: 170.101.101.53, port: 443, type: trojan, password: 0ab6c98dae3b48e8b9c4a776b6c9c19a, sni: www.explorecreativejobsandenhanceyourcareerportfolio.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 256543 | ⚡️Telegram - t.me/LonUp_M, server: 170.101.101.53, port: 443, type: trojan, password: 0ab6c98dae3b48e8b9c4a776b6c9c19a, sni: www.explorecreativejobsandenhanceyourcareerportfolio.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 66.163.112.13:443, server: 66.163.112.13, port: 443, type: trojan, password: 0ab6c98dae3b48e8b9c4a776b6c9c19a, sni: blog.unlockyourfuturefindyourperfectcareer.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 256448 | ⚡️Telegram - t.me/SOSkeyNET, server: 66.163.112.13, port: 443, type: trojan, password: 0ab6c98dae3b48e8b9c4a776b6c9c19a, sni: blog.unlockyourfuturefindyourperfectcareer.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 256497 | ⚡️Telegram - t.me/LonUp_M, server: 66.163.112.13, port: 443, type: trojan, password: 0ab6c98dae3b48e8b9c4a776b6c9c19a, sni: blog.unlockyourfuturefindyourperfectcareer.com, skip-cert-verify: false, udp: true, tfo: false}
   - {name: outgoing-ladybird.rooster465.autos:443, server: outgoing-ladybird.rooster465.autos, port: 443, type: trojan, password: IL37892054, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 256363 | ⚡️Telegram - t.me/SOSkeyNET, server: 46.226.166.205, port: 32441, type: trojan, password: JuxxshFRCn, sni: www.nvidia.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 256412 | ⚡️Telegram - t.me/LonUp_M, server: 46.226.166.205, port: 32441, type: trojan, password: JuxxshFRCn, sni: www.nvidia.com, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 172.67.191.189:443, server: 172.67.191.189, port: 443, type: trojan, password: OVsFRZT5jG, sni: web.teama.tk, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: web.teama.tk}}, udp: true, tfo: false}
-  - {name: 248775 | ⚡️Telegram - t.me/SOSkeyNET, server: 45.135.228.80, port: 443, type: trojan, password: UX82473651, sni: faithful-lemming.otter826.click, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 248824 | ⚡️Telegram - t.me/LonUp_M, server: 45.135.228.80, port: 443, type: trojan, password: UX82473651, sni: faithful-lemming.otter826.click, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 255878 | ⚡️Telegram - t.me/SOSkeyNET, server: proxy.csctvawtfagent.com, port: 443, type: trojan, password: SvCfTrojanbcdd0a945ddc, sni: proxy.csctvawtfagent.com, skip-cert-verify: false, network: ws, ws-opts: {path: /trojan-cf, headers: {Host: proxy.csctvawtfagent.com}}, udp: true, tfo: false}
+  - {name: 255927 | ⚡️Telegram - t.me/LonUp_M, server: proxy.csctvawtfagent.com, port: 443, type: trojan, password: SvCfTrojanbcdd0a945ddc, sni: proxy.csctvawtfagent.com, skip-cert-verify: false, network: ws, ws-opts: {path: /trojan-cf, headers: {Host: proxy.csctvawtfagent.com}}, udp: true, tfo: false}
   - {name: top-goshawk.rooster465.autos:443, server: top-goshawk.rooster465.autos, port: 443, type: trojan, password: WF42809561, sni: top-goshawk.rooster465.autos, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 255336 | ⚡️Telegram - t.me/SOSkeyNET, server: 31.58.46.233, port: 443, type: trojan, password: YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm, sni: lv.bloody-vpn.fun, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 255385 | ⚡️Telegram - t.me/LonUp_M, server: 31.58.46.233, port: 443, type: trojan, password: YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm, sni: lv.bloody-vpn.fun, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 172.67.191.189:2053, server: 172.67.191.189, port: 2053, type: trojan, password: ZJU29smXwp, sni: web2.teama.tk, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: web2.teama.tk}}, udp: true, tfo: false}
   - {name: 172.67.68.87:2053, server: 172.67.68.87, port: 2053, type: trojan, password: ZJU29smXwp, sni: Web2.teama.tk, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: Web2.teama.tk}}, udp: true, tfo: false}
   - {name: 45.85.118.0:2053, server: 45.85.118.0, port: 2053, type: trojan, password: ZJU29smXwp, sni: web2.teama.tk, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: web2.teama.tk}}, udp: true, tfo: false}
   - {name: 65.109.129.120:80, server: 65.109.129.120, port: 80, type: trojan, password: b65cbe72-59e2-4011-a22b-760621b5921f, sni: fl.configasli.xyz, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 248748 | ⚡️Telegram - t.me/SOSkeyNET, server: tyy129.magiclampcloud.com, port: 59443, type: trojan, password: b6fde90b3a0080e7547099633e8d4a32, sni: tyy129.magiclampcloud.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 248797 | ⚡️Telegram - t.me/LonUp_M, server: tyy129.magiclampcloud.com, port: 59443, type: trojan, password: b6fde90b3a0080e7547099633e8d4a32, sni: tyy129.magiclampcloud.com, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 185.143.235.5:443, server: 185.143.235.5, port: 443, type: trojan, password: "biS(YrwB,3L$", sni: mydigipay.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 248308 | ⚡️Telegram - t.me/SOSkeyNET, server: 104.26.5.57, port: 443, type: trojan, password: bpb-trojan, sni: kargar001.pages.dev, skip-cert-verify: false, network: ws, ws-opts: {path: /tr, headers: {Host: kargar001.pages.dev}}, udp: true, tfo: false}
-  - {name: 248357 | ⚡️Telegram - t.me/LonUp_M, server: 104.26.5.57, port: 443, type: trojan, password: bpb-trojan, sni: kargar001.pages.dev, skip-cert-verify: false, network: ws, ws-opts: {path: /tr, headers: {Host: kargar001.pages.dev}}, udp: true, tfo: false}
-  - {name: 248447 | ⚡️Telegram - t.me/SOSkeyNET, server: trj.thugiping.com, port: 443, type: trojan, password: db266163-bcd8-4d17-bd11-89dc2d47fe71, sni: grmtrj.thugiping.com, skip-cert-verify: false, network: ws, ws-opts: {path: "", headers: {Host: grmtrj.thugiping.com}}, udp: true, tfo: false}
-  - {name: 248496 | ⚡️Telegram - t.me/LonUp_M, server: trj.thugiping.com, port: 443, type: trojan, password: db266163-bcd8-4d17-bd11-89dc2d47fe71, sni: grmtrj.thugiping.com, skip-cert-verify: false, network: ws, ws-opts: {path: "", headers: {Host: grmtrj.thugiping.com}}, udp: true, tfo: false}
-  - {name: 248496 | ⚡️Telegram - t.me/SOSkeyNET, server: 172.64.152.23, port: 443, type: trojan, password: humanity, sni: www.calmlunch.com, skip-cert-verify: false, network: ws, ws-opts: {path: /assignment, headers: {Host: www.calmlunch.com}}, udp: true, tfo: false}
-  - {name: 248545 | ⚡️Telegram - t.me/LonUp_M, server: 172.64.152.23, port: 443, type: trojan, password: humanity, sni: www.calmlunch.com, skip-cert-verify: false, network: ws, ws-opts: {path: /assignment, headers: {Host: www.calmlunch.com}}, udp: true, tfo: false}
-  - {name: 248610 | ⚡️Telegram - t.me/SOSkeyNET, server: 188.114.98.0, port: 443, type: trojan, password: humanity, sni: www.calmlunch.com, skip-cert-verify: false, network: ws, ws-opts: {path: /assignment, headers: {Host: www.calmlunch.com}}, udp: true, tfo: false}
-  - {name: 248659 | ⚡️Telegram - t.me/LonUp_M, server: 188.114.98.0, port: 443, type: trojan, password: humanity, sni: www.calmlunch.com, skip-cert-verify: false, network: ws, ws-opts: {path: /assignment, headers: {Host: www.calmlunch.com}}, udp: true, tfo: false}
   - {name: v1.dabache.top:443, server: v1.dabache.top, port: 443, type: trojan, password: humanity, sni: www.multiplydose.com, skip-cert-verify: false, network: ws, ws-opts: {path: /assignment, headers: {Host: www.multiplydose.com}}, udp: true, tfo: false}
   - {name: www.gossipglove.com:443, server: www.gossipglove.com, port: 443, type: trojan, password: humanity, sni: www.gossipglove.com, skip-cert-verify: false, network: ws, ws-opts: {path: /assignment, headers: {Host: www.gossipglove.com}}, udp: true, tfo: false}
-  - {name: configraygan 2, server: ipfaast1.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: configraygan 3, server: ipfaast1.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: configraygan 4, server: ipfaast1.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@ConfigX2ray 13", server: ipfaast1.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@ConfigX2ray 10", server: ipfaast1.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: configraygan 5, server: ipfaast2.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: configraygan 6, server: ipfaast2.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@ConfigX2ray 11", server: ipfaast2.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@ConfigX2ray 12", server: ipfaast2.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@ConfigX2ray 14", server: ipfaast2.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 255671 | ⚡️Telegram - t.me/SOSkeyNET, server: www.multiplydose.com, port: 443, type: trojan, password: humanity, sni: www.multiplydose.com, skip-cert-verify: false, network: ws, ws-opts: {path: /assignment, headers: {Host: www.multiplydose.com}}, udp: true, tfo: false}
+  - {name: 255720 | ⚡️Telegram - t.me/LonUp_M, server: www.multiplydose.com, port: 443, type: trojan, password: humanity, sni: www.multiplydose.com, skip-cert-verify: false, network: ws, ws-opts: {path: /assignment, headers: {Host: www.multiplydose.com}}, udp: true, tfo: false}
+  - {name: 255651 | ⚡️Telegram - t.me/SOSkeyNET, server: 188.114.96.3, port: 443, type: trojan, password: mitivpn, sni: www.clouds.lifestyle, skip-cert-verify: false, network: ws, ws-opts: {path: /31641/mitivpn, headers: {Host: www.clouds.lifestyle}}, udp: true, tfo: false}
+  - {name: 255700 | ⚡️Telegram - t.me/LonUp_M, server: 188.114.96.3, port: 443, type: trojan, password: mitivpn, sni: www.clouds.lifestyle, skip-cert-verify: false, network: ws, ws-opts: {path: /31641/mitivpn, headers: {Host: www.clouds.lifestyle}}, udp: true, tfo: false}
+  - {name: 255880 | ⚡️Telegram - t.me/SOSkeyNET, server: 216.24.57.18, port: 443, type: trojan, password: mitivpn, sni: www.khadamat-24.ir, skip-cert-verify: false, network: ws, ws-opts: {path: /45763/mitivpn, headers: {Host: www.khadamat-24.ir}}, udp: true, tfo: false}
+  - {name: 255929 | ⚡️Telegram - t.me/LonUp_M, server: 216.24.57.18, port: 443, type: trojan, password: mitivpn, sni: www.khadamat-24.ir, skip-cert-verify: false, network: ws, ws-opts: {path: /45763/mitivpn, headers: {Host: www.khadamat-24.ir}}, udp: true, tfo: false}
+  - {name: 255953 | ⚡️Telegram - t.me/SOSkeyNET, server: cdn.deep-seek.website, port: 443, type: trojan, password: mitivpn, sni: www.clouds.lifestyle, skip-cert-verify: false, network: ws, ws-opts: {path: /31642/mitivpn, headers: {Host: www.clouds.lifestyle}}, udp: true, tfo: false}
+  - {name: 256002 | ⚡️Telegram - t.me/LonUp_M, server: cdn.deep-seek.website, port: 443, type: trojan, password: mitivpn, sni: www.clouds.lifestyle, skip-cert-verify: false, network: ws, ws-opts: {path: /31642/mitivpn, headers: {Host: www.clouds.lifestyle}}, udp: true, tfo: false}
+  - {name: 255952 | ⚡️Telegram - t.me/SOSkeyNET, server: cdn.deepseek.lifestyle, port: 443, type: trojan, password: mitivpn, sni: www.cloods.online, skip-cert-verify: false, network: ws, ws-opts: {path: /45763/mitivpn, headers: {Host: www.cloods.online}}, udp: true, tfo: false}
+  - {name: 256001 | ⚡️Telegram - t.me/LonUp_M, server: cdn.deepseek.lifestyle, port: 443, type: trojan, password: mitivpn, sni: www.cloods.online, skip-cert-verify: false, network: ws, ws-opts: {path: /45763/mitivpn, headers: {Host: www.cloods.online}}, udp: true, tfo: false}
+  - {name: 255951 | ⚡️Telegram - t.me/SOSkeyNET, server: deepseek.lifestyle, port: 443, type: trojan, password: mitivpn, sni: www.deepseek.lifestyle, skip-cert-verify: false, network: ws, ws-opts: {path: /45763/mitivpn, headers: {Host: www.deepseek.lifestyle}}, udp: true, tfo: false}
+  - {name: 256000 | ⚡️Telegram - t.me/LonUp_M, server: deepseek.lifestyle, port: 443, type: trojan, password: mitivpn, sni: www.deepseek.lifestyle, skip-cert-verify: false, network: ws, ws-opts: {path: /45763/mitivpn, headers: {Host: www.deepseek.lifestyle}}, udp: true, tfo: false}
+  - {name: www.cloods.online:443, server: www.cloods.online, port: 443, type: trojan, password: mitivpn, sni: www.cloods.online, skip-cert-verify: false, network: ws, ws-opts: {path: /45763/mitivpn, headers: {Host: www.cloods.online}}, udp: true, tfo: false}
+  - {name: 255950 | ⚡️Telegram - t.me/SOSkeyNET, server: www.cloods.online, port: 443, type: trojan, password: mitivpn, sni: www.cloods.online, skip-cert-verify: false, network: ws, ws-opts: {path: /45763/mitivpn, headers: {Host: www.cloods.online}}, udp: true, tfo: false}
+  - {name: 255999 | ⚡️Telegram - t.me/LonUp_M, server: www.cloods.online, port: 443, type: trojan, password: mitivpn, sni: www.cloods.online, skip-cert-verify: false, network: ws, ws-opts: {path: /45763/mitivpn, headers: {Host: www.cloods.online}}, udp: true, tfo: false}
+  - {name: 255874 | ⚡️Telegram - t.me/SOSkeyNET, server: www.deepseek.lifestyle, port: 443, type: trojan, password: mitivpn, sni: www.deepseek.lifestyle, skip-cert-verify: false, network: ws, ws-opts: {path: /45763/mitivpn, headers: {Host: www.deepseek.lifestyle}}, udp: true, tfo: false}
+  - {name: 255923 | ⚡️Telegram - t.me/LonUp_M, server: www.deepseek.lifestyle, port: 443, type: trojan, password: mitivpn, sni: www.deepseek.lifestyle, skip-cert-verify: false, network: ws, ws-opts: {path: /45763/mitivpn, headers: {Host: www.deepseek.lifestyle}}, udp: true, tfo: false}
   - {name: 84.32.9.60:4443, server: 84.32.9.60, port: 4443, type: trojan, password: strong-secret-pass-777, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 13.36.242.117:22223, server: 13.36.242.117, port: 22223, type: trojan, password: telegram-id-directvpn, sni: trojan.burgerip.co.uk, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 13.37.130.107:22223, server: 13.37.130.107, port: 22223, type: trojan, password: telegram-id-directvpn, sni: trojan.burgerip.co.uk, skip-cert-verify: false, udp: true, tfo: false}
@@ -553,47 +557,51 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
-      - 248746 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248795 | ⚡️Telegram - t.me/LonUp_M
-      - 248730 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248779 | ⚡️Telegram - t.me/LonUp_M
-      - configraygan
-      - 248565 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248567 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248614 | ⚡️Telegram - t.me/LonUp_M
-      - 248616 | ⚡️Telegram - t.me/LonUp_M
+      - 169.197.140.218:443
+      - 256460 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256509 | ⚡️Telegram - t.me/LonUp_M
+      - 169.197.140.245:443
+      - 256465 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256514 | ⚡️Telegram - t.me/LonUp_M
+      - 170.101.101.53:443
+      - 256494 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256543 | ⚡️Telegram - t.me/LonUp_M
+      - 66.163.112.13:443
+      - 256448 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256497 | ⚡️Telegram - t.me/LonUp_M
       - outgoing-ladybird.rooster465.autos:443
+      - 256363 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256412 | ⚡️Telegram - t.me/LonUp_M
       - 172.67.191.189:443
-      - 248775 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248824 | ⚡️Telegram - t.me/LonUp_M
+      - 255878 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255927 | ⚡️Telegram - t.me/LonUp_M
       - top-goshawk.rooster465.autos:443
+      - 255336 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255385 | ⚡️Telegram - t.me/LonUp_M
       - 172.67.191.189:2053
       - 172.67.68.87:2053
       - 45.85.118.0:2053
       - 65.109.129.120:80
-      - 248748 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248797 | ⚡️Telegram - t.me/LonUp_M
       - 185.143.235.5:443
-      - 248308 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248357 | ⚡️Telegram - t.me/LonUp_M
-      - 248447 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248496 | ⚡️Telegram - t.me/LonUp_M
-      - 248496 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248545 | ⚡️Telegram - t.me/LonUp_M
-      - 248610 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248659 | ⚡️Telegram - t.me/LonUp_M
       - v1.dabache.top:443
       - www.gossipglove.com:443
-      - configraygan 2
-      - configraygan 3
-      - configraygan 4
-      - "@ConfigX2ray 13"
-      - "@ConfigX2ray 10"
-      - configraygan 5
-      - configraygan 6
-      - "@ConfigX2ray 11"
-      - "@ConfigX2ray 12"
-      - "@ConfigX2ray 14"
+      - 255671 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255720 | ⚡️Telegram - t.me/LonUp_M
+      - 255651 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255700 | ⚡️Telegram - t.me/LonUp_M
+      - 255880 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255929 | ⚡️Telegram - t.me/LonUp_M
+      - 255953 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256002 | ⚡️Telegram - t.me/LonUp_M
+      - 255952 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256001 | ⚡️Telegram - t.me/LonUp_M
+      - 255951 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256000 | ⚡️Telegram - t.me/LonUp_M
+      - www.cloods.online:443
+      - 255950 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255999 | ⚡️Telegram - t.me/LonUp_M
+      - 255874 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255923 | ⚡️Telegram - t.me/LonUp_M
       - 84.32.9.60:4443
       - 13.36.242.117:22223
       - 13.37.130.107:22223
@@ -631,47 +639,51 @@ proxy-groups:
     interval: 600
     tolerance: 50
     proxies:
-      - 248746 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248795 | ⚡️Telegram - t.me/LonUp_M
-      - 248730 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248779 | ⚡️Telegram - t.me/LonUp_M
-      - configraygan
-      - 248565 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248567 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248614 | ⚡️Telegram - t.me/LonUp_M
-      - 248616 | ⚡️Telegram - t.me/LonUp_M
+      - 169.197.140.218:443
+      - 256460 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256509 | ⚡️Telegram - t.me/LonUp_M
+      - 169.197.140.245:443
+      - 256465 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256514 | ⚡️Telegram - t.me/LonUp_M
+      - 170.101.101.53:443
+      - 256494 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256543 | ⚡️Telegram - t.me/LonUp_M
+      - 66.163.112.13:443
+      - 256448 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256497 | ⚡️Telegram - t.me/LonUp_M
       - outgoing-ladybird.rooster465.autos:443
+      - 256363 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256412 | ⚡️Telegram - t.me/LonUp_M
       - 172.67.191.189:443
-      - 248775 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248824 | ⚡️Telegram - t.me/LonUp_M
+      - 255878 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255927 | ⚡️Telegram - t.me/LonUp_M
       - top-goshawk.rooster465.autos:443
+      - 255336 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255385 | ⚡️Telegram - t.me/LonUp_M
       - 172.67.191.189:2053
       - 172.67.68.87:2053
       - 45.85.118.0:2053
       - 65.109.129.120:80
-      - 248748 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248797 | ⚡️Telegram - t.me/LonUp_M
       - 185.143.235.5:443
-      - 248308 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248357 | ⚡️Telegram - t.me/LonUp_M
-      - 248447 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248496 | ⚡️Telegram - t.me/LonUp_M
-      - 248496 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248545 | ⚡️Telegram - t.me/LonUp_M
-      - 248610 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248659 | ⚡️Telegram - t.me/LonUp_M
       - v1.dabache.top:443
       - www.gossipglove.com:443
-      - configraygan 2
-      - configraygan 3
-      - configraygan 4
-      - "@ConfigX2ray 13"
-      - "@ConfigX2ray 10"
-      - configraygan 5
-      - configraygan 6
-      - "@ConfigX2ray 11"
-      - "@ConfigX2ray 12"
-      - "@ConfigX2ray 14"
+      - 255671 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255720 | ⚡️Telegram - t.me/LonUp_M
+      - 255651 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255700 | ⚡️Telegram - t.me/LonUp_M
+      - 255880 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255929 | ⚡️Telegram - t.me/LonUp_M
+      - 255953 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256002 | ⚡️Telegram - t.me/LonUp_M
+      - 255952 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256001 | ⚡️Telegram - t.me/LonUp_M
+      - 255951 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256000 | ⚡️Telegram - t.me/LonUp_M
+      - www.cloods.online:443
+      - 255950 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255999 | ⚡️Telegram - t.me/LonUp_M
+      - 255874 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255923 | ⚡️Telegram - t.me/LonUp_M
       - 84.32.9.60:4443
       - 13.36.242.117:22223
       - 13.37.130.107:22223
@@ -709,47 +721,51 @@ proxy-groups:
     interval: 600
     tolerance: 50
     proxies:
-      - 248746 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248795 | ⚡️Telegram - t.me/LonUp_M
-      - 248730 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248779 | ⚡️Telegram - t.me/LonUp_M
-      - configraygan
-      - 248565 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248567 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248614 | ⚡️Telegram - t.me/LonUp_M
-      - 248616 | ⚡️Telegram - t.me/LonUp_M
+      - 169.197.140.218:443
+      - 256460 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256509 | ⚡️Telegram - t.me/LonUp_M
+      - 169.197.140.245:443
+      - 256465 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256514 | ⚡️Telegram - t.me/LonUp_M
+      - 170.101.101.53:443
+      - 256494 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256543 | ⚡️Telegram - t.me/LonUp_M
+      - 66.163.112.13:443
+      - 256448 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256497 | ⚡️Telegram - t.me/LonUp_M
       - outgoing-ladybird.rooster465.autos:443
+      - 256363 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256412 | ⚡️Telegram - t.me/LonUp_M
       - 172.67.191.189:443
-      - 248775 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248824 | ⚡️Telegram - t.me/LonUp_M
+      - 255878 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255927 | ⚡️Telegram - t.me/LonUp_M
       - top-goshawk.rooster465.autos:443
+      - 255336 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255385 | ⚡️Telegram - t.me/LonUp_M
       - 172.67.191.189:2053
       - 172.67.68.87:2053
       - 45.85.118.0:2053
       - 65.109.129.120:80
-      - 248748 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248797 | ⚡️Telegram - t.me/LonUp_M
       - 185.143.235.5:443
-      - 248308 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248357 | ⚡️Telegram - t.me/LonUp_M
-      - 248447 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248496 | ⚡️Telegram - t.me/LonUp_M
-      - 248496 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248545 | ⚡️Telegram - t.me/LonUp_M
-      - 248610 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248659 | ⚡️Telegram - t.me/LonUp_M
       - v1.dabache.top:443
       - www.gossipglove.com:443
-      - configraygan 2
-      - configraygan 3
-      - configraygan 4
-      - "@ConfigX2ray 13"
-      - "@ConfigX2ray 10"
-      - configraygan 5
-      - configraygan 6
-      - "@ConfigX2ray 11"
-      - "@ConfigX2ray 12"
-      - "@ConfigX2ray 14"
+      - 255671 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255720 | ⚡️Telegram - t.me/LonUp_M
+      - 255651 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255700 | ⚡️Telegram - t.me/LonUp_M
+      - 255880 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255929 | ⚡️Telegram - t.me/LonUp_M
+      - 255953 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256002 | ⚡️Telegram - t.me/LonUp_M
+      - 255952 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256001 | ⚡️Telegram - t.me/LonUp_M
+      - 255951 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256000 | ⚡️Telegram - t.me/LonUp_M
+      - www.cloods.online:443
+      - 255950 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255999 | ⚡️Telegram - t.me/LonUp_M
+      - 255874 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255923 | ⚡️Telegram - t.me/LonUp_M
       - 84.32.9.60:4443
       - 13.36.242.117:22223
       - 13.37.130.107:22223
@@ -796,47 +812,51 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - 248746 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248795 | ⚡️Telegram - t.me/LonUp_M
-      - 248730 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248779 | ⚡️Telegram - t.me/LonUp_M
-      - configraygan
-      - 248565 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248567 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248614 | ⚡️Telegram - t.me/LonUp_M
-      - 248616 | ⚡️Telegram - t.me/LonUp_M
+      - 169.197.140.218:443
+      - 256460 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256509 | ⚡️Telegram - t.me/LonUp_M
+      - 169.197.140.245:443
+      - 256465 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256514 | ⚡️Telegram - t.me/LonUp_M
+      - 170.101.101.53:443
+      - 256494 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256543 | ⚡️Telegram - t.me/LonUp_M
+      - 66.163.112.13:443
+      - 256448 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256497 | ⚡️Telegram - t.me/LonUp_M
       - outgoing-ladybird.rooster465.autos:443
+      - 256363 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256412 | ⚡️Telegram - t.me/LonUp_M
       - 172.67.191.189:443
-      - 248775 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248824 | ⚡️Telegram - t.me/LonUp_M
+      - 255878 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255927 | ⚡️Telegram - t.me/LonUp_M
       - top-goshawk.rooster465.autos:443
+      - 255336 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255385 | ⚡️Telegram - t.me/LonUp_M
       - 172.67.191.189:2053
       - 172.67.68.87:2053
       - 45.85.118.0:2053
       - 65.109.129.120:80
-      - 248748 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248797 | ⚡️Telegram - t.me/LonUp_M
       - 185.143.235.5:443
-      - 248308 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248357 | ⚡️Telegram - t.me/LonUp_M
-      - 248447 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248496 | ⚡️Telegram - t.me/LonUp_M
-      - 248496 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248545 | ⚡️Telegram - t.me/LonUp_M
-      - 248610 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248659 | ⚡️Telegram - t.me/LonUp_M
       - v1.dabache.top:443
       - www.gossipglove.com:443
-      - configraygan 2
-      - configraygan 3
-      - configraygan 4
-      - "@ConfigX2ray 13"
-      - "@ConfigX2ray 10"
-      - configraygan 5
-      - configraygan 6
-      - "@ConfigX2ray 11"
-      - "@ConfigX2ray 12"
-      - "@ConfigX2ray 14"
+      - 255671 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255720 | ⚡️Telegram - t.me/LonUp_M
+      - 255651 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255700 | ⚡️Telegram - t.me/LonUp_M
+      - 255880 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255929 | ⚡️Telegram - t.me/LonUp_M
+      - 255953 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256002 | ⚡️Telegram - t.me/LonUp_M
+      - 255952 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256001 | ⚡️Telegram - t.me/LonUp_M
+      - 255951 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256000 | ⚡️Telegram - t.me/LonUp_M
+      - www.cloods.online:443
+      - 255950 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255999 | ⚡️Telegram - t.me/LonUp_M
+      - 255874 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255923 | ⚡️Telegram - t.me/LonUp_M
       - 84.32.9.60:4443
       - 13.36.242.117:22223
       - 13.37.130.107:22223
@@ -874,47 +894,51 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - 248746 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248795 | ⚡️Telegram - t.me/LonUp_M
-      - 248730 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248779 | ⚡️Telegram - t.me/LonUp_M
-      - configraygan
-      - 248565 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248567 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248614 | ⚡️Telegram - t.me/LonUp_M
-      - 248616 | ⚡️Telegram - t.me/LonUp_M
+      - 169.197.140.218:443
+      - 256460 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256509 | ⚡️Telegram - t.me/LonUp_M
+      - 169.197.140.245:443
+      - 256465 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256514 | ⚡️Telegram - t.me/LonUp_M
+      - 170.101.101.53:443
+      - 256494 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256543 | ⚡️Telegram - t.me/LonUp_M
+      - 66.163.112.13:443
+      - 256448 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256497 | ⚡️Telegram - t.me/LonUp_M
       - outgoing-ladybird.rooster465.autos:443
+      - 256363 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256412 | ⚡️Telegram - t.me/LonUp_M
       - 172.67.191.189:443
-      - 248775 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248824 | ⚡️Telegram - t.me/LonUp_M
+      - 255878 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255927 | ⚡️Telegram - t.me/LonUp_M
       - top-goshawk.rooster465.autos:443
+      - 255336 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255385 | ⚡️Telegram - t.me/LonUp_M
       - 172.67.191.189:2053
       - 172.67.68.87:2053
       - 45.85.118.0:2053
       - 65.109.129.120:80
-      - 248748 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248797 | ⚡️Telegram - t.me/LonUp_M
       - 185.143.235.5:443
-      - 248308 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248357 | ⚡️Telegram - t.me/LonUp_M
-      - 248447 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248496 | ⚡️Telegram - t.me/LonUp_M
-      - 248496 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248545 | ⚡️Telegram - t.me/LonUp_M
-      - 248610 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248659 | ⚡️Telegram - t.me/LonUp_M
       - v1.dabache.top:443
       - www.gossipglove.com:443
-      - configraygan 2
-      - configraygan 3
-      - configraygan 4
-      - "@ConfigX2ray 13"
-      - "@ConfigX2ray 10"
-      - configraygan 5
-      - configraygan 6
-      - "@ConfigX2ray 11"
-      - "@ConfigX2ray 12"
-      - "@ConfigX2ray 14"
+      - 255671 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255720 | ⚡️Telegram - t.me/LonUp_M
+      - 255651 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255700 | ⚡️Telegram - t.me/LonUp_M
+      - 255880 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255929 | ⚡️Telegram - t.me/LonUp_M
+      - 255953 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256002 | ⚡️Telegram - t.me/LonUp_M
+      - 255952 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256001 | ⚡️Telegram - t.me/LonUp_M
+      - 255951 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256000 | ⚡️Telegram - t.me/LonUp_M
+      - www.cloods.online:443
+      - 255950 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255999 | ⚡️Telegram - t.me/LonUp_M
+      - 255874 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255923 | ⚡️Telegram - t.me/LonUp_M
       - 84.32.9.60:4443
       - 13.36.242.117:22223
       - 13.37.130.107:22223
@@ -952,47 +976,51 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - 248746 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248795 | ⚡️Telegram - t.me/LonUp_M
-      - 248730 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248779 | ⚡️Telegram - t.me/LonUp_M
-      - configraygan
-      - 248565 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248567 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248614 | ⚡️Telegram - t.me/LonUp_M
-      - 248616 | ⚡️Telegram - t.me/LonUp_M
+      - 169.197.140.218:443
+      - 256460 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256509 | ⚡️Telegram - t.me/LonUp_M
+      - 169.197.140.245:443
+      - 256465 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256514 | ⚡️Telegram - t.me/LonUp_M
+      - 170.101.101.53:443
+      - 256494 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256543 | ⚡️Telegram - t.me/LonUp_M
+      - 66.163.112.13:443
+      - 256448 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256497 | ⚡️Telegram - t.me/LonUp_M
       - outgoing-ladybird.rooster465.autos:443
+      - 256363 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256412 | ⚡️Telegram - t.me/LonUp_M
       - 172.67.191.189:443
-      - 248775 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248824 | ⚡️Telegram - t.me/LonUp_M
+      - 255878 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255927 | ⚡️Telegram - t.me/LonUp_M
       - top-goshawk.rooster465.autos:443
+      - 255336 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255385 | ⚡️Telegram - t.me/LonUp_M
       - 172.67.191.189:2053
       - 172.67.68.87:2053
       - 45.85.118.0:2053
       - 65.109.129.120:80
-      - 248748 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248797 | ⚡️Telegram - t.me/LonUp_M
       - 185.143.235.5:443
-      - 248308 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248357 | ⚡️Telegram - t.me/LonUp_M
-      - 248447 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248496 | ⚡️Telegram - t.me/LonUp_M
-      - 248496 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248545 | ⚡️Telegram - t.me/LonUp_M
-      - 248610 | ⚡️Telegram - t.me/SOSkeyNET
-      - 248659 | ⚡️Telegram - t.me/LonUp_M
       - v1.dabache.top:443
       - www.gossipglove.com:443
-      - configraygan 2
-      - configraygan 3
-      - configraygan 4
-      - "@ConfigX2ray 13"
-      - "@ConfigX2ray 10"
-      - configraygan 5
-      - configraygan 6
-      - "@ConfigX2ray 11"
-      - "@ConfigX2ray 12"
-      - "@ConfigX2ray 14"
+      - 255671 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255720 | ⚡️Telegram - t.me/LonUp_M
+      - 255651 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255700 | ⚡️Telegram - t.me/LonUp_M
+      - 255880 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255929 | ⚡️Telegram - t.me/LonUp_M
+      - 255953 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256002 | ⚡️Telegram - t.me/LonUp_M
+      - 255952 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256001 | ⚡️Telegram - t.me/LonUp_M
+      - 255951 | ⚡️Telegram - t.me/SOSkeyNET
+      - 256000 | ⚡️Telegram - t.me/LonUp_M
+      - www.cloods.online:443
+      - 255950 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255999 | ⚡️Telegram - t.me/LonUp_M
+      - 255874 | ⚡️Telegram - t.me/SOSkeyNET
+      - 255923 | ⚡️Telegram - t.me/LonUp_M
       - 84.32.9.60:4443
       - 13.36.242.117:22223
       - 13.37.130.107:22223
